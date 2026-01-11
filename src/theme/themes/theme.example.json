@@ -1,0 +1,58 @@
+{
+  "id": "midnight-blue",
+  "name": "Midnight Blue",
+  "description": "Example custom theme with blue accents - demonstrates complete token coverage",
+  "author": "Theme Example",
+  "version": "1.0.0",
+  "tokens": {
+    "app.bg": "#0d1117",
+    "panel.bg": "#161b22",
+    "panel.bg2": "#1c2128",
+    "card.bg": "#21262d",
+    "input.bg": "#0d1117",
+    "input.border": "#30363d",
+    "divider": "#30363d",
+
+    "text.primary": "#f0f6fc",
+    "text.secondary": "#8b949e",
+    "text.muted": "#6e7681",
+    "text.inverted": "#0d1117",
+    "text.accent": "#58a6ff",
+    "text.disabled": "#484f58",
+
+    "button.bg": "#21262d",
+    "button.bgHover": "#30363d",
+    "button.bgActive": "#3d444d",
+    "button.border": "#3d444d",
+    "button.text": "#f0f6fc",
+    "button.textDisabled": "#484f58",
+
+    "menu.bg": "#161b22",
+    "menu.text": "#c9d1d9",
+    "menu.textHover": "#f0f6fc",
+    "menu.textActive": "#58a6ff",
+
+    "toolbar.bg": "#0d1117",
+    "toolbar.icon": "#8b949e",
+
+    "accent.primary": "#58a6ff",
+    "accent.secondary": "#388bfd",
+    "accent.glow": "#58a6ff44",
+    "accent.border": "#1f6feb",
+
+    "status.success": "#3fb950",
+    "status.warn": "#d29922",
+    "status.error": "#f85149",
+    "status.info": "#58a6ff",
+
+    "focus.ring": "#58a6ff80",
+    "selection.bg": "#58a6ff33",
+    "selection.text": "#f0f6fc",
+
+    "font.uiFamily": "Inter, Segoe UI, -apple-system, sans-serif",
+    "font.monoFamily": "Fira Code, JetBrains Mono, Consolas, monospace",
+    "font.sizeScale": 1.0,
+    "font.weightNormal": 400,
+    "font.weightBold": 600
+  }
+}

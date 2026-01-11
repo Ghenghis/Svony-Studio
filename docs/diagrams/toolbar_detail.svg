@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500">
+  <rect width="1100" height="500" fill="#0a0a0a"/>
+  <text x="550" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ TOOLBAR DETAIL</text>
+  <text x="550" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Quick Access Controls"</text>
+  
+  <!-- Main Toolbar -->
+  <rect x="30" y="75" width="1040" height="60" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="5"/>
+  
+  <g transform="translate(45,85)" font-family="Arial" font-size="9">
+    <!-- File Group -->
+    <rect x="0" y="0" width="40" height="40" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="20" y="25" text-anchor="middle" fill="#00ff00" font-size="16">📁</text>
+    
+    <rect x="45" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="65" y="25" text-anchor="middle" fill="#808080" font-size="16">📂</text>
+    
+    <rect x="90" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="110" y="25" text-anchor="middle" fill="#808080" font-size="16">💾</text>
+    
+    <line x1="145" y1="5" x2="145" y2="35" stroke="#333" stroke-width="1"/>
+    
+    <!-- SWF Group -->
+    <rect x="160" y="0" width="40" height="40" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="180" y="25" text-anchor="middle" fill="#ff6600" font-size="14">SWF</text>
+    
+    <rect x="205" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="225" y="25" text-anchor="middle" fill="#808080" font-size="16">🔍</text>
+    
+    <rect x="250" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="270" y="25" text-anchor="middle" fill="#808080" font-size="16">📤</text>
+    
+    <line x1="305" y1="5" x2="305" y2="35" stroke="#333" stroke-width="1"/>
+    
+    <!-- Tools Group -->
+    <rect x="320" y="0" width="40" height="40" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="340" y="20" text-anchor="middle" fill="#00ffff" font-size="10">FFDec</text>
+    
+    <rect x="365" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="385" y="25" text-anchor="middle" fill="#808080" font-size="16">▶️</text>
+    
+    <rect x="410" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="430" y="20" text-anchor="middle" fill="#808080" font-size="10">Ruffle</text>
+    
+    <line x1="465" y1="5" x2="465" y2="35" stroke="#333" stroke-width="1"/>
+    
+    <!-- View Group -->
+    <rect x="480" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="500" y="25" text-anchor="middle" fill="#808080" font-size="16">📋</text>
+    
+    <rect x="525" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="545" y="25" text-anchor="middle" fill="#808080" font-size="16">🖼️</text>
+    
+    <rect x="570" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="590" y="25" text-anchor="middle" fill="#808080" font-size="16">🔊</text>
+    
+    <line x1="625" y1="5" x2="625" y2="35" stroke="#333" stroke-width="1"/>
+    
+    <!-- Evony Group -->
+    <rect x="640" y="0" width="50" height="40" fill="#00ff00" rx="3"/>
+    <text x="665" y="20" text-anchor="middle" fill="#0a0a0a" font-size="10" font-weight="bold">⬢ Borg</text>
+    
+    <rect x="695" y="0" width="40" height="40" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="715" y="25" text-anchor="middle" fill="#ff6600" font-size="16">🔑</text>
+    
+    <rect x="740" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="760" y="25" text-anchor="middle" fill="#808080" font-size="16">🤖</text>
+    
+    <line x1="795" y1="5" x2="795" y2="35" stroke="#333" stroke-width="1"/>
+    
+    <!-- Help -->
+    <rect x="810" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="830" y="25" text-anchor="middle" fill="#808080" font-size="16">❓</text>
+    
+    <rect x="855" y="0" width="40" height="40" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="875" y="25" text-anchor="middle" fill="#808080" font-size="16">⚙️</text>
+  </g>
+  
+  <!-- Button Descriptions -->
+  <rect x="30" y="155" width="1040" height="320" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="550" y="180" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">BUTTON REFERENCE</text>
+  
+  <g transform="translate(50,200)" font-family="Consolas" font-size="10">
+    <!-- File Group -->
+    <text x="0" y="0" fill="#ff6600" font-weight="bold">File Operations:</text>
+    <rect x="10" y="15" width="30" height="30" fill="#2a2a2a" stroke="#00ff00" rx="2"/>
+    <text x="25" y="35" text-anchor="middle" fill="#00ff00" font-size="12">📁</text>
+    <text x="50" y="35" fill="#808080">New Project (Ctrl+N)</text>
+    
+    <rect x="10" y="55" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="25" y="75" text-anchor="middle" fill="#808080" font-size="12">📂</text>
+    <text x="50" y="75" fill="#808080">Open Project (Ctrl+O)</text>
+    
+    <rect x="10" y="95" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="25" y="115" text-anchor="middle" fill="#808080" font-size="12">💾</text>
+    <text x="50" y="115" fill="#808080">Save Project (Ctrl+S)</text>
+    
+    <!-- SWF Group -->
+    <text x="250" y="0" fill="#ff6600" font-weight="bold">SWF Operations:</text>
+    <rect x="260" y="15" width="30" height="30" fill="#2a2a2a" stroke="#ff6600" rx="2"/>
+    <text x="275" y="32" text-anchor="middle" fill="#ff6600" font-size="9">SWF</text>
+    <text x="300" y="35" fill="#808080">Load SWF File (Ctrl+L)</text>
+    
+    <rect x="260" y="55" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="275" y="75" text-anchor="middle" fill="#808080" font-size="12">🔍</text>
+    <text x="300" y="75" fill="#808080">Analyze SWF Structure</text>
+    
+    <rect x="260" y="95" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="275" y="115" text-anchor="middle" fill="#808080" font-size="12">📤</text>
+    <text x="300" y="115" fill="#808080">Export Scripts/Assets</text>
+    
+    <!-- Tools Group -->
+    <text x="500" y="0" fill="#ff6600" font-weight="bold">External Tools:</text>
+    <rect x="510" y="15" width="30" height="30" fill="#2a2a2a" stroke="#00ffff" rx="2"/>
+    <text x="525" y="32" text-anchor="middle" fill="#00ffff" font-size="8">FFDec</text>
+    <text x="550" y="35" fill="#808080">Open in FFDec (F5)</text>
+    
+    <rect x="510" y="55" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="525" y="75" text-anchor="middle" fill="#808080" font-size="12">▶️</text>
+    <text x="550" y="75" fill="#808080">Run Flash Player (F6)</text>
+    
+    <rect x="510" y="95" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="525" y="112" text-anchor="middle" fill="#808080" font-size="8">Ruffle</text>
+    <text x="550" y="115" fill="#808080">Run in Ruffle (F7)</text>
+    
+    <!-- Evony Group -->
+    <text x="750" y="0" fill="#ff6600" font-weight="bold">Evony Tools:</text>
+    <rect x="760" y="15" width="40" height="30" fill="#00ff00" rx="2"/>
+    <text x="780" y="32" text-anchor="middle" fill="#0a0a0a" font-size="9" font-weight="bold">⬢ Borg</text>
+    <text x="810" y="35" fill="#808080">Borg Mode (Ctrl+B)</text>
+    
+    <rect x="760" y="55" width="30" height="30" fill="#2a2a2a" stroke="#ff6600" rx="2"/>
+    <text x="775" y="75" text-anchor="middle" fill="#ff6600" font-size="12">🔑</text>
+    <text x="800" y="75" fill="#808080">SOL Manager (F2)</text>
+    
+    <rect x="760" y="95" width="30" height="30" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="775" y="115" text-anchor="middle" fill="#808080" font-size="12">🤖</text>
+    <text x="800" y="115" fill="#808080">Bot Scripts (F8)</text>
+    
+    <!-- Keyboard hint -->
+    <text x="0" y="160" fill="#606060">Tip: Hover over buttons for tooltips. Right-click for context menu.</text>
+  </g>
+</svg>

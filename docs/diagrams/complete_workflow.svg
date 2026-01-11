@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <defs>
+    <linearGradient id="wfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="700" fill="url(#wfGrad)"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff88" font-size="22" font-weight="bold">Complete Svony Studio Workflow</text>
+
+  <!-- Phase 1: Setup -->
+  <rect x="30" y="60" width="180" height="140" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="120" y="85" text-anchor="middle" fill="#4299e1" font-size="14" font-weight="bold">1. Setup</text>
+  <text x="45" y="110" fill="#a0aec0" font-size="10">• Install FFDec</text>
+  <text x="45" y="128" fill="#a0aec0" font-size="10">• Configure paths</text>
+  <text x="45" y="146" fill="#a0aec0" font-size="10">• Set theme</text>
+  <text x="45" y="164" fill="#a0aec0" font-size="10">• Create project</text>
+  <text x="45" y="182" fill="#a0aec0" font-size="10">• Add SWF files</text>
+
+  <!-- Phase 2: Analysis -->
+  <rect x="230" y="60" width="180" height="140" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="320" y="85" text-anchor="middle" fill="#48bb78" font-size="14" font-weight="bold">2. Analyze</text>
+  <text x="245" y="110" fill="#a0aec0" font-size="10">• Decompile SWF</text>
+  <text x="245" y="128" fill="#a0aec0" font-size="10">• Browse classes</text>
+  <text x="245" y="146" fill="#a0aec0" font-size="10">• Search strings</text>
+  <text x="245" y="164" fill="#a0aec0" font-size="10">• Find protocols</text>
+  <text x="245" y="182" fill="#a0aec0" font-size="10">• Map commands</text>
+
+  <!-- Phase 3: Extract -->
+  <rect x="430" y="60" width="180" height="140" rx="8" fill="#2d3748" stroke="#ed8936" stroke-width="2"/>
+  <text x="520" y="85" text-anchor="middle" fill="#ed8936" font-size="14" font-weight="bold">3. Extract</text>
+  <text x="445" y="110" fill="#a0aec0" font-size="10">• Export scripts</text>
+  <text x="445" y="128" fill="#a0aec0" font-size="10">• Export images</text>
+  <text x="445" y="146" fill="#a0aec0" font-size="10">• Extract SOL data</text>
+  <text x="445" y="164" fill="#a0aec0" font-size="10">• Get credentials</text>
+  <text x="445" y="182" fill="#a0aec0" font-size="10">• Save bytecode</text>
+
+  <!-- Phase 4: Modify -->
+  <rect x="630" y="60" width="180" height="140" rx="8" fill="#2d3748" stroke="#9f7aea" stroke-width="2"/>
+  <text x="720" y="85" text-anchor="middle" fill="#9f7aea" font-size="14" font-weight="bold">4. Modify</text>
+  <text x="645" y="110" fill="#a0aec0" font-size="10">• Edit scripts</text>
+  <text x="645" y="128" fill="#a0aec0" font-size="10">• Apply patches</text>
+  <text x="645" y="146" fill="#a0aec0" font-size="10">• Redirect URLs</text>
+  <text x="645" y="164" fill="#a0aec0" font-size="10">• Inject code</text>
+  <text x="645" y="182" fill="#a0aec0" font-size="10">• Replace assets</text>
+
+  <!-- Phase 5: Build -->
+  <rect x="830" y="60" width="140" height="140" rx="8" fill="#2d3748" stroke="#f56565" stroke-width="2"/>
+  <text x="900" y="85" text-anchor="middle" fill="#f56565" font-size="14" font-weight="bold">5. Build</text>
+  <text x="845" y="110" fill="#a0aec0" font-size="10">• Recompile</text>
+  <text x="845" y="128" fill="#a0aec0" font-size="10">• Test in Ruffle</text>
+  <text x="845" y="146" fill="#a0aec0" font-size="10">• Validate</text>
+  <text x="845" y="164" fill="#a0aec0" font-size="10">• Package</text>
+  <text x="845" y="182" fill="#a0aec0" font-size="10">• Deploy</text>
+
+  <!-- Arrows between phases -->
+  <path d="M210 130 L230 130" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M410 130 L430 130" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M610 130 L630 130" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M810 130 L830 130" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Bot Development Track -->
+  <rect x="30" y="230" width="940" height="180" rx="8" fill="#1e3a5f" stroke="#00ff88" stroke-width="2"/>
+  <text x="500" y="255" text-anchor="middle" fill="#00ff88" font-size="16" font-weight="bold">Bot Development Track</text>
+
+  <rect x="50" y="275" width="170" height="120" rx="5" fill="#2d3748" stroke="#4299e1"/>
+  <text x="135" y="298" text-anchor="middle" fill="#4299e1" font-size="12" font-weight="bold">Credential Setup</text>
+  <text x="60" y="318" fill="#a0aec0" font-size="9">• Scan SOL files</text>
+  <text x="60" y="333" fill="#a0aec0" font-size="9">• Extract accounts</text>
+  <text x="60" y="348" fill="#a0aec0" font-size="9">• Import to manager</text>
+  <text x="60" y="363" fill="#a0aec0" font-size="9">• Verify credentials</text>
+  <text x="60" y="378" fill="#a0aec0" font-size="9">• Assign Tor nodes</text>
+
+  <rect x="240" y="275" width="170" height="120" rx="5" fill="#2d3748" stroke="#48bb78"/>
+  <text x="325" y="298" text-anchor="middle" fill="#48bb78" font-size="12" font-weight="bold">Script Creation</text>
+  <text x="250" y="318" fill="#a0aec0" font-size="9">• Open script editor</text>
+  <text x="250" y="333" fill="#a0aec0" font-size="9">• Write bot logic</text>
+  <text x="250" y="348" fill="#a0aec0" font-size="9">• Define targets</text>
+  <text x="250" y="363" fill="#a0aec0" font-size="9">• Set timings</text>
+  <text x="250" y="378" fill="#a0aec0" font-size="9">• Test syntax</text>
+
+  <rect x="430" y="275" width="170" height="120" rx="5" fill="#2d3748" stroke="#ed8936"/>
+  <text x="515" y="298" text-anchor="middle" fill="#ed8936" font-size="12" font-weight="bold">Bot Launch</text>
+  <text x="440" y="318" fill="#a0aec0" font-size="9">• Select accounts</text>
+  <text x="440" y="333" fill="#a0aec0" font-size="9">• Assign scripts</text>
+  <text x="440" y="348" fill="#a0aec0" font-size="9">• Start Tor proxies</text>
+  <text x="440" y="363" fill="#a0aec0" font-size="9">• Launch bots</text>
+  <text x="440" y="378" fill="#a0aec0" font-size="9">• Monitor status</text>
+
+  <rect x="620" y="275" width="170" height="120" rx="5" fill="#2d3748" stroke="#9f7aea"/>
+  <text x="705" y="298" text-anchor="middle" fill="#9f7aea" font-size="12" font-weight="bold">Monitoring</text>
+  <text x="630" y="318" fill="#a0aec0" font-size="9">• View console logs</text>
+  <text x="630" y="333" fill="#a0aec0" font-size="9">• Track resources</text>
+  <text x="630" y="348" fill="#a0aec0" font-size="9">• Handle errors</text>
+  <text x="630" y="363" fill="#a0aec0" font-size="9">• Adjust timing</text>
+  <text x="630" y="378" fill="#a0aec0" font-size="9">• Collect reports</text>
+
+  <rect x="810" y="275" width="140" height="120" rx="5" fill="#2d3748" stroke="#f56565"/>
+  <text x="880" y="298" text-anchor="middle" fill="#f56565" font-size="12" font-weight="bold">Automation</text>
+  <text x="820" y="318" fill="#a0aec0" font-size="9">• Scheduled runs</text>
+  <text x="820" y="333" fill="#a0aec0" font-size="9">• Auto-restart</text>
+  <text x="820" y="348" fill="#a0aec0" font-size="9">• Error recovery</text>
+  <text x="820" y="363" fill="#a0aec0" font-size="9">• Report emails</text>
+  <text x="820" y="378" fill="#a0aec0" font-size="9">• 24/7 operation</text>
+
+  <!-- Tools Row -->
+  <text x="500" y="435" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">Integrated Tools</text>
+
+  <rect x="50" y="455" width="130" height="60" rx="5" fill="#2d3748" stroke="#4299e1"/>
+  <text x="115" y="485" text-anchor="middle" fill="#4299e1" font-size="11" font-weight="bold">FFDec</text>
+  <text x="115" y="502" text-anchor="middle" fill="#a0aec0" font-size="9">Decompiler</text>
+
+  <rect x="200" y="455" width="130" height="60" rx="5" fill="#2d3748" stroke="#48bb78"/>
+  <text x="265" y="485" text-anchor="middle" fill="#48bb78" font-size="11" font-weight="bold">Ruffle</text>
+  <text x="265" y="502" text-anchor="middle" fill="#a0aec0" font-size="9">Flash Player</text>
+
+  <rect x="350" y="455" width="130" height="60" rx="5" fill="#2d3748" stroke="#ed8936"/>
+  <text x="415" y="485" text-anchor="middle" fill="#ed8936" font-size="11" font-weight="bold">SOL Manager</text>
+  <text x="415" y="502" text-anchor="middle" fill="#a0aec0" font-size="9">Credentials</text>
+
+  <rect x="500" y="455" width="130" height="60" rx="5" fill="#2d3748" stroke="#9f7aea"/>
+  <text x="565" y="485" text-anchor="middle" fill="#9f7aea" font-size="11" font-weight="bold">Script Editor</text>
+  <text x="565" y="502" text-anchor="middle" fill="#a0aec0" font-size="9">Bot Scripts</text>
+
+  <rect x="650" y="455" width="130" height="60" rx="5" fill="#2d3748" stroke="#f56565"/>
+  <text x="715" y="485" text-anchor="middle" fill="#f56565" font-size="11" font-weight="bold">Tor Pool</text>
+  <text x="715" y="502" text-anchor="middle" fill="#a0aec0" font-size="9">Anonymity</text>
+
+  <rect x="800" y="455" width="130" height="60" rx="5" fill="#2d3748" stroke="#00ff88"/>
+  <text x="865" y="485" text-anchor="middle" fill="#00ff88" font-size="11" font-weight="bold">Protocol</text>
+  <text x="865" y="502" text-anchor="middle" fill="#a0aec0" font-size="9">AMF Analyzer</text>
+
+  <!-- Output Section -->
+  <rect x="30" y="540" width="940" height="145" rx="8" fill="#2d3748" stroke="#718096"/>
+  <text x="500" y="565" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">Project Outputs</text>
+
+  <rect x="50" y="580" width="200" height="90" rx="5" fill="#1e3a5f"/>
+  <text x="150" y="605" text-anchor="middle" fill="#4299e1" font-size="12" font-weight="bold">📁 Extracted Assets</text>
+  <text x="60" y="625" fill="#a0aec0" font-size="9">• ActionScript source</text>
+  <text x="60" y="640" fill="#a0aec0" font-size="9">• Images, sounds, fonts</text>
+  <text x="60" y="655" fill="#a0aec0" font-size="9">• Protocol documentation</text>
+
+  <rect x="280" y="580" width="200" height="90" rx="5" fill="#1e3a5f"/>
+  <text x="380" y="605" text-anchor="middle" fill="#48bb78" font-size="12" font-weight="bold">📝 Modified SWF</text>
+  <text x="290" y="625" fill="#a0aec0" font-size="9">• Patched client</text>
+  <text x="290" y="640" fill="#a0aec0" font-size="9">• Custom server URLs</text>
+  <text x="290" y="655" fill="#a0aec0" font-size="9">• Disabled checks</text>
+
+  <rect x="510" y="580" width="200" height="90" rx="5" fill="#1e3a5f"/>
+  <text x="610" y="605" text-anchor="middle" fill="#ed8936" font-size="12" font-weight="bold">🤖 Bot Scripts</text>
+  <text x="520" y="625" fill="#a0aec0" font-size="9">• Farming automation</text>
+  <text x="520" y="640" fill="#a0aec0" font-size="9">• Resource gathering</text>
+  <text x="520" y="655" fill="#a0aec0" font-size="9">• Attack schedules</text>
+
+  <rect x="740" y="580" width="200" height="90" rx="5" fill="#1e3a5f"/>
+  <text x="840" y="605" text-anchor="middle" fill="#9f7aea" font-size="12" font-weight="bold">📊 Reports</text>
+  <text x="750" y="625" fill="#a0aec0" font-size="9">• Activity logs</text>
+  <text x="750" y="640" fill="#a0aec0" font-size="9">• Resource tracking</text>
+  <text x="750" y="655" fill="#a0aec0" font-size="9">• Performance metrics</text>
+</svg>

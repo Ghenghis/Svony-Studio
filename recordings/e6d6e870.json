@@ -1,0 +1,23 @@
+{
+  "session_id": "e6d6e870",
+  "name": "Input Test",
+  "started_at": 1767460900.4023166,
+  "ended_at": 1767460900.402352,
+  "actions": [
+    {
+      "action_id": "act_000001",
+      "action_type": "text_input",
+      "timestamp": 1767460900.4023383,
+      "target": "txtUsername",
+      "coordinates": [
+        0,
+        0
+      ],
+      "value": "player1",
+      "context": {},
+      "duration": 0.0,
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

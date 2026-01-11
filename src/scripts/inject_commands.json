@@ -1,0 +1,25 @@
+[
+  {
+    "timestamp": "2026-01-04T10:25:33.614405",
+    "command": "army.newArmy",
+    "params": {
+      "castleId": 1242199,
+      "newArmyBean": {
+        "missionType": 1,
+        "targetPoint": 635185,
+        "heroId": -1,
+        "troops": {
+          "carriage": 1
+        },
+        "resource": {
+          "gold": 0,
+          "food": 1000000000,
+          "wood": 0,
+          "stone": 0,
+          "iron": 0
+        },
+        "restTime": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,5 @@
+2026/01/02-21:47:12.384 70f8 Reusing MANIFEST C:\Users\Admin\Downloads\FlashBrowser_x64_v1.1.6\Release\Caches\IndexedDB\https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/02-21:47:23.171 3320 Level-0 table #5: started
+2026/01/02-21:47:23.173 3320 Level-0 table #5: 10229 bytes OK
+2026/01/02-21:47:23.175 3320 Delete type=0 #3
+2026/01/02-21:47:23.176 3320 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

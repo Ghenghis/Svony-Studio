@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800">
+  <rect width="1000" height="800" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ ASSET BROWSER &amp; MEDIA ANALYSIS</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Images, Sounds, Fonts, and Binary Data in SWF Files"</text>
+  
+  <!-- Asset Categories -->
+  <rect x="30" y="80" width="460" height="320" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="260" y="105" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">🎨 ASSET TYPES</text>
+  
+  <g transform="translate(45,120)">
+    <!-- Images -->
+    <rect x="0" y="0" width="200" height="120" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="100" y="20" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="12" font-weight="bold">📷 Images</text>
+    <g font-family="Arial" font-size="10" fill="#808080" transform="translate(15,35)">
+      <text x="0" y="0">• DefineBitsJPEG (JPG)</text>
+      <text x="0" y="18">• DefineBitsLossless (PNG)</text>
+      <text x="0" y="36">• DefineShape (vectors)</text>
+      <text x="0" y="54">• Sprites (animations)</text>
+      <text x="0" y="75" fill="#606060">Export: PNG, JPG, SVG</text>
+    </g>
+    
+    <!-- Sounds -->
+    <rect x="215" y="0" width="200" height="120" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="315" y="20" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="12" font-weight="bold">🔊 Sounds</text>
+    <g font-family="Arial" font-size="10" fill="#808080" transform="translate(230,35)">
+      <text x="0" y="0">• DefineSound (MP3)</text>
+      <text x="0" y="18">• SoundStreamHead</text>
+      <text x="0" y="36">• SoundStreamBlock</text>
+      <text x="0" y="54">• Event sounds</text>
+      <text x="0" y="75" fill="#606060">Export: MP3, WAV</text>
+    </g>
+    
+    <!-- Fonts -->
+    <rect x="0" y="135" width="200" height="120" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="100" y="155" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="12" font-weight="bold">🔤 Fonts</text>
+    <g font-family="Arial" font-size="10" fill="#606060" transform="translate(15,170)">
+      <text x="0" y="0">• DefineFont (glyphs)</text>
+      <text x="0" y="18">• DefineFont2/3</text>
+      <text x="0" y="36">• DefineFontInfo</text>
+      <text x="0" y="54">• Embedded fonts</text>
+      <text x="0" y="75">Export: TTF (limited)</text>
+    </g>
+    
+    <!-- Binary Data -->
+    <rect x="215" y="135" width="200" height="120" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="315" y="155" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="12" font-weight="bold">📦 Binary</text>
+    <g font-family="Arial" font-size="10" fill="#808080" transform="translate(230,170)">
+      <text x="0" y="0">• DefineBinaryData</text>
+      <text x="0" y="18">• Embedded XML</text>
+      <text x="0" y="36">• Config files</text>
+      <text x="0" y="54">• Nested SWFs</text>
+      <text x="0" y="75" fill="#606060">Export: Raw bytes</text>
+    </g>
+  </g>
+  
+  <!-- Asset Browser UI Mock -->
+  <rect x="510" y="80" width="460" height="320" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="740" y="105" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">ASSET BROWSER PANEL</text>
+  
+  <g transform="translate(525,120)">
+    <!-- Filter bar -->
+    <rect x="0" y="0" width="430" height="30" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <rect x="5" y="5" width="50" height="20" fill="#00ff00" rx="2"/>
+    <text x="30" y="19" text-anchor="middle" fill="#0a0a0a" font-family="Arial" font-size="9" font-weight="bold">All</text>
+    <rect x="60" y="5" width="60" height="20" fill="#0a0a0a" stroke="#ff6600" rx="2"/>
+    <text x="90" y="19" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="9">Images</text>
+    <rect x="125" y="5" width="60" height="20" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="155" y="19" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="9">Sounds</text>
+    <rect x="190" y="5" width="50" height="20" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="215" y="19" text-anchor="middle" fill="#808080" font-family="Arial" font-size="9">Fonts</text>
+    <rect x="245" y="5" width="55" height="20" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="272" y="19" text-anchor="middle" fill="#808080" font-family="Arial" font-size="9">Binary</text>
+    
+    <rect x="320" y="5" width="105" height="20" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="375" y="18" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">🔍 Search...</text>
+    
+    <!-- Asset grid preview -->
+    <rect x="0" y="40" width="430" height="210" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <!-- Thumbnail grid -->
+    <g transform="translate(10,50)">
+      <rect x="0" y="0" width="60" height="60" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+      <text x="30" y="35" text-anchor="middle" fill="#ff6600" font-size="20">🏰</text>
+      <text x="30" y="75" text-anchor="middle" fill="#606060" font-family="Arial" font-size="8">castle.png</text>
+      
+      <rect x="70" y="0" width="60" height="60" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+      <text x="100" y="35" text-anchor="middle" fill="#ff6600" font-size="20">⚔️</text>
+      <text x="100" y="75" text-anchor="middle" fill="#606060" font-family="Arial" font-size="8">sword.png</text>
+      
+      <rect x="140" y="0" width="60" height="60" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+      <text x="170" y="35" text-anchor="middle" fill="#ff6600" font-size="20">🛡️</text>
+      <text x="170" y="75" text-anchor="middle" fill="#606060" font-family="Arial" font-size="8">shield.png</text>
+      
+      <rect x="210" y="0" width="60" height="60" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+      <text x="240" y="35" text-anchor="middle" fill="#00ffff" font-size="20">🔊</text>
+      <text x="240" y="75" text-anchor="middle" fill="#606060" font-family="Arial" font-size="8">click.mp3</text>
+      
+      <rect x="280" y="0" width="60" height="60" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+      <text x="310" y="35" text-anchor="middle" fill="#00ffff" font-size="20">🎵</text>
+      <text x="310" y="75" text-anchor="middle" fill="#606060" font-family="Arial" font-size="8">bgm.mp3</text>
+      
+      <rect x="350" y="0" width="60" height="60" fill="#2a2a2a" stroke="#808080" rx="3"/>
+      <text x="380" y="35" text-anchor="middle" fill="#808080" font-size="20">📄</text>
+      <text x="380" y="75" text-anchor="middle" fill="#606060" font-family="Arial" font-size="8">config.xml</text>
+    </g>
+    
+    <!-- Status -->
+    <text x="10" y="195" fill="#606060" font-family="Arial" font-size="10">245 images | 32 sounds | 8 fonts | 12 binary</text>
+    <text x="350" y="195" fill="#00ff00" font-family="Arial" font-size="10">Selected: castle.png</text>
+  </g>
+  
+  <!-- Evony-Specific Assets -->
+  <rect x="30" y="420" width="460" height="200" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="260" y="445" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">🎮 EVONY ASSET CATEGORIES</text>
+  
+  <g transform="translate(45,465)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="130" height="70" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="65" y="18" text-anchor="middle" fill="#ff6600" font-weight="bold">Map Tiles</text>
+    <text x="65" y="35" text-anchor="middle" fill="#808080">Terrain sprites</text>
+    <text x="65" y="50" text-anchor="middle" fill="#606060" font-size="9">grass, water, etc.</text>
+    
+    <rect x="140" y="0" width="130" height="70" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="205" y="18" text-anchor="middle" fill="#ff6600" font-weight="bold">Buildings</text>
+    <text x="205" y="35" text-anchor="middle" fill="#808080">City structures</text>
+    <text x="205" y="50" text-anchor="middle" fill="#606060" font-size="9">levels 1-10</text>
+    
+    <rect x="280" y="0" width="130" height="70" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="345" y="18" text-anchor="middle" fill="#ff6600" font-weight="bold">Units</text>
+    <text x="345" y="35" text-anchor="middle" fill="#808080">Army sprites</text>
+    <text x="345" y="50" text-anchor="middle" fill="#606060" font-size="9">warriors, archers</text>
+    
+    <rect x="0" y="80" width="130" height="70" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="65" y="98" text-anchor="middle" fill="#00ffff" font-weight="bold">UI Elements</text>
+    <text x="65" y="115" text-anchor="middle" fill="#808080">Buttons, panels</text>
+    <text x="65" y="130" text-anchor="middle" fill="#606060" font-size="9">dialogs, icons</text>
+    
+    <rect x="140" y="80" width="130" height="70" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="205" y="98" text-anchor="middle" fill="#00ffff" font-weight="bold">Effects</text>
+    <text x="205" y="115" text-anchor="middle" fill="#808080">Animations</text>
+    <text x="205" y="130" text-anchor="middle" fill="#606060" font-size="9">particles, glow</text>
+    
+    <rect x="280" y="80" width="130" height="70" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="345" y="98" text-anchor="middle" fill="#00ffff" font-weight="bold">Portraits</text>
+    <text x="345" y="115" text-anchor="middle" fill="#808080">Hero images</text>
+    <text x="345" y="130" text-anchor="middle" fill="#606060" font-size="9">NPCs, avatars</text>
+  </g>
+  
+  <!-- Export Options -->
+  <rect x="510" y="420" width="460" height="200" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="740" y="445" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📤 EXPORT OPTIONS</text>
+  
+  <g transform="translate(525,465)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="200" height="60" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="100" y="18" text-anchor="middle" fill="#ff6600" font-weight="bold">Export Selected</text>
+    <text x="100" y="38" text-anchor="middle" fill="#808080">Single asset to file</text>
+    <text x="100" y="53" text-anchor="middle" fill="#606060" font-size="9">Right-click → Export</text>
+    
+    <rect x="215" y="0" width="200" height="60" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="315" y="18" text-anchor="middle" fill="#00ffff" font-weight="bold">Export Category</text>
+    <text x="315" y="38" text-anchor="middle" fill="#808080">All images/sounds</text>
+    <text x="315" y="53" text-anchor="middle" fill="#606060" font-size="9">Tools → Export Images</text>
+    
+    <rect x="0" y="70" width="200" height="60" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="100" y="88" text-anchor="middle" fill="#00ff00" font-weight="bold">Export All</text>
+    <text x="100" y="108" text-anchor="middle" fill="#808080">Complete extraction</text>
+    <text x="100" y="123" text-anchor="middle" fill="#606060" font-size="9">Tools → Export All</text>
+    
+    <rect x="215" y="70" width="200" height="60" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="315" y="88" text-anchor="middle" fill="#808080" font-weight="bold">Batch Process</text>
+    <text x="315" y="108" text-anchor="middle" fill="#606060">Multiple SWFs</text>
+    <text x="315" y="123" text-anchor="middle" fill="#606060" font-size="9">Tools → Batch Decompile</text>
+  </g>
+  
+  <!-- Tag Counts -->
+  <rect x="30" y="640" width="940" height="130" fill="#0a0a0a" stroke="#333" rx="5"/>
+  <text x="500" y="665" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="12" font-weight="bold">SWF TAG REFERENCE (Asset-Related)</text>
+  <g transform="translate(50,680)" font-family="Consolas" font-size="9" fill="#606060">
+    <text x="0" y="0" fill="#ff6600">Images:</text>
+    <text x="60" y="0">Tag 6 (DefineBits) | Tag 21 (DefineBitsJPEG2) | Tag 35 (DefineBitsJPEG3) | Tag 20 (DefineBitsLossless) | Tag 36 (DefineBitsLossless2)</text>
+    <text x="0" y="22" fill="#00ffff">Sounds:</text>
+    <text x="60" y="22">Tag 14 (DefineSound) | Tag 15 (StartSound) | Tag 18 (SoundStreamHead) | Tag 19 (SoundStreamBlock)</text>
+    <text x="0" y="44" fill="#808080">Fonts:</text>
+    <text x="60" y="44">Tag 10 (DefineFont) | Tag 48 (DefineFont2) | Tag 75 (DefineFont3) | Tag 13 (DefineFontInfo)</text>
+    <text x="0" y="66" fill="#00ff00">Binary:</text>
+    <text x="60" y="66">Tag 87 (DefineBinaryData) | Tag 76 (SymbolClass) | Tag 82 (DoABC)</text>
+  </g>
+</svg>

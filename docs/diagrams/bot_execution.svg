@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+  </defs>
+  
+  <rect width="1000" height="800" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ BOT SCRIPT EXECUTION FLOW</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"AutoEvony / RoboEvony Script Processing"</text>
+  
+  <!-- Script Source -->
+  <rect x="50" y="80" width="200" height="150" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="150" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">📜 SCRIPT FILE</text>
+  <g transform="translate(60,115)" font-family="Consolas" font-size="10" fill="#808080">
+    <text x="0" y="0" fill="#00ff00">// farm_script.txt</text>
+    <text x="0" y="18">LOOP 100</text>
+    <text x="0" y="36">  ATTACK_NPC 5 100</text>
+    <text x="0" y="54">  WAIT 60</text>
+    <text x="0" y="72">  RECALL_ALL</text>
+    <text x="0" y="90">END</text>
+  </g>
+  
+  <!-- Parser -->
+  <rect x="300" y="80" width="200" height="150" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="400" y="105" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">PARSER</text>
+  <g transform="translate(315,120)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="170" height="30" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="85" y="20" text-anchor="middle" fill="#808080">Tokenize Lines</text>
+    <rect x="0" y="38" width="170" height="30" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="85" y="58" text-anchor="middle" fill="#808080">Parse Commands</text>
+    <rect x="0" y="76" width="170" height="30" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="85" y="96" text-anchor="middle" fill="#808080">Build AST</text>
+  </g>
+  
+  <!-- Arrow -->
+  <line x1="250" y1="155" x2="295" y2="155" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Command Queue -->
+  <rect x="550" y="80" width="200" height="150" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="650" y="105" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">COMMAND QUEUE</text>
+  <g transform="translate(565,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="170" height="22" fill="#2a2a2a" stroke="#00ff00" rx="2"/>
+    <text x="85" y="15" text-anchor="middle" fill="#00ff00">[1] ATTACK_NPC</text>
+    <rect x="0" y="26" width="170" height="22" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="85" y="41" text-anchor="middle" fill="#808080">[2] WAIT 60</text>
+    <rect x="0" y="52" width="170" height="22" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="85" y="67" text-anchor="middle" fill="#808080">[3] RECALL_ALL</text>
+    <rect x="0" y="78" width="170" height="22" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="85" y="93" text-anchor="middle" fill="#606060">[...] × 100</text>
+  </g>
+  
+  <line x1="500" y1="155" x2="545" y2="155" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Executor -->
+  <rect x="800" y="80" width="170" height="150" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="885" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">EXECUTOR</text>
+  <g transform="translate(815,120)" font-family="Arial" font-size="10">
+    <text x="0" y="15" fill="#808080">• Pop command</text>
+    <text x="0" y="35" fill="#808080">• Validate state</text>
+    <text x="0" y="55" fill="#808080">• Execute action</text>
+    <text x="0" y="75" fill="#808080">• Handle response</text>
+    <text x="0" y="95" fill="#808080">• Log result</text>
+  </g>
+  
+  <line x1="750" y1="155" x2="795" y2="155" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Command Reference -->
+  <rect x="50" y="260" width="420" height="260" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="260" y="285" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">COMMAND REFERENCE</text>
+  
+  <g transform="translate(65,300)" font-family="Consolas" font-size="10">
+    <text x="0" y="0" fill="#ff6600" font-weight="bold">Attack Commands:</text>
+    <text x="10" y="18" fill="#808080">ATTACK_NPC &lt;level&gt; &lt;count&gt;</text>
+    <text x="10" y="36" fill="#808080">ATTACK_VALLEY &lt;x&gt; &lt;y&gt;</text>
+    <text x="10" y="54" fill="#808080">SCOUT &lt;x&gt; &lt;y&gt;</text>
+    
+    <text x="0" y="80" fill="#00ffff" font-weight="bold">Army Commands:</text>
+    <text x="10" y="98" fill="#808080">TRAIN &lt;unit&gt; &lt;count&gt;</text>
+    <text x="10" y="116" fill="#808080">RECALL_ALL</text>
+    <text x="10" y="134" fill="#808080">TRANSPORT &lt;city&gt; &lt;res&gt; &lt;amt&gt;</text>
+    
+    <text x="210" y="0" fill="#00ff00" font-weight="bold">Control Flow:</text>
+    <text x="220" y="18" fill="#808080">LOOP &lt;count&gt; ... END</text>
+    <text x="220" y="36" fill="#808080">IF &lt;cond&gt; ... ENDIF</text>
+    <text x="220" y="54" fill="#808080">WAIT &lt;seconds&gt;</text>
+    
+    <text x="210" y="80" fill="#808080" font-weight="bold">Building:</text>
+    <text x="220" y="98" fill="#808080">BUILD &lt;type&gt; &lt;slot&gt;</text>
+    <text x="220" y="116" fill="#808080">UPGRADE &lt;type&gt; &lt;slot&gt;</text>
+    <text x="220" y="134" fill="#808080">RESEARCH &lt;tech&gt;</text>
+    
+    <text x="0" y="165" fill="#606060">Variables: $gold, $food, $troops, $heroes</text>
+    <text x="0" y="185" fill="#606060">Conditions: &gt;, &lt;, ==, !=, AND, OR</text>
+  </g>
+  
+  <!-- AutoEvony vs RoboEvony -->
+  <rect x="500" y="260" width="470" height="260" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="735" y="285" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">BOT IMPLEMENTATIONS</text>
+  
+  <g transform="translate(515,300)">
+    <rect x="0" y="0" width="210" height="200" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="105" y="22" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="12" font-weight="bold">AutoEvony</text>
+    <g font-family="Arial" font-size="10" fill="#808080">
+      <text x="15" y="45">• Script-based automation</text>
+      <text x="15" y="65">• .txt script files</text>
+      <text x="15" y="85">• Multi-account support</text>
+      <text x="15" y="105">• Manual scheduling</text>
+      <text x="15" y="130" fill="#00ff00">Key Classes:</text>
+      <text x="20" y="148" fill="#606060">autoevony.cmds.*</text>
+      <text x="20" y="166" fill="#606060">autoevony.scripts.*</text>
+      <text x="20" y="184" fill="#606060">autoevony.data.*</text>
+    </g>
+    
+    <rect x="225" y="0" width="210" height="200" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="330" y="22" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="12" font-weight="bold">RoboEvony</text>
+    <g font-family="Arial" font-size="10" fill="#808080">
+      <text x="240" y="45">• AI-driven decisions</text>
+      <text x="240" y="65">• Task queue system</text>
+      <text x="240" y="85">• Auto-optimization</text>
+      <text x="240" y="105">• Smart scheduling</text>
+      <text x="240" y="130" fill="#00ff00">Key Classes:</text>
+      <text x="245" y="148" fill="#606060">roboevony.core.*</text>
+      <text x="245" y="166" fill="#606060">roboevony.tasks.*</text>
+      <text x="245" y="184" fill="#606060">roboevony.ai.*</text>
+    </g>
+  </g>
+  
+  <!-- Integration with Svony -->
+  <rect x="50" y="550" width="920" height="120" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="510" y="575" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⬢ SVONY STUDIO INTEGRATION</text>
+  
+  <g transform="translate(70,595)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="180" height="55" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="90" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">Script Editor</text>
+    <text x="90" y="40" text-anchor="middle" fill="#808080" font-size="10">Edit/create .txt scripts</text>
+    
+    <rect x="200" y="0" width="180" height="55" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="290" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">Syntax Highlight</text>
+    <text x="290" y="40" text-anchor="middle" fill="#808080" font-size="10">Command recognition</text>
+    
+    <rect x="400" y="0" width="180" height="55" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="490" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Script Library</text>
+    <text x="490" y="40" text-anchor="middle" fill="#808080" font-size="10">Manage & organize</text>
+    
+    <rect x="600" y="0" width="180" height="55" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="690" y="20" text-anchor="middle" fill="#808080" font-weight="bold">Launch Bot</text>
+    <text x="690" y="40" text-anchor="middle" fill="#606060" font-size="10">Start with account</text>
+    
+    <rect x="800" y="0" width="130" height="55" fill="#00ff00" rx="5"/>
+    <text x="865" y="32" text-anchor="middle" fill="#0a0a0a" font-weight="bold">⬢ Borg Mode</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="50" y="690" width="920" height="30" fill="#0a0a0a" stroke="#333" rx="3"/>
+  <g transform="translate(70,698)" font-family="Arial" font-size="10">
+    <rect x="0" y="5" width="12" height="12" fill="none" stroke="#ff6600" stroke-width="2"/>
+    <text x="20" y="15" fill="#e0e0e0">Input/Output</text>
+    <rect x="120" y="5" width="12" height="12" fill="none" stroke="#00ffff"/>
+    <text x="140" y="15" fill="#e0e0e0">Processing</text>
+    <rect x="240" y="5" width="12" height="12" fill="none" stroke="#00ff00"/>
+    <text x="260" y="15" fill="#e0e0e0">Execution</text>
+    <text x="400" y="15" fill="#808080">|</text>
+    <text x="420" y="15" fill="#808080">Script syntax based on AutoEvony/RoboEvony command sets</text>
+  </g>
+</svg>

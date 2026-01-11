@@ -1,0 +1,45 @@
+{
+  "session_id": "64bde29d",
+  "name": "Packet Recording",
+  "started_at": 1767460900.4298093,
+  "ended_at": 1767460900.4298303,
+  "actions": [
+    {
+      "action_id": "act_000001",
+      "action_type": "packet_sent",
+      "timestamp": 1767460900.4298222,
+      "target": "network",
+      "coordinates": [
+        0,
+        0
+      ],
+      "value": {
+        "cmd": "login"
+      },
+      "context": {
+        "direction": "out"
+      },
+      "duration": 0.0,
+      "metadata": {}
+    },
+    {
+      "action_id": "act_000002",
+      "action_type": "packet_received",
+      "timestamp": 1767460900.4298277,
+      "target": "network",
+      "coordinates": [
+        0,
+        0
+      ],
+      "value": {
+        "status": "ok"
+      },
+      "context": {
+        "direction": "in"
+      },
+      "duration": 0.0,
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 850" width="1100" height="850">
+  <rect width="1100" height="850" fill="#0a0a0a"/>
+  <text x="550" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ SVONY STUDIO - MENU STRUCTURE</text>
+  
+  <!-- File Menu -->
+  <g transform="translate(50,70)">
+    <rect x="0" y="0" width="160" height="35" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="5"/>
+    <text x="80" y="23" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📁 File</text>
+    
+    <rect x="0" y="40" width="160" height="240" fill="#1a1a1a" stroke="#00ff00" rx="5"/>
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(15,60)">
+      <text x="0" y="0">New Project</text><text x="95" y="0" fill="#606060">Ctrl+N</text>
+      <text x="0" y="22">Open Project</text><text x="95" y="22" fill="#606060">Ctrl+O</text>
+      <text x="0" y="44">Save Project</text><text x="95" y="44" fill="#606060">Ctrl+S</text>
+      <text x="0" y="66">Save As...</text>
+      <line x1="-5" y1="78" x2="135" y2="78" stroke="#333"/>
+      <text x="0" y="95">Load SWF</text><text x="95" y="95" fill="#606060">Ctrl+L</text>
+      <text x="0" y="117">Recent Files</text><text x="110" y="117" fill="#606060">▶</text>
+      <line x1="-5" y1="129" x2="135" y2="129" stroke="#333"/>
+      <text x="0" y="146">Settings</text>
+      <line x1="-5" y1="158" x2="135" y2="158" stroke="#333"/>
+      <text x="0" y="175">Exit</text><text x="95" y="175" fill="#606060">Alt+F4</text>
+    </g>
+  </g>
+  
+  <!-- Edit Menu -->
+  <g transform="translate(230,70)">
+    <rect x="0" y="0" width="160" height="35" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="5"/>
+    <text x="80" y="23" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">✏️ Edit</text>
+    
+    <rect x="0" y="40" width="160" height="180" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(15,60)">
+      <text x="0" y="0">Undo</text><text x="95" y="0" fill="#606060">Ctrl+Z</text>
+      <text x="0" y="22">Redo</text><text x="95" y="22" fill="#606060">Ctrl+Y</text>
+      <line x1="-5" y1="34" x2="135" y2="34" stroke="#333"/>
+      <text x="0" y="51">Cut</text><text x="95" y="51" fill="#606060">Ctrl+X</text>
+      <text x="0" y="73">Copy</text><text x="95" y="73" fill="#606060">Ctrl+C</text>
+      <text x="0" y="95">Paste</text><text x="95" y="95" fill="#606060">Ctrl+V</text>
+      <line x1="-5" y1="107" x2="135" y2="107" stroke="#333"/>
+      <text x="0" y="124">Find</text><text x="95" y="124" fill="#606060">Ctrl+F</text>
+      <text x="0" y="146">Replace</text><text x="95" y="146" fill="#606060">Ctrl+H</text>
+    </g>
+  </g>
+  
+  <!-- View Menu -->
+  <g transform="translate(410,70)">
+    <rect x="0" y="0" width="160" height="35" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="5"/>
+    <text x="80" y="23" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="14" font-weight="bold">👁️ View</text>
+    
+    <rect x="0" y="40" width="160" height="200" fill="#1a1a1a" stroke="#808080" rx="5"/>
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(15,60)">
+      <text x="0" y="0">SOL Manager</text><text x="115" y="0" fill="#606060">F2</text>
+      <text x="0" y="22">Script Editor</text><text x="115" y="22" fill="#606060">F3</text>
+      <text x="0" y="44">Asset Browser</text><text x="115" y="44" fill="#606060">F4</text>
+      <line x1="-5" y1="56" x2="135" y2="56" stroke="#333"/>
+      <text x="0" y="73">Console</text><text x="115" y="73" fill="#606060">F12</text>
+      <text x="0" y="95">Toolbar</text>
+      <text x="0" y="117">Status Bar</text>
+      <line x1="-5" y1="129" x2="135" y2="129" stroke="#333"/>
+      <text x="0" y="146">Zoom In</text><text x="95" y="146" fill="#606060">Ctrl++</text>
+      <text x="0" y="168">Zoom Out</text><text x="95" y="168" fill="#606060">Ctrl+-</text>
+    </g>
+  </g>
+  
+  <!-- Tools Menu -->
+  <g transform="translate(590,70)">
+    <rect x="0" y="0" width="160" height="35" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="5"/>
+    <text x="80" y="23" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">🔧 Tools</text>
+    
+    <rect x="0" y="40" width="160" height="260" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(15,60)">
+      <text x="0" y="0">Open in FFDec</text><text x="115" y="0" fill="#606060">F5</text>
+      <text x="0" y="22">Run in Player</text><text x="115" y="22" fill="#606060">F6</text>
+      <text x="0" y="44">Run in Ruffle</text><text x="115" y="44" fill="#606060">F7</text>
+      <line x1="-5" y1="56" x2="135" y2="56" stroke="#333"/>
+      <text x="0" y="73">Export Scripts</text>
+      <text x="0" y="95">Export Images</text>
+      <text x="0" y="117">Export Sounds</text>
+      <text x="0" y="139">Export All</text>
+      <line x1="-5" y1="151" x2="135" y2="151" stroke="#333"/>
+      <text x="0" y="168">Deobfuscate</text>
+      <text x="0" y="190">Batch Decompile</text>
+      <line x1="-5" y1="202" x2="135" y2="202" stroke="#333"/>
+      <text x="0" y="219">Configure Tools...</text>
+    </g>
+  </g>
+  
+  <!-- Evony Menu -->
+  <g transform="translate(770,70)">
+    <rect x="0" y="0" width="160" height="35" fill="#00ff00" rx="5"/>
+    <text x="80" y="23" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">⬢ Evony</text>
+    
+    <rect x="0" y="40" width="185" height="300" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="5"/>
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(15,60)">
+      <text x="0" y="0" fill="#00ff00" font-weight="bold">⬢ Borg Mode</text><text x="120" y="0" fill="#00ff00">Ctrl+B</text>
+      <line x1="-5" y1="12" x2="160" y2="12" stroke="#00ff00"/>
+      <text x="0" y="29">Scan Accounts</text>
+      <text x="0" y="51">Class Browser</text>
+      <text x="0" y="73">Protocol Docs</text>
+      <line x1="-5" y1="85" x2="160" y2="85" stroke="#333"/>
+      <text x="0" y="102" fill="#ff6600">Quick Patches</text><text x="140" y="102" fill="#606060">▶</text>
+      <text x="10" y="124" fill="#808080" font-size="10">└ Patch Server URL</text>
+      <text x="10" y="142" fill="#808080" font-size="10">└ Disable Version Check</text>
+      <text x="10" y="160" fill="#808080" font-size="10">└ Enable Debug Mode</text>
+      <text x="10" y="178" fill="#808080" font-size="10">└ Remove Ads</text>
+      <line x1="-5" y1="190" x2="160" y2="190" stroke="#333"/>
+      <text x="0" y="207">Bot Scripts</text><text x="140" y="207" fill="#606060">▶</text>
+      <text x="10" y="225" fill="#808080" font-size="10">└ Farm Script</text>
+      <text x="10" y="243" fill="#808080" font-size="10">└ Build Script</text>
+      <text x="10" y="261" fill="#808080" font-size="10">└ Custom...</text>
+    </g>
+  </g>
+  
+  <!-- Help Menu -->
+  <g transform="translate(950,70)">
+    <rect x="0" y="0" width="120" height="35" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="5"/>
+    <text x="60" y="23" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="14" font-weight="bold">❓ Help</text>
+    
+    <rect x="0" y="40" width="130" height="160" fill="#1a1a1a" stroke="#808080" rx="5"/>
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(15,60)">
+      <text x="0" y="0">Documentation</text><text x="85" y="0" fill="#606060">F1</text>
+      <text x="0" y="22">Keyboard Shortcuts</text>
+      <line x1="-5" y1="34" x2="105" y2="34" stroke="#333"/>
+      <text x="0" y="51">Check Updates</text>
+      <text x="0" y="73">GitHub</text>
+      <line x1="-5" y1="85" x2="105" y2="85" stroke="#333"/>
+      <text x="0" y="102">About</text>
+    </g>
+  </g>
+  
+  <!-- Toolbar Reference -->
+  <rect x="50" y="400" width="1000" height="200" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="550" y="425" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">TOOLBAR BUTTONS</text>
+  
+  <g transform="translate(70,450)" font-family="Arial" font-size="10">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="25" y="30" text-anchor="middle" font-size="20">📁</text>
+    <text x="25" y="60" text-anchor="middle" fill="#808080">Open</text>
+    
+    <rect x="60" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="85" y="30" text-anchor="middle" font-size="20">💾</text>
+    <text x="85" y="60" text-anchor="middle" fill="#808080">Save</text>
+    
+    <rect x="120" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="145" y="30" text-anchor="middle" font-size="20">📂</text>
+    <text x="145" y="60" text-anchor="middle" fill="#808080">Load SWF</text>
+    
+    <line x1="185" y1="0" x2="185" y2="50" stroke="#00ff00" stroke-width="2"/>
+    
+    <rect x="200" y="0" width="50" height="50" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="225" y="30" text-anchor="middle" font-size="20">🔧</text>
+    <text x="225" y="60" text-anchor="middle" fill="#808080">FFDec</text>
+    
+    <rect x="260" y="0" width="50" height="50" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="285" y="30" text-anchor="middle" font-size="20">▶️</text>
+    <text x="285" y="60" text-anchor="middle" fill="#808080">Run</text>
+    
+    <rect x="320" y="0" width="50" height="50" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="345" y="30" text-anchor="middle" font-size="20">🔄</text>
+    <text x="345" y="60" text-anchor="middle" fill="#808080">Reload</text>
+    
+    <rect x="380" y="0" width="50" height="50" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="405" y="30" text-anchor="middle" font-size="20">📊</text>
+    <text x="405" y="60" text-anchor="middle" fill="#808080">Analyze</text>
+    
+    <line x1="445" y1="0" x2="445" y2="50" stroke="#00ff00" stroke-width="2"/>
+    
+    <rect x="460" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="485" y="30" text-anchor="middle" font-size="20">🔑</text>
+    <text x="485" y="60" text-anchor="middle" fill="#808080">SOL</text>
+    
+    <rect x="520" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="545" y="30" text-anchor="middle" font-size="20">📜</text>
+    <text x="545" y="60" text-anchor="middle" fill="#808080">Scripts</text>
+    
+    <rect x="580" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="605" y="30" text-anchor="middle" font-size="20">🎨</text>
+    <text x="605" y="60" text-anchor="middle" fill="#808080">Assets</text>
+    
+    <rect x="640" y="0" width="50" height="50" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="665" y="30" text-anchor="middle" font-size="20">🔍</text>
+    <text x="665" y="60" text-anchor="middle" fill="#808080">Search</text>
+    
+    <line x1="705" y1="0" x2="705" y2="50" stroke="#00ff00" stroke-width="2"/>
+    
+    <rect x="720" y="0" width="60" height="50" fill="#00ff00" rx="5"/>
+    <text x="750" y="30" text-anchor="middle" font-size="20" fill="#0a0a0a">⬢</text>
+    <text x="750" y="60" text-anchor="middle" fill="#00ff00" font-weight="bold">Borg Mode</text>
+    
+    <!-- Runner dropdown -->
+    <text x="820" y="35" fill="#808080">Runner:</text>
+    <rect x="870" y="10" width="120" height="30" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="930" y="30" text-anchor="middle" fill="#e0e0e0" font-size="11">Flash Player 11</text>
+  </g>
+  
+  <!-- Context Menus -->
+  <rect x="50" y="620" width="480" height="200" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="290" y="645" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">CONTEXT MENUS (Right-Click)</text>
+  
+  <g transform="translate(70,665)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="140" height="130" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="70" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Project Tree</text>
+    <text x="15" y="40" fill="#808080">Open</text>
+    <text x="15" y="58" fill="#808080">Rename</text>
+    <text x="15" y="76" fill="#808080">Delete</text>
+    <text x="15" y="94" fill="#808080">Properties</text>
+    <text x="15" y="112" fill="#808080">Export...</text>
+    
+    <rect x="160" y="0" width="140" height="130" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="230" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">SOL List</text>
+    <text x="175" y="40" fill="#808080">Edit</text>
+    <text x="175" y="58" fill="#808080">Export JSON</text>
+    <text x="175" y="76" fill="#808080">Copy Username</text>
+    <text x="175" y="94" fill="#808080">Copy Password</text>
+    <text x="175" y="112" fill="#808080">Launch Bot</text>
+    
+    <rect x="320" y="0" width="140" height="130" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="390" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Console</text>
+    <text x="335" y="40" fill="#808080">Copy</text>
+    <text x="335" y="58" fill="#808080">Select All</text>
+    <text x="335" y="76" fill="#808080">Clear</text>
+    <text x="335" y="94" fill="#808080">Save Log...</text>
+    <text x="335" y="112" fill="#808080">Search...</text>
+  </g>
+  
+  <!-- Status Bar -->
+  <rect x="550" y="620" width="500" height="200" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="10"/>
+  <text x="800" y="645" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="14" font-weight="bold">STATUS BAR SECTIONS</text>
+  
+  <g transform="translate(570,670)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="460" height="35" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <text x="15" y="22" fill="#00ff00">⬢</text>
+    <text x="35" y="22" fill="#808080">Ready</text>
+    
+    <line x1="150" y1="5" x2="150" y2="30" stroke="#333"/>
+    <text x="170" y="22" fill="#808080">EvonyClient.swf</text>
+    
+    <line x1="310" y1="5" x2="310" y2="30" stroke="#333"/>
+    <text x="330" y="22" fill="#808080">Mem: 245 MB</text>
+    
+    <line x1="420" y1="5" x2="420" y2="30" stroke="#333"/>
+    <text x="435" y="22" fill="#606060">v1.0.0</text>
+    
+    <text x="0" y="60" fill="#606060">Section 1: Status message (assimilation progress, errors)</text>
+    <text x="0" y="80" fill="#606060">Section 2: Current file name</text>
+    <text x="0" y="100" fill="#606060">Section 3: Memory usage</text>
+    <text x="0" y="120" fill="#606060">Section 4: Version</text>
+  </g>
+</svg>

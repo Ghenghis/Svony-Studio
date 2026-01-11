@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+    <marker id="arrowCyan" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ffff"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ff6600"/>
+    </marker>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#0a0a0a"/>
+  
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="24" font-weight="bold" filter="url(#glow)">⬢ SVONY STUDIO - DATA FLOW</text>
+  <text x="600" y="62" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">"How Data Moves Through the Collective"</text>
+  
+  <!-- Input Sources (Left) -->
+  <rect x="30" y="90" width="200" height="380" fill="none" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="130" y="115" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="14" font-weight="bold">INPUT SOURCES</text>
+  
+  <!-- SWF Input -->
+  <g transform="translate(50, 135)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="14" font-weight="bold">📄 SWF Files</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">EvonyClient.swf</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">AutoEvony2.swf</text>
+  </g>
+  
+  <!-- SOL Input -->
+  <g transform="translate(50, 220)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="14" font-weight="bold">🔑 SOL Files</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Flash Cookies</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">%APPDATA%/...</text>
+  </g>
+  
+  <!-- Bot Scripts Input -->
+  <g transform="translate(50, 305)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="14" font-weight="bold">📜 Bot Scripts</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">*.txt files</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">User scripts</text>
+  </g>
+  
+  <!-- User Config Input -->
+  <g transform="translate(50, 390)">
+    <rect x="0" y="0" width="160" height="60" fill="#1a1a1a" stroke="#808080" stroke-width="1" rx="8"/>
+    <text x="80" y="22" text-anchor="middle" fill="#808080" font-family="Arial" font-size="12">⚙️ Config</text>
+    <text x="80" y="42" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">config.json</text>
+  </g>
+  
+  <!-- Processing Engine (Center) -->
+  <rect x="280" y="90" width="640" height="480" fill="none" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="600" y="115" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">⬢ PROCESSING ENGINE</text>
+  
+  <!-- SWF Processing Pipeline -->
+  <rect x="310" y="135" width="280" height="200" fill="#1a1a1a" stroke="#00ff00" stroke-width="1" rx="8"/>
+  <text x="450" y="158" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="12" font-weight="bold">SWF PIPELINE</text>
+  
+  <g transform="translate(330, 170)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="100" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="50" y="15" text-anchor="middle" fill="#00ff00">LOAD</text>
+    <text x="50" y="28" text-anchor="middle" fill="#606060">Read Header</text>
+    
+    <rect x="0" y="45" width="100" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="50" y="60" text-anchor="middle" fill="#00ff00">DECOMPRESS</text>
+    <text x="50" y="73" text-anchor="middle" fill="#606060">ZLIB/LZMA</text>
+    
+    <rect x="0" y="90" width="100" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="50" y="105" text-anchor="middle" fill="#00ff00">PARSE</text>
+    <text x="50" y="118" text-anchor="middle" fill="#606060">Tags/ABC</text>
+    
+    <rect x="0" y="135" width="100" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="50" y="150" text-anchor="middle" fill="#00ff00">ANALYZE</text>
+    <text x="50" y="163" text-anchor="middle" fill="#606060">Classes/Patterns</text>
+    
+    <rect x="140" y="0" width="100" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="190" y="15" text-anchor="middle" fill="#00ffff">DECOMPILE</text>
+    <text x="190" y="28" text-anchor="middle" fill="#606060">FFDec CLI</text>
+    
+    <rect x="140" y="45" width="100" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="190" y="60" text-anchor="middle" fill="#00ffff">SEARCH</text>
+    <text x="190" y="73" text-anchor="middle" fill="#606060">Patterns</text>
+    
+    <rect x="140" y="90" width="100" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="190" y="105" text-anchor="middle" fill="#00ffff">EXTRACT</text>
+    <text x="190" y="118" text-anchor="middle" fill="#606060">Assets</text>
+    
+    <rect x="140" y="135" width="100" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="190" y="150" text-anchor="middle" fill="#00ffff">PATCH</text>
+    <text x="190" y="163" text-anchor="middle" fill="#606060">Modify</text>
+  </g>
+  
+  <!-- Flow arrows in SWF Pipeline -->
+  <line x1="430" y1="200" x2="460" y2="200" stroke="#00ff00" stroke-width="1" marker-end="url(#arrowGreen)"/>
+  <line x1="380" y1="215" x2="380" y2="235" stroke="#00ff00" stroke-width="1" marker-end="url(#arrowGreen)"/>
+  <line x1="380" y1="260" x2="380" y2="280" stroke="#00ff00" stroke-width="1" marker-end="url(#arrowGreen)"/>
+  <line x1="380" y1="305" x2="380" y2="325" stroke="#00ff00" stroke-width="1" marker-end="url(#arrowGreen)"/>
+  
+  <!-- SOL Processing Pipeline -->
+  <rect x="310" y="350" width="280" height="130" fill="#1a1a1a" stroke="#00ff00" stroke-width="1" rx="8"/>
+  <text x="450" y="373" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="12" font-weight="bold">SOL PIPELINE</text>
+  
+  <g transform="translate(330, 385)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="70" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="35" y="15" text-anchor="middle" fill="#00ff00">SCAN</text>
+    <text x="35" y="28" text-anchor="middle" fill="#606060">Find .sol</text>
+    
+    <rect x="80" y="0" width="70" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="115" y="15" text-anchor="middle" fill="#00ff00">PARSE</text>
+    <text x="115" y="28" text-anchor="middle" fill="#606060">AMF/Py3AMF</text>
+    
+    <rect x="160" y="0" width="70" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="195" y="15" text-anchor="middle" fill="#00ff00">EXTRACT</text>
+    <text x="195" y="28" text-anchor="middle" fill="#606060">Accounts</text>
+    
+    <rect x="0" y="45" width="70" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="35" y="60" text-anchor="middle" fill="#00ffff">EDIT</text>
+    <text x="35" y="73" text-anchor="middle" fill="#606060">Modify</text>
+    
+    <rect x="80" y="45" width="70" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="115" y="60" text-anchor="middle" fill="#00ffff">EXPORT</text>
+    <text x="115" y="73" text-anchor="middle" fill="#606060">JSON</text>
+    
+    <rect x="160" y="45" width="70" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="195" y="60" text-anchor="middle" fill="#00ffff">SAVE</text>
+    <text x="195" y="73" text-anchor="middle" fill="#606060">Write .sol</text>
+  </g>
+  
+  <!-- Flow arrows in SOL Pipeline -->
+  <line x1="400" y1="420" x2="408" y2="420" stroke="#00ff00" stroke-width="1" marker-end="url(#arrowGreen)"/>
+  <line x1="480" y1="420" x2="488" y2="420" stroke="#00ff00" stroke-width="1" marker-end="url(#arrowGreen)"/>
+  
+  <!-- Central Data Store -->
+  <rect x="620" y="135" width="270" height="345" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="8"/>
+  <text x="755" y="158" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="12" font-weight="bold">DATA STORE</text>
+  
+  <g transform="translate(640, 175)" font-family="Arial" font-size="10">
+    <!-- SWF Info -->
+    <rect x="0" y="0" width="110" height="65" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="55" y="18" text-anchor="middle" fill="#00ff00" font-weight="bold">SWF Info</text>
+    <text x="55" y="35" text-anchor="middle" fill="#606060">Version</text>
+    <text x="55" y="50" text-anchor="middle" fill="#606060">Tags/Classes</text>
+    
+    <!-- Scripts -->
+    <rect x="120" y="0" width="110" height="65" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="175" y="18" text-anchor="middle" fill="#00ff00" font-weight="bold">Scripts</text>
+    <text x="175" y="35" text-anchor="middle" fill="#606060">ActionScript</text>
+    <text x="175" y="50" text-anchor="middle" fill="#606060">P-code</text>
+    
+    <!-- Assets -->
+    <rect x="0" y="75" width="110" height="65" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="55" y="93" text-anchor="middle" fill="#00ff00" font-weight="bold">Assets</text>
+    <text x="55" y="110" text-anchor="middle" fill="#606060">Images</text>
+    <text x="55" y="125" text-anchor="middle" fill="#606060">Sounds</text>
+    
+    <!-- Accounts -->
+    <rect x="120" y="75" width="110" height="65" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="175" y="93" text-anchor="middle" fill="#00ff00" font-weight="bold">Accounts</text>
+    <text x="175" y="110" text-anchor="middle" fill="#606060">Usernames</text>
+    <text x="175" y="125" text-anchor="middle" fill="#606060">Servers</text>
+    
+    <!-- Analysis Results -->
+    <rect x="0" y="150" width="110" height="65" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="55" y="168" text-anchor="middle" fill="#00ffff" font-weight="bold">Analysis</text>
+    <text x="55" y="185" text-anchor="middle" fill="#606060">Patterns</text>
+    <text x="55" y="200" text-anchor="middle" fill="#606060">Findings</text>
+    
+    <!-- Project State -->
+    <rect x="120" y="150" width="110" height="65" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="175" y="168" text-anchor="middle" fill="#00ffff" font-weight="bold">Project</text>
+    <text x="175" y="185" text-anchor="middle" fill="#606060">Structure</text>
+    <text x="175" y="200" text-anchor="middle" fill="#606060">Settings</text>
+    
+    <!-- Search Results -->
+    <rect x="60" y="225" width="110" height="55" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="115" y="243" text-anchor="middle" fill="#00ffff" font-weight="bold">Search</text>
+    <text x="115" y="263" text-anchor="middle" fill="#606060">Results Cache</text>
+  </g>
+  
+  <!-- Output Destinations (Right) -->
+  <rect x="970" y="90" width="200" height="480" fill="none" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="1070" y="115" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">OUTPUT</text>
+  
+  <!-- UI Display -->
+  <g transform="translate(990, 135)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="14" font-weight="bold">🖥️ UI Display</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Overview Tab</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Panels/Tables</text>
+  </g>
+  
+  <!-- Exported Scripts -->
+  <g transform="translate(990, 220)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="14" font-weight="bold">📜 Scripts</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Decompiled .as</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">exports/</text>
+  </g>
+  
+  <!-- Exported Assets -->
+  <g transform="translate(990, 305)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="14" font-weight="bold">🎨 Assets</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">PNG/JPG/MP3</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">assets/</text>
+  </g>
+  
+  <!-- Patched SWF -->
+  <g transform="translate(990, 390)">
+    <rect x="0" y="0" width="160" height="70" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="8"/>
+    <text x="80" y="25" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="14" font-weight="bold">📦 Patched SWF</text>
+    <text x="80" y="45" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Modified Client</text>
+    <text x="80" y="60" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">builds/</text>
+  </g>
+  
+  <!-- JSON Export -->
+  <g transform="translate(990, 475)">
+    <rect x="0" y="0" width="160" height="60" fill="#1a1a1a" stroke="#808080" stroke-width="1" rx="8"/>
+    <text x="80" y="22" text-anchor="middle" fill="#808080" font-family="Arial" font-size="12">📋 JSON Export</text>
+    <text x="80" y="42" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">Accounts/Analysis</text>
+  </g>
+  
+  <!-- Main Flow Arrows -->
+  <!-- Input to Processing -->
+  <line x1="210" y1="170" x2="305" y2="235" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+  <line x1="210" y1="255" x2="305" y2="255" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+  <line x1="210" y1="340" x2="305" y2="415" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+  
+  <!-- SWF Pipeline to Data Store -->
+  <line x1="590" y1="235" x2="615" y2="235" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  
+  <!-- SOL Pipeline to Data Store -->
+  <line x1="590" y1="415" x2="615" y2="350" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  
+  <!-- Data Store to Output -->
+  <line x1="890" y1="200" x2="985" y2="170" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <line x1="890" y1="260" x2="985" y2="255" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <line x1="890" y1="330" x2="985" y2="340" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  <line x1="890" y1="400" x2="985" y2="425" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  
+  <!-- Evony-Specific Flow (Bottom) -->
+  <rect x="280" y="590" width="640" height="180" fill="none" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="600" y="615" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="14" font-weight="bold">EVONY-SPECIFIC ANALYSIS</text>
+  
+  <g transform="translate(310, 640)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="120" height="50" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="60" y="20" text-anchor="middle" fill="#ff6600">SharedObject</text>
+    <text x="60" y="38" text-anchor="middle" fill="#606060">Finder</text>
+    
+    <rect x="140" y="0" width="120" height="50" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="200" y="20" text-anchor="middle" fill="#ff6600">Network Call</text>
+    <text x="200" y="38" text-anchor="middle" fill="#606060">Scanner</text>
+    
+    <rect x="280" y="0" width="120" height="50" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="340" y="20" text-anchor="middle" fill="#ff6600">Crypto</text>
+    <text x="340" y="38" text-anchor="middle" fill="#606060">Detector</text>
+    
+    <rect x="420" y="0" width="120" height="50" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="480" y="20" text-anchor="middle" fill="#ff6600">Class</text>
+    <text x="480" y="38" text-anchor="middle" fill="#606060">Mapper</text>
+    
+    <rect x="560" y="0" width="120" height="50" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="620" y="20" text-anchor="middle" fill="#ff6600">Protocol</text>
+    <text x="620" y="38" text-anchor="middle" fill="#606060">Analyzer</text>
+    
+    <!-- Analysis Results -->
+    <rect x="200" y="70" width="280" height="50" fill="#0a0a0a" stroke="#ff6600" stroke-width="2" rx="5"/>
+    <text x="340" y="90" text-anchor="middle" fill="#ff6600" font-weight="bold">⬢ BORG MODE OUTPUT</text>
+    <text x="340" y="108" text-anchor="middle" fill="#808080">Complete Evony Analysis Report</text>
+  </g>
+  
+  <!-- Arrows to Evony Analysis -->
+  <line x1="600" y1="480" x2="600" y2="585" stroke="#ff6600" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrowOrange)"/>
+  
+  <!-- Legend -->
+  <rect x="30" y="800" width="1140" height="80" fill="#0a0a0a" stroke="#333" stroke-width="1" rx="5"/>
+  <text x="60" y="825" fill="#00ff00" font-family="Consolas, monospace" font-size="12">DATA FLOW LEGEND:</text>
+  
+  <g transform="translate(200, 815)" font-family="Arial" font-size="11">
+    <line x1="0" y1="10" x2="40" y2="10" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="50" y="15" fill="#e0e0e0">Input Flow</text>
+    
+    <line x1="150" y1="10" x2="190" y2="10" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="200" y="15" fill="#e0e0e0">Processing Flow</text>
+    
+    <line x1="330" y1="10" x2="370" y2="10" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    <text x="380" y="15" fill="#e0e0e0">Output Flow</text>
+    
+    <line x1="500" y1="10" x2="540" y2="10" stroke="#ff6600" stroke-width="2" stroke-dasharray="5,5" marker-end="url(#arrowOrange)"/>
+    <text x="550" y="15" fill="#e0e0e0">Analysis Path</text>
+  </g>
+  
+  <g transform="translate(200, 850)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0">All data flows through the central Data Store • Evony analysis uses specialized pattern detection • Borg Mode combines all analysis pipelines</text>
+  </g>
+</svg>

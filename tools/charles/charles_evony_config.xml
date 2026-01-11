@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Charles Proxy Configuration for Evony Traffic Capture
+    
+    Import this into Charles: Tools > Import/Export Settings > Import
+    Or manually configure using the settings below.
+-->
+<charles-proxy-settings version="5.0">
+
+  <!-- SSL Proxying Settings -->
+  <ssl>
+    <locations>
+      <location>
+        <host>*.evony.com</host>
+        <port>443</port>
+      </location>
+      <location>
+        <host>216.66.17.*</host>
+        <port>443</port>
+      </location>
+      <location>
+        <host>cc2.evony.com</host>
+        <port>443</port>
+      </location>
+      <location>
+        <host>user.evony.com</host>
+        <port>443</port>
+      </location>
+    </locations>
+  </ssl>
+
+  <!-- Recording Settings - Focus on Evony -->
+  <recording>
+    <include>
+      <location>
+        <protocol>any</protocol>
+        <host>*.evony.com</host>
+        <port>*</port>
+        <path>*</path>
+      </location>
+      <location>
+        <protocol>any</protocol>
+        <host>216.66.17.*</host>
+        <port>*</port>
+        <path>*</path>
+      </location>
+    </include>
+  </recording>
+
+  <!-- AMF Content Viewer -->
+  <viewers>
+    <amf enabled="true"/>
+    <hex enabled="true"/>
+    <raw enabled="true"/>
+  </viewers>
+
+</charles-proxy-settings>

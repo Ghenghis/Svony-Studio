@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="900" fill="#0a0a0a"/>
+  
+  <!-- Title -->
+  <text x="500" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="24" font-weight="bold" filter="url(#glow)">⬢ SOL FILE STRUCTURE (Flash Cookies)</text>
+  <text x="500" y="65" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">"Local Shared Objects - Account Data Storage"</text>
+  
+  <!-- Left Side - SOL Structure -->
+  <rect x="30" y="90" width="450" height="780" fill="none" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="255" y="115" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="16" font-weight="bold">SOL FILE LAYOUT</text>
+  
+  <!-- Header -->
+  <rect x="50" y="130" width="410" height="140" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="8"/>
+  <text x="255" y="155" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="14" font-weight="bold">HEADER (16 bytes)</text>
+  
+  <g transform="translate(70, 170)" font-family="Consolas, monospace" font-size="11">
+    <rect x="0" y="0" width="80" height="25" fill="#2a2a2a" stroke="#ff6600"/>
+    <text x="40" y="17" text-anchor="middle" fill="#ff6600">Magic</text>
+    
+    <rect x="90" y="0" width="280" height="25" fill="#0a0a0a" stroke="#333"/>
+    <text x="230" y="17" text-anchor="middle" fill="#808080" font-size="10">0x00 0xBF (2 bytes)</text>
+    
+    <rect x="0" y="30" width="80" height="25" fill="#2a2a2a" stroke="#ff6600"/>
+    <text x="40" y="47" text-anchor="middle" fill="#ff6600">Length</text>
+    
+    <rect x="90" y="30" width="280" height="25" fill="#0a0a0a" stroke="#333"/>
+    <text x="230" y="47" text-anchor="middle" fill="#808080" font-size="10">File size (4 bytes, big-endian)</text>
+    
+    <rect x="0" y="60" width="80" height="25" fill="#2a2a2a" stroke="#ff6600"/>
+    <text x="40" y="77" text-anchor="middle" fill="#ff6600">Signature</text>
+    
+    <rect x="90" y="60" width="280" height="25" fill="#0a0a0a" stroke="#333"/>
+    <text x="230" y="77" text-anchor="middle" fill="#808080" font-size="10">"TCSO" (4 bytes) - identifies SOL</text>
+  </g>
+  
+  <!-- Metadata -->
+  <rect x="50" y="280" width="410" height="100" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="8"/>
+  <text x="255" y="305" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">METADATA</text>
+  
+  <g transform="translate(70, 320)" font-family="Consolas, monospace" font-size="11">
+    <rect x="0" y="0" width="80" height="25" fill="#2a2a2a" stroke="#00ffff"/>
+    <text x="40" y="17" text-anchor="middle" fill="#00ffff">Name</text>
+    
+    <rect x="90" y="0" width="280" height="25" fill="#0a0a0a" stroke="#333"/>
+    <text x="230" y="17" text-anchor="middle" fill="#808080" font-size="10">Object name (e.g., "cevony_sol")</text>
+    
+    <rect x="0" y="30" width="80" height="25" fill="#2a2a2a" stroke="#00ffff"/>
+    <text x="40" y="47" text-anchor="middle" fill="#00ffff">Padding</text>
+    
+    <rect x="90" y="30" width="280" height="25" fill="#0a0a0a" stroke="#333"/>
+    <text x="230" y="47" text-anchor="middle" fill="#808080" font-size="10">AMF version marker (3 = AMF3)</text>
+  </g>
+  
+  <!-- AMF Data -->
+  <rect x="50" y="390" width="410" height="460" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+  <text x="255" y="415" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">AMF DATA (Variable)</text>
+  
+  <!-- Key-Value Pairs -->
+  <g transform="translate(70, 435)">
+    <rect x="0" y="0" width="370" height="40" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="185" y="15" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="11" font-weight="bold">Key-Value Pair Structure</text>
+    <text x="185" y="32" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="10">[Name Length][Name][Type][Value]</text>
+  </g>
+  
+  <!-- Evony Account Data -->
+  <g transform="translate(70, 490)">
+    <rect x="0" y="0" width="370" height="340" fill="#0a0a0a" stroke="#ff6600" stroke-width="2" rx="5"/>
+    <text x="185" y="22" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="12" font-weight="bold">⬢ EVONY ACCOUNT DATA</text>
+    
+    <g font-family="Consolas" font-size="10" fill="#e0e0e0">
+      <text x="20" y="50" fill="#00ff00">username:</text>
+      <text x="120" y="50" fill="#808080">"player@email.com"</text>
+      
+      <text x="20" y="75" fill="#00ff00">password:</text>
+      <text x="120" y="75" fill="#808080">"encrypted_or_plain"</text>
+      
+      <text x="20" y="100" fill="#00ff00">server:</text>
+      <text x="120" y="100" fill="#808080">"cc2"</text>
+      
+      <text x="20" y="125" fill="#00ff00">serverIp:</text>
+      <text x="120" y="125" fill="#808080">"192.168.1.1"</text>
+      
+      <text x="20" y="150" fill="#00ff00">playerId:</text>
+      <text x="120" y="150" fill="#808080">"12345678"</text>
+      
+      <text x="20" y="175" fill="#00ff00">playerName:</text>
+      <text x="120" y="175" fill="#808080">"Borg"</text>
+      
+      <text x="20" y="200" fill="#00ff00">alliance:</text>
+      <text x="120" y="200" fill="#808080">"TheCollective"</text>
+      
+      <text x="20" y="225" fill="#00ff00">lastLogin:</text>
+      <text x="120" y="225" fill="#808080">"2026-01-02T12:00:00"</text>
+      
+      <text x="20" y="250" fill="#00ff00">autoLogin:</text>
+      <text x="120" y="250" fill="#808080">true</text>
+      
+      <text x="20" y="275" fill="#00ff00">rememberPass:</text>
+      <text x="120" y="275" fill="#808080">true</text>
+      
+      <text x="20" y="300" fill="#00ff00">settings:</text>
+      <text x="120" y="300" fill="#808080">{...}</text>
+      
+      <text x="20" y="325" fill="#00ff00">cache:</text>
+      <text x="120" y="325" fill="#808080">{...}</text>
+    </g>
+  </g>
+  
+  <!-- Right Side - AMF Types & Locations -->
+  
+  <!-- AMF Types -->
+  <rect x="520" y="90" width="450" height="280" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="745" y="115" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">AMF3 DATA TYPES</text>
+  
+  <g transform="translate(540, 135)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="200" height="220" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="100" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Simple Types</text>
+    
+    <text x="15" y="45" fill="#ff6600">0x00</text><text x="55" y="45" fill="#808080">Undefined</text>
+    <text x="15" y="63" fill="#ff6600">0x01</text><text x="55" y="63" fill="#808080">Null</text>
+    <text x="15" y="81" fill="#ff6600">0x02</text><text x="55" y="81" fill="#808080">False</text>
+    <text x="15" y="99" fill="#ff6600">0x03</text><text x="55" y="99" fill="#808080">True</text>
+    <text x="15" y="117" fill="#ff6600">0x04</text><text x="55" y="117" fill="#808080">Integer</text>
+    <text x="15" y="135" fill="#ff6600">0x05</text><text x="55" y="135" fill="#808080">Double</text>
+    <text x="15" y="153" fill="#ff6600">0x06</text><text x="55" y="153" fill="#808080">String</text>
+    <text x="15" y="171" fill="#ff6600">0x07</text><text x="55" y="171" fill="#808080">XML Doc</text>
+    <text x="15" y="189" fill="#ff6600">0x08</text><text x="55" y="189" fill="#808080">Date</text>
+    <text x="15" y="207" fill="#ff6600">0x09</text><text x="55" y="207" fill="#808080">Array</text>
+    
+    <rect x="210" y="0" width="200" height="220" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="310" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Complex Types</text>
+    
+    <text x="225" y="45" fill="#ff6600">0x0A</text><text x="265" y="45" fill="#808080">Object</text>
+    <text x="225" y="63" fill="#ff6600">0x0B</text><text x="265" y="63" fill="#808080">XML</text>
+    <text x="225" y="81" fill="#ff6600">0x0C</text><text x="265" y="81" fill="#808080">ByteArray</text>
+    <text x="225" y="99" fill="#ff6600">0x0D</text><text x="265" y="99" fill="#808080">Vector&lt;int&gt;</text>
+    <text x="225" y="117" fill="#ff6600">0x0E</text><text x="265" y="117" fill="#808080">Vector&lt;uint&gt;</text>
+    <text x="225" y="135" fill="#ff6600">0x0F</text><text x="265" y="135" fill="#808080">Vector&lt;double&gt;</text>
+    <text x="225" y="153" fill="#ff6600">0x10</text><text x="265" y="153" fill="#808080">Vector&lt;object&gt;</text>
+    <text x="225" y="171" fill="#ff6600">0x11</text><text x="265" y="171" fill="#808080">Dictionary</text>
+    <text x="225" y="189" fill="#606060" font-size="9">Used for complex</text>
+    <text x="225" y="203" fill="#606060" font-size="9">account settings</text>
+  </g>
+  
+  <!-- SOL Locations -->
+  <rect x="520" y="390" width="450" height="210" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="745" y="415" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="14" font-weight="bold">📁 SOL FILE LOCATIONS</text>
+  
+  <g transform="translate(540, 440)" font-family="Consolas" font-size="10">
+    <text x="0" y="0" fill="#00ff00" font-weight="bold">Windows:</text>
+    <text x="0" y="18" fill="#808080">%APPDATA%\Macromedia\Flash Player\#SharedObjects\</text>
+    <text x="0" y="33" fill="#606060">&lt;random&gt;\&lt;domain&gt;\&lt;name&gt;.sol</text>
+    
+    <text x="0" y="60" fill="#00ff00" font-weight="bold">macOS:</text>
+    <text x="0" y="78" fill="#808080">~/Library/Preferences/Macromedia/Flash Player/</text>
+    <text x="0" y="93" fill="#606060">#SharedObjects/&lt;random&gt;/...</text>
+    
+    <text x="0" y="120" fill="#00ff00" font-weight="bold">Linux:</text>
+    <text x="0" y="138" fill="#808080">~/.macromedia/Flash_Player/#SharedObjects/</text>
+    
+    <text x="0" y="165" fill="#00ffff" font-weight="bold">Evony Domains:</text>
+    <text x="0" y="183" fill="#606060">evony.com, cevony, localhost, 127.0.0.1</text>
+  </g>
+  
+  <!-- Svony Studio Features -->
+  <rect x="520" y="620" width="450" height="250" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="745" y="645" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">⬢ SVONY SOL FEATURES</text>
+  
+  <g transform="translate(540, 670)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="200" height="35" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="100" y="22" text-anchor="middle" fill="#00ff00" font-weight="bold">🔍 Auto-Scan</text>
+    
+    <rect x="210" y="0" width="200" height="35" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="310" y="22" text-anchor="middle" fill="#00ff00" font-weight="bold">📊 Parse &amp; Display</text>
+    
+    <rect x="0" y="45" width="200" height="35" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="100" y="67" text-anchor="middle" fill="#00ffff" font-weight="bold">✏️ Edit Values</text>
+    
+    <rect x="210" y="45" width="200" height="35" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="310" y="67" text-anchor="middle" fill="#00ffff" font-weight="bold">📤 Export JSON</text>
+    
+    <rect x="0" y="90" width="200" height="35" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="100" y="112" text-anchor="middle" fill="#ff6600" font-weight="bold">💾 Save SOL</text>
+    
+    <rect x="210" y="90" width="200" height="35" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="310" y="112" text-anchor="middle" fill="#ff6600" font-weight="bold">🗃️ SQLite DB</text>
+    
+    <rect x="105" y="135" width="200" height="35" fill="#00ff00" rx="5"/>
+    <text x="205" y="157" text-anchor="middle" fill="#0a0a0a" font-weight="bold">⬢ Launch Bot</text>
+    
+    <text x="0" y="190" fill="#808080" font-size="10">Uses Py3AMF library for parsing and writing SOL files</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="30" y="875" width="940" height="20" fill="#0a0a0a" stroke="#333" stroke-width="1" rx="3"/>
+  <g transform="translate(50, 883)" font-family="Arial" font-size="10">
+    <rect x="0" y="2" width="12" height="12" fill="none" stroke="#ff6600" stroke-width="2"/>
+    <text x="20" y="12" fill="#e0e0e0">Header</text>
+    <rect x="90" y="2" width="12" height="12" fill="none" stroke="#00ffff" stroke-width="2"/>
+    <text x="110" y="12" fill="#e0e0e0">Metadata</text>
+    <rect x="200" y="2" width="12" height="12" fill="none" stroke="#00ff00" stroke-width="2"/>
+    <text x="220" y="12" fill="#e0e0e0">Data</text>
+    <text x="320" y="12" fill="#808080">|</text>
+    <text x="340" y="12" fill="#808080">Format: AMF0/AMF3 (Action Message Format) - Adobe Spec</text>
+  </g>
+</svg>

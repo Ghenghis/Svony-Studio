@@ -1,0 +1,105 @@
+# Docker Ignore File for Svony Studio
+# Exclude files not needed in container
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+
+# Documentation build
+docs/_build/
+site/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.swf
+*.sol
+projects/
+exports/
+data/
+*.7z
+*.zip
+*.tar.gz
+
+# Java build artifacts
+*.class
+*.jar
+target/
+
+# Benchmarks
+.benchmarks/
+
+# Installer files
+*.exe
+*.msi
+*.dmg
+
+# Large files
+*.psd
+*.ai
+*.mp4
+*.mov
+
+# Test files
+testdata/
+testlib/
+test/
+
+# Ant build
+antlib/
+
+# Graphics source
+graphics/*.xcf
+graphics/*.psd

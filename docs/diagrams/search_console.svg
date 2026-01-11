@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 700" width="950" height="700">
+  <rect width="950" height="700" fill="#0a0a0a"/>
+  <text x="475" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ SEARCH &amp; CONSOLE PANEL</text>
+  <text x="475" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Code Search and Analysis Output"</text>
+  
+  <!-- Search Tab -->
+  <rect x="30" y="75" width="440" height="280" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="250" y="100" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">🔍 SEARCH TAB</text>
+  
+  <g transform="translate(45,115)" font-family="Consolas" font-size="10">
+    <!-- Search input -->
+    <rect x="0" y="0" width="320" height="28" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="10" y="18" fill="#e0e0e0">SharedObject</text>
+    
+    <rect x="330" y="0" width="80" height="28" fill="#00ff00" rx="3"/>
+    <text x="370" y="18" text-anchor="middle" fill="#0a0a0a" font-weight="bold">Search</text>
+    
+    <!-- Options -->
+    <text x="0" y="50" fill="#808080">☑ Case sensitive</text>
+    <text x="120" y="50" fill="#808080">☐ Regex</text>
+    <text x="200" y="50" fill="#808080">☑ Whole word</text>
+    <text x="310" y="50" fill="#606060">In: All scripts</text>
+    
+    <!-- Results -->
+    <rect x="0" y="65" width="410" height="175" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="10" y="85" fill="#00ff00">Found 12 matches in 5 files:</text>
+    
+    <text x="15" y="108" fill="#ff6600">📄 Main.as</text><text x="150" y="108" fill="#808080">(3 matches)</text>
+    <text x="25" y="123" fill="#00ffff">Line 9:</text><text x="65" y="123" fill="#e0e0e0">_sol = </text><text x="110" y="123" fill="#00ff00">SharedObject</text><text x="185" y="123" fill="#e0e0e0">.getLocal(...</text>
+    <text x="25" y="138" fill="#00ffff">Line 45:</text><text x="72" y="138" fill="#e0e0e0">var so:</text><text x="115" y="138" fill="#00ff00">SharedObject</text><text x="190" y="138" fill="#e0e0e0"> = ...</text>
+    <text x="25" y="153" fill="#00ffff">Line 78:</text><text x="72" y="153" fill="#e0e0e0">if (</text><text x="95" y="153" fill="#00ff00">SharedObject</text><text x="170" y="153" fill="#e0e0e0">.flush()...</text>
+    
+    <text x="15" y="176" fill="#ff6600">📄 LoginManager.as</text><text x="180" y="176" fill="#808080">(4 matches)</text>
+    <text x="25" y="191" fill="#00ffff">Line 12:</text><text x="72" y="191" fill="#e0e0e0">import flash.net.</text><text x="175" y="191" fill="#00ff00">SharedObject</text><text x="250" y="191" fill="#e0e0e0">;</text>
+    
+    <text x="15" y="214" fill="#ff6600">📄 AccountManager.as</text><text x="195" y="214" fill="#808080">(5 matches)</text>
+    <text x="25" y="229" fill="#808080">...</text>
+  </g>
+  
+  <!-- Console Tab -->
+  <rect x="480" y="75" width="440" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="700" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📟 CONSOLE TAB</text>
+  
+  <g transform="translate(495,115)" font-family="Consolas" font-size="10">
+    <!-- Console output -->
+    <rect x="0" y="0" width="410" height="215" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <text x="10" y="18" fill="#00ff00">[14:32:15] ⬢ Svony Studio v1.0.0 initialized</text>
+    <text x="10" y="36" fill="#808080">[14:32:16] Scanning for SOL files...</text>
+    <text x="10" y="54" fill="#00ffff">[14:32:17] Found 5 accounts in SOL data</text>
+    <text x="10" y="72" fill="#808080">[14:33:45] Loading: EvonyClient.swf</text>
+    <text x="10" y="90" fill="#00ffff">[14:33:46] SWF Version: 11</text>
+    <text x="10" y="108" fill="#00ffff">[14:33:46] Compression: LZMA</text>
+    <text x="10" y="126" fill="#00ffff">[14:33:46] File size: 4.2 MB</text>
+    <text x="10" y="144" fill="#808080">[14:33:47] Decompiling with FFDec...</text>
+    <text x="10" y="162" fill="#00ff00">[14:33:52] ✓ Extracted 124 scripts</text>
+    <text x="10" y="180" fill="#00ff00">[14:33:52] ✓ Extracted 247 images</text>
+    <text x="10" y="198" fill="#00ff00">[14:33:52] ✓ Extracted 32 sounds</text>
+    
+    <!-- Buttons -->
+    <rect x="0" y="225" width="60" height="25" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="30" y="241" text-anchor="middle" fill="#00ffff">Clear</text>
+    
+    <rect x="70" y="225" width="60" height="25" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="100" y="241" text-anchor="middle" fill="#ff6600">Save</text>
+    
+    <rect x="140" y="225" width="60" height="25" fill="#2a2a2a" stroke="#808080" rx="3"/>
+    <text x="170" y="241" text-anchor="middle" fill="#808080">Copy</text>
+    
+    <text x="240" y="241" fill="#606060">Log level:</text>
+    <rect x="295" y="225" width="70" height="25" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="330" y="241" text-anchor="middle" fill="#00ff00">All</text>
+  </g>
+  
+  <!-- Borg Mode Analysis -->
+  <rect x="30" y="375" width="890" height="300" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="475" y="400" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⬢ BORG MODE ANALYSIS OUTPUT</text>
+  
+  <g transform="translate(50,420)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="850" height="235" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    
+    <text x="10" y="20" fill="#00ff00" font-weight="bold">═══════════════════════════════════════════════════════════════════════════</text>
+    <text x="10" y="38" fill="#00ff00" font-weight="bold">⬢ BORG MODE - COMPLETE ASSIMILATION REPORT</text>
+    <text x="10" y="56" fill="#00ff00" font-weight="bold">═══════════════════════════════════════════════════════════════════════════</text>
+    
+    <text x="10" y="80" fill="#ff6600" font-weight="bold">[ SharedObject Analysis ]</text>
+    <text x="20" y="98" fill="#808080">• Found cevony_sol references in 3 classes</text>
+    <text x="20" y="116" fill="#808080">• Extracted 5 account credentials</text>
+    <text x="20" y="134" fill="#808080">• Server endpoints: svr1, svr3, svr8, svr12</text>
+    
+    <text x="10" y="158" fill="#00ffff" font-weight="bold">[ Network Analysis ]</text>
+    <text x="20" y="176" fill="#808080">• Socket connections: 443/TCP (SSL)</text>
+    <text x="20" y="194" fill="#808080">• HTTP endpoints: /login.php, /update.php</text>
+    <text x="20" y="212" fill="#808080">• Protocol: AMF3 over TCP</text>
+    
+    <text x="450" y="80" fill="#00ff00" font-weight="bold">[ Crypto Analysis ]</text>
+    <text x="460" y="98" fill="#808080">• MD5 used for password hashing</text>
+    <text x="460" y="116" fill="#808080">• No additional encryption detected</text>
+    
+    <text x="450" y="140" fill="#808080" font-weight="bold">[ Class Summary ]</text>
+    <text x="460" y="158" fill="#808080">• com.evony.* : 78 classes</text>
+    <text x="460" y="176" fill="#808080">• autoevony.* : 32 classes</text>
+    <text x="460" y="194" fill="#808080">• roboevony.* : 14 classes</text>
+    
+    <text x="10" y="230" fill="#00ff00" font-weight="bold">═══════════════════════════════════════════════════════════════════════════</text>
+  </g>
+</svg>

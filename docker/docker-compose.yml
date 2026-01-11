@@ -1,0 +1,175 @@
+# Svony Studio - Docker Compose Configuration
+# Enterprise-grade multi-service deployment
+
+version: '3.9'
+
+services:
+  # ============================================
+  # Main Application
+  # ============================================
+  svony-studio:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: production
+    image: svony-studio:latest
+    container_name: svony-studio
+    restart: unless-stopped
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+      - SVONY_DATA_DIR=/app/data
+      - SVONY_LOG_LEVEL=INFO
+      - TOR_SOCKS_HOST=tor-proxy
+      - TOR_SOCKS_PORT=9050
+    volumes:
+      - ../projects:/app/projects
+      - ../data:/app/data
+      - ../logs:/app/logs
+      - ../exports:/app/exports
+      # For GUI on Linux
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ${HOME}/.Xauthority:/home/svony/.Xauthority:ro
+    networks:
+      - svony-network
+    depends_on:
+      - tor-proxy
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+        reservations:
+          memory: 1G
+
+  # ============================================
+  # Tor Proxy Service
+  # ============================================
+  tor-proxy:
+    image: dperson/torproxy:latest
+    container_name: svony-tor
+    restart: unless-stopped
+    environment:
+      - TOR_NewCircuitPeriod=30
+      - TOR_MaxCircuitDirtiness=600
+      - TOR_NumEntryGuards=8
+    ports:
+      - "9050:9050"   # SOCKS proxy
+      - "9051:9051"   # Control port
+    networks:
+      - svony-network
+    healthcheck:
+      test: ["CMD", "curl", "-x", "socks5h://localhost:9050", "https://check.torproject.org/api/ip"]
+      interval: 60s
+      timeout: 15s
+      retries: 3
+      start_period: 30s
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+
+  # ============================================
+  # Redis Cache (for session/state)
+  # ============================================
+  redis:
+    image: redis:7-alpine
+    container_name: svony-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis-data:/data
+    networks:
+      - svony-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+
+  # ============================================
+  # PostgreSQL Database (optional)
+  # ============================================
+  postgres:
+    image: postgres:15-alpine
+    container_name: svony-db
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=svony
+      - POSTGRES_PASSWORD=${DB_PASSWORD:-svony_secure_pwd_2026}
+      - POSTGRES_DB=svony_studio
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - svony-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U svony -d svony_studio"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+
+  # ============================================
+  # Development Mode
+  # ============================================
+  svony-dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: development
+    image: svony-studio:dev
+    container_name: svony-dev
+    environment:
+      - SVONY_DEV_MODE=1
+      - PYTHONDONTWRITEBYTECODE=0
+    volumes:
+      - ..:/app
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+    networks:
+      - svony-network
+    profiles:
+      - dev
+    command: python main.py
+
+  # ============================================
+  # Test Runner
+  # ============================================
+  svony-test:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: test
+    image: svony-studio:test
+    container_name: svony-test
+    volumes:
+      - ../tests:/app/tests
+      - ../htmlcov:/app/htmlcov
+    networks:
+      - svony-network
+    profiles:
+      - test
+    command: python -m pytest tests/ -v --cov=src --cov-report=html:/app/htmlcov
+
+# ============================================
+# Networks
+# ============================================
+networks:
+  svony-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+
+# ============================================
+# Volumes
+# ============================================
+volumes:
+  redis-data:
+    driver: local
+  postgres-data:
+    driver: local

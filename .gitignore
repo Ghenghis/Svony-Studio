@@ -1,0 +1,78 @@
+# Svony Studio - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+projects/*/
+*.svony
+logs/
+*.log
+
+# Configuration (keep example)
+config.json
+!config.example.json
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Build artifacts
+*.exe
+*.msi
+*.dmg
+
+# Large files (GitHub limit)
+svony_studio.zip
+FlashBrowser/Assets/CefSharp/libcef.dll
+*.dll
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# External tools (download separately)
+tools/ffdec/
+tools/swftools/
+tools/ruffle/
+tools/rabcdasm/
+node_modules

@@ -1,0 +1,41 @@
+{
+    "accounts": {
+        "crazykiwi": {
+            "email": "janette-scott@hotmail.com",
+            "password": "system1019876",
+            "server": "cc2",
+            "castle_id": null,
+            "notes": "CrazyKiwi - Sheet 21 - cc2.evony.com - TEST ACCOUNT FOR EXPLOITS"
+        },
+        "7of9": {
+            "email": "fnice@q.com",
+            "password": "ZX0107Zx0107",
+            "server": "na1",
+            "castle_id": null,
+            "notes": "Borg1 / 7of9 account"
+        },
+        "1bamf": {
+            "email": "fearmenows@yahoo.com",
+            "password": "Hoosier2010",
+            "server": "na1",
+            "castle_id": null,
+            "notes": "1bamf account"
+        },
+        "85theenemy": {
+            "email": "lavaye18@yahoo.com",
+            "password": "Dugon1985",
+            "server": "na1",
+            "castle_id": null,
+            "notes": "85theenemy account"
+        },
+        "crazyturk": {
+            "email": "toygarc@hotmail.com",
+            "password": "nailbomb123",
+            "server": "na1",
+            "castle_id": null,
+            "notes": "CRAZYTURK account"
+        }
+    },
+    "default_account": "crazykiwi",
+    "auto_connect": false
+}

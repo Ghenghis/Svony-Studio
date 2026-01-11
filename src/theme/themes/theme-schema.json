@@ -1,0 +1,101 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://svony-studio/theme-contract.json",
+  "title": "Svony Studio Theme",
+  "description": "Theme definition for Svony Studio UI",
+  "type": "object",
+  "required": ["id", "name", "tokens"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique theme identifier",
+      "pattern": "^[a-z][a-z0-9_-]*$"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name for the theme",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional theme description"
+    },
+    "author": {
+      "type": "string",
+      "description": "Theme author"
+    },
+    "version": {
+      "type": "string",
+      "description": "Theme version",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "tokens": {
+      "type": "object",
+      "description": "Theme tokens",
+      "required": [
+        "app.bg", "panel.bg", "panel.bg2", "card.bg", "input.bg", "input.border", "divider",
+        "text.primary", "text.secondary", "text.muted", "text.inverted", "text.accent", "text.disabled",
+        "button.bg", "button.bgHover", "button.bgActive", "button.border", "button.text", "button.textDisabled",
+        "menu.bg", "menu.text", "menu.textHover", "menu.textActive",
+        "toolbar.bg", "toolbar.icon",
+        "accent.primary", "accent.secondary", "accent.glow", "accent.border",
+        "status.success", "status.warn", "status.error", "status.info",
+        "focus.ring", "selection.bg", "selection.text",
+        "font.uiFamily", "font.monoFamily", "font.sizeScale", "font.weightNormal", "font.weightBold"
+      ],
+      "properties": {
+        "app.bg": { "type": "string", "description": "Main application background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "panel.bg": { "type": "string", "description": "Panel background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "panel.bg2": { "type": "string", "description": "Panel secondary background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "card.bg": { "type": "string", "description": "Card/container background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "input.bg": { "type": "string", "description": "Input field background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "input.border": { "type": "string", "description": "Input field border", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "divider": { "type": "string", "description": "Divider/separator lines", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "text.primary": { "type": "string", "description": "Primary text color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "text.secondary": { "type": "string", "description": "Secondary text color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "text.muted": { "type": "string", "description": "Muted/disabled text", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "text.inverted": { "type": "string", "description": "Inverted text (on accent bg)", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "text.accent": { "type": "string", "description": "Accent colored text", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "text.disabled": { "type": "string", "description": "Disabled text color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "button.bg": { "type": "string", "description": "Button background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "button.bgHover": { "type": "string", "description": "Button hover background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "button.bgActive": { "type": "string", "description": "Button active/pressed background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "button.border": { "type": "string", "description": "Button border color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "button.text": { "type": "string", "description": "Button text color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "button.textDisabled": { "type": "string", "description": "Disabled button text", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "menu.bg": { "type": "string", "description": "Menu background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "menu.text": { "type": "string", "description": "Menu text color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "menu.textHover": { "type": "string", "description": "Menu item hover text", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "menu.textActive": { "type": "string", "description": "Menu item active text", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "toolbar.bg": { "type": "string", "description": "Toolbar background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "toolbar.icon": { "type": "string", "description": "Toolbar icon color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "accent.primary": { "type": "string", "description": "Primary accent color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "accent.secondary": { "type": "string", "description": "Secondary accent color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "accent.glow": { "type": "string", "description": "Accent glow effect color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "accent.border": { "type": "string", "description": "Accent border color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "status.success": { "type": "string", "description": "Success state color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "status.warn": { "type": "string", "description": "Warning state color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "status.error": { "type": "string", "description": "Error state color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "status.info": { "type": "string", "description": "Info state color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "focus.ring": { "type": "string", "description": "Focus ring color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "selection.bg": { "type": "string", "description": "Selection background", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        "selection.text": { "type": "string", "description": "Selection text color", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$" },
+        
+        "font.uiFamily": { "type": "string", "description": "UI font family", "minLength": 1 },
+        "font.monoFamily": { "type": "string", "description": "Monospace font family", "minLength": 1 },
+        "font.sizeScale": { "type": "number", "description": "Font size scale (0.9-1.2)", "minimum": 0.5, "maximum": 2.0 },
+        "font.weightNormal": { "oneOf": [{"type": "integer", "minimum": 100, "maximum": 900}, {"type": "string", "enum": ["normal", "bold"]}], "description": "Normal font weight" },
+        "font.weightBold": { "oneOf": [{"type": "integer", "minimum": 100, "maximum": 900}, {"type": "string", "enum": ["normal", "bold"]}], "description": "Bold font weight" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 900" width="1100" height="900">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+  </defs>
+  
+  <rect width="1100" height="900" fill="#0a0a0a"/>
+  <text x="550" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ EVONY CLASS HIERARCHY</text>
+  <text x="550" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Key ActionScript Classes in Evony Client &amp; Bots"</text>
+  
+  <!-- com.evony.client -->
+  <rect x="30" y="80" width="320" height="380" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="190" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">com.evony.client.*</text>
+  
+  <g transform="translate(45,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="290" height="25" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="145" y="17" text-anchor="middle" fill="#ff6600">Main.as</text>
+    <text x="260" y="17" fill="#606060" font-size="8">[Entry]</text>
+    
+    <line x1="145" y1="25" x2="145" y2="40" stroke="#00ff00"/>
+    
+    <rect x="0" y="45" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="70" y="60" text-anchor="middle" fill="#808080">LoginManager</text>
+    
+    <rect x="150" y="45" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="220" y="60" text-anchor="middle" fill="#808080">SessionManager</text>
+    
+    <rect x="0" y="75" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="70" y="90" text-anchor="middle" fill="#808080">MapView</text>
+    
+    <rect x="150" y="75" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="220" y="90" text-anchor="middle" fill="#808080">CityView</text>
+    
+    <rect x="0" y="105" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="70" y="120" text-anchor="middle" fill="#808080">ChatView</text>
+    
+    <rect x="150" y="105" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="220" y="120" text-anchor="middle" fill="#808080">ReportView</text>
+    
+    <rect x="0" y="135" width="140" height="22" fill="#0a0a0a" stroke="#00ff00" rx="2"/>
+    <text x="70" y="150" text-anchor="middle" fill="#00ff00">SocketHandler</text>
+    
+    <rect x="150" y="135" width="140" height="22" fill="#0a0a0a" stroke="#00ff00" rx="2"/>
+    <text x="220" y="150" text-anchor="middle" fill="#00ff00">ActionFactory</text>
+    
+    <text x="0" y="180" fill="#606060">// Network &amp; Commands</text>
+    <rect x="0" y="190" width="290" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="145" y="205" text-anchor="middle" fill="#00ffff">CommandDispatcher</text>
+    
+    <rect x="0" y="220" width="95" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="47" y="235" text-anchor="middle" fill="#808080" font-size="9">city.*</text>
+    
+    <rect x="100" y="220" width="95" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="147" y="235" text-anchor="middle" fill="#808080" font-size="9">army.*</text>
+    
+    <rect x="200" y="220" width="90" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="245" y="235" text-anchor="middle" fill="#808080" font-size="9">trade.*</text>
+  </g>
+  
+  <!-- com.evony.common -->
+  <rect x="370" y="80" width="320" height="380" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="530" y="105" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">com.evony.common.*</text>
+  
+  <g transform="translate(385,120)" font-family="Consolas" font-size="10">
+    <text x="0" y="15" fill="#606060">// Data Transfer Objects</text>
+    
+    <rect x="0" y="25" width="140" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="70" y="40" text-anchor="middle" fill="#00ffff">PlayerBean</text>
+    
+    <rect x="150" y="25" width="140" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="220" y="40" text-anchor="middle" fill="#00ffff">CityBean</text>
+    
+    <rect x="0" y="55" width="140" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="70" y="70" text-anchor="middle" fill="#00ffff">ArmyBean</text>
+    
+    <rect x="150" y="55" width="140" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="220" y="70" text-anchor="middle" fill="#00ffff">HeroBean</text>
+    
+    <rect x="0" y="85" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="70" y="100" text-anchor="middle" fill="#808080">BuildingBean</text>
+    
+    <rect x="150" y="85" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="220" y="100" text-anchor="middle" fill="#808080">ItemBean</text>
+    
+    <rect x="0" y="115" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="70" y="130" text-anchor="middle" fill="#808080">AllianceBean</text>
+    
+    <rect x="150" y="115" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="220" y="130" text-anchor="middle" fill="#808080">ReportBean</text>
+    
+    <text x="0" y="160" fill="#606060">// Utility Classes</text>
+    
+    <rect x="0" y="170" width="140" height="22" fill="#0a0a0a" stroke="#ff6600" rx="2"/>
+    <text x="70" y="185" text-anchor="middle" fill="#ff6600">Crypto</text>
+    
+    <rect x="150" y="170" width="140" height="22" fill="#0a0a0a" stroke="#ff6600" rx="2"/>
+    <text x="220" y="185" text-anchor="middle" fill="#ff6600">AMFSerializer</text>
+    
+    <rect x="0" y="200" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="70" y="215" text-anchor="middle" fill="#808080">Constants</text>
+    
+    <rect x="150" y="200" width="140" height="22" fill="#0a0a0a" stroke="#333" rx="2"/>
+    <text x="220" y="215" text-anchor="middle" fill="#808080">Locale</text>
+  </g>
+  
+  <!-- autoevony -->
+  <rect x="710" y="80" width="360" height="190" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="890" y="105" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">autoevony.*</text>
+  
+  <g transform="translate(725,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="160" height="22" fill="#0a0a0a" stroke="#00ff00" rx="2"/>
+    <text x="80" y="15" text-anchor="middle" fill="#00ff00">cmds.Commands</text>
+    
+    <rect x="170" y="0" width="160" height="22" fill="#0a0a0a" stroke="#00ff00" rx="2"/>
+    <text x="250" y="15" text-anchor="middle" fill="#00ff00">scripts.Script</text>
+    
+    <rect x="0" y="30" width="160" height="22" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="80" y="45" text-anchor="middle" fill="#808080">data.AccountMgr</text>
+    
+    <rect x="170" y="30" width="160" height="22" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="250" y="45" text-anchor="middle" fill="#808080">ui.MainPanel</text>
+    
+    <rect x="0" y="60" width="160" height="22" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="80" y="75" text-anchor="middle" fill="#808080">net.Connection</text>
+    
+    <rect x="170" y="60" width="160" height="22" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="250" y="75" text-anchor="middle" fill="#808080">util.Timer</text>
+    
+    <text x="0" y="110" fill="#606060">Key: Script-based automation with .txt files</text>
+    <text x="0" y="128" fill="#606060">Focus: Multi-account farming &amp; building</text>
+  </g>
+  
+  <!-- roboevony -->
+  <rect x="710" y="290" width="360" height="170" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="890" y="315" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">roboevony.*</text>
+  
+  <g transform="translate(725,335)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="160" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="80" y="15" text-anchor="middle" fill="#00ffff">core.Controller</text>
+    
+    <rect x="170" y="0" width="160" height="22" fill="#0a0a0a" stroke="#00ffff" rx="2"/>
+    <text x="250" y="15" text-anchor="middle" fill="#00ffff">tasks.TaskQueue</text>
+    
+    <rect x="0" y="30" width="160" height="22" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="80" y="45" text-anchor="middle" fill="#808080">ai.Decision</text>
+    
+    <rect x="170" y="30" width="160" height="22" fill="#0a0a0a" stroke="#808080" rx="2"/>
+    <text x="250" y="45" text-anchor="middle" fill="#808080">scheduler.Job</text>
+    
+    <text x="0" y="80" fill="#606060">Key: AI-driven task scheduling</text>
+    <text x="0" y="98" fill="#606060">Focus: Intelligent resource optimization</text>
+  </g>
+  
+  <!-- RE Targets -->
+  <rect x="30" y="480" width="660" height="200" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="360" y="505" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">🔍 REVERSE ENGINEERING TARGETS</text>
+  
+  <g transform="translate(50,525)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="200" height="130" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="100" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">HIGH PRIORITY</text>
+    <text x="15" y="42" fill="#808080">• SocketHandler</text>
+    <text x="15" y="60" fill="#808080">• LoginManager</text>
+    <text x="15" y="78" fill="#808080">• Crypto (MD5/SHA)</text>
+    <text x="15" y="96" fill="#808080">• AMFSerializer</text>
+    <text x="15" y="114" fill="#808080">• SharedObject refs</text>
+    
+    <rect x="215" y="0" width="200" height="130" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="315" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">MEDIUM PRIORITY</text>
+    <text x="230" y="42" fill="#808080">• CommandDispatcher</text>
+    <text x="230" y="60" fill="#808080">• ActionFactory</text>
+    <text x="230" y="78" fill="#808080">• Bean classes (data)</text>
+    <text x="230" y="96" fill="#808080">• MapView/CityView</text>
+    <text x="230" y="114" fill="#808080">• Resource handling</text>
+    
+    <rect x="430" y="0" width="200" height="130" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="530" y="20" text-anchor="middle" fill="#808080" font-weight="bold">LOW PRIORITY</text>
+    <text x="445" y="42" fill="#606060">• UI components</text>
+    <text x="445" y="60" fill="#606060">• Sound/Music</text>
+    <text x="445" y="78" fill="#606060">• Localization</text>
+    <text x="445" y="96" fill="#606060">• Cache managers</text>
+    <text x="445" y="114" fill="#606060">• Tutorial system</text>
+  </g>
+  
+  <!-- Inheritance Key -->
+  <rect x="710" y="480" width="360" height="200" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="10"/>
+  <text x="890" y="505" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="14" font-weight="bold">CLASS RELATIONSHIPS</text>
+  
+  <g transform="translate(730,525)" font-family="Consolas" font-size="10">
+    <text x="0" y="15" fill="#ff6600">● Core client classes</text>
+    <text x="0" y="35" fill="#00ffff">● Data transfer objects</text>
+    <text x="0" y="55" fill="#00ff00">● Network/critical</text>
+    <text x="0" y="75" fill="#808080">● Supporting classes</text>
+    
+    <line x1="170" y1="5" x2="200" y2="5" stroke="#00ff00" stroke-width="2"/>
+    <text x="210" y="10" fill="#808080">Inheritance</text>
+    
+    <line x1="170" y1="25" x2="200" y2="25" stroke="#00ff00" stroke-width="2" stroke-dasharray="5,3"/>
+    <text x="210" y="30" fill="#808080">Implements</text>
+    
+    <text x="0" y="110" fill="#606060" font-family="Arial" font-size="9">Tip: Use FFDec "Class Browser" to</text>
+    <text x="0" y="125" fill="#606060" font-family="Arial" font-size="9">explore full hierarchy with methods</text>
+    <text x="0" y="150" fill="#00ff00" font-family="Arial" font-size="9">⬢ Borg Mode auto-maps key classes</text>
+  </g>
+  
+  <!-- Flash Framework Reference -->
+  <rect x="30" y="700" width="1040" height="80" fill="#0a0a0a" stroke="#333" rx="5"/>
+  <text x="550" y="725" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="12" font-weight="bold">FLASH FRAMEWORK INHERITANCE</text>
+  <g transform="translate(50,740)" font-family="Consolas" font-size="10" fill="#606060">
+    <text x="0" y="0">flash.display.Sprite → Views</text>
+    <text x="200" y="0">flash.net.Socket → SocketHandler</text>
+    <text x="450" y="0">flash.net.SharedObject → SOL access</text>
+    <text x="700" y="0">flash.events.Event → All listeners</text>
+    <text x="0" y="20">flash.utils.ByteArray → AMF data</text>
+    <text x="200" y="20">flash.net.URLLoader → HTTP calls</text>
+    <text x="450" y="20">flash.utils.Timer → Scheduling</text>
+    <text x="700" y="20">flash.crypto.* → Encryption</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="30" y="800" width="1040" height="25" fill="#0a0a0a" stroke="#333" rx="3"/>
+  <text x="550" y="818" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">Evony Age II Client Analysis | ActionScript 3.0 | SWF Version 10+ | Use Svony Studio Borg Mode for automated class discovery</text>
+</svg>

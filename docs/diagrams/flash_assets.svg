@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 850" width="1100" height="850">
+  <rect width="1100" height="850" fill="#0a0a0a"/>
+  <text x="550" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ FLASH ASSET EXTRACTION</text>
+  <text x="550" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Extracting Images, Sounds, and Binary Data from SWF Files"</text>
+  
+  <!-- Image Extraction -->
+  <rect x="30" y="75" width="340" height="350" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="200" y="100" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">🎨 IMAGE EXTRACTION</text>
+  
+  <g transform="translate(50,120)" font-family="Consolas" font-size="10">
+    <text x="0" y="0" fill="#00ff00" font-weight="bold">SWF Image Tags:</text>
+    
+    <rect x="0" y="15" width="300" height="130" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="15" y="35" fill="#ff6600">DefineBitsJPEG (Tag 6, 21, 35)</text>
+    <text x="25" y="52" fill="#808080">→ JPEG images</text>
+    
+    <text x="15" y="72" fill="#00ffff">DefineBitsLossless (Tag 20, 36)</text>
+    <text x="25" y="89" fill="#808080">→ PNG-style (palette/RGB/RGBA)</text>
+    
+    <text x="15" y="109" fill="#00ff00">DefineShape (Tag 2, 22, 32, 46)</text>
+    <text x="25" y="126" fill="#808080">→ Vector graphics</text>
+    
+    <text x="0" y="165" fill="#00ffff" font-weight="bold">FFDec Export:</text>
+    <rect x="0" y="180" width="300" height="60" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="15" y="200" fill="#808080">ffdec -export image &lt;outdir&gt; &lt;swf&gt;</text>
+    <text x="15" y="220" fill="#606060">Outputs: PNG, JPEG, SVG files</text>
+    
+    <text x="0" y="260" fill="#808080" font-weight="bold">Evony Assets Found:</text>
+    <text x="10" y="280" fill="#606060">• UI sprites and buttons</text>
+    <text x="10" y="298" fill="#606060">• Map tiles and terrain</text>
+    <text x="10" y="316" fill="#606060">• Unit/building graphics</text>
+  </g>
+  
+  <!-- Sound Extraction -->
+  <rect x="390" y="75" width="340" height="350" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="560" y="100" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">🔊 SOUND EXTRACTION</text>
+  
+  <g transform="translate(410,120)" font-family="Consolas" font-size="10">
+    <text x="0" y="0" fill="#00ff00" font-weight="bold">SWF Sound Tags:</text>
+    
+    <rect x="0" y="15" width="300" height="130" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="15" y="35" fill="#ff6600">DefineSound (Tag 14)</text>
+    <text x="25" y="52" fill="#808080">→ Embedded audio data</text>
+    
+    <text x="15" y="72" fill="#00ffff">Formats Supported:</text>
+    <text x="25" y="89" fill="#808080">• MP3 (MPEG Layer 3)</text>
+    <text x="25" y="106" fill="#808080">• ADPCM (Adaptive PCM)</text>
+    <text x="25" y="123" fill="#808080">• Uncompressed PCM</text>
+    
+    <text x="0" y="165" fill="#00ffff" font-weight="bold">FFDec Export:</text>
+    <rect x="0" y="180" width="300" height="60" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="15" y="200" fill="#808080">ffdec -export sound &lt;outdir&gt; &lt;swf&gt;</text>
+    <text x="15" y="220" fill="#606060">Outputs: MP3, WAV, FLV files</text>
+    
+    <text x="0" y="260" fill="#808080" font-weight="bold">Evony Sounds Found:</text>
+    <text x="10" y="280" fill="#606060">• UI click/hover effects</text>
+    <text x="10" y="298" fill="#606060">• Battle sounds</text>
+    <text x="10" y="316" fill="#606060">• Background music loops</text>
+  </g>
+  
+  <!-- Binary Data -->
+  <rect x="750" y="75" width="320" height="350" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="910" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📦 BINARY DATA</text>
+  
+  <g transform="translate(770,120)" font-family="Consolas" font-size="10">
+    <text x="0" y="0" fill="#00ff00" font-weight="bold">SWF Binary Tags:</text>
+    
+    <rect x="0" y="15" width="280" height="110" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="15" y="35" fill="#ff6600">DefineBinaryData (Tag 87)</text>
+    <text x="25" y="52" fill="#808080">→ Embedded resources</text>
+    
+    <text x="15" y="75" fill="#00ffff">Contents:</text>
+    <text x="25" y="92" fill="#808080">XML configs, JSON data</text>
+    <text x="25" y="109" fill="#808080">Fonts, other SWFs</text>
+    
+    <text x="0" y="145" fill="#00ffff" font-weight="bold">FFDec Export:</text>
+    <rect x="0" y="160" width="280" height="60" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="15" y="180" fill="#808080">ffdec -export binaryData</text>
+    <text x="15" y="200" fill="#606060">Outputs: Raw binary files</text>
+    
+    <text x="0" y="240" fill="#808080" font-weight="bold">Evony Data Found:</text>
+    <text x="10" y="260" fill="#606060">• Item definitions (XML)</text>
+    <text x="10" y="278" fill="#606060">• Localization strings</text>
+    <text x="10" y="296" fill="#606060">• Embedded configs</text>
+  </g>
+  
+  <!-- Extraction Workflow -->
+  <rect x="30" y="445" width="1040" height="180" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="550" y="470" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">EXTRACTION WORKFLOW</text>
+  
+  <g transform="translate(50,495)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="140" height="60" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="70" y="25" text-anchor="middle" fill="#ff6600" font-weight="bold">1. Load SWF</text>
+    <text x="70" y="45" text-anchor="middle" fill="#808080" font-size="10">Select file in UI</text>
+    
+    <line x1="145" y1="30" x2="175" y2="30" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="175,25 185,30 175,35" fill="#00ff00"/>
+    
+    <rect x="190" y="0" width="140" height="60" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="260" y="25" text-anchor="middle" fill="#00ffff" font-weight="bold">2. Analyze</text>
+    <text x="260" y="45" text-anchor="middle" fill="#808080" font-size="10">Count tags/assets</text>
+    
+    <line x1="335" y1="30" x2="365" y2="30" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="365,25 375,30 365,35" fill="#00ff00"/>
+    
+    <rect x="380" y="0" width="140" height="60" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="450" y="25" text-anchor="middle" fill="#00ff00" font-weight="bold">3. Select Type</text>
+    <text x="450" y="45" text-anchor="middle" fill="#808080" font-size="10">Images/Sounds/All</text>
+    
+    <line x1="525" y1="30" x2="555" y2="30" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="555,25 565,30 555,35" fill="#00ff00"/>
+    
+    <rect x="570" y="0" width="140" height="60" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="640" y="25" text-anchor="middle" fill="#ff6600" font-weight="bold">4. Export</text>
+    <text x="640" y="45" text-anchor="middle" fill="#808080" font-size="10">FFDec CLI call</text>
+    
+    <line x1="715" y1="30" x2="745" y2="30" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="745,25 755,30 745,35" fill="#00ff00"/>
+    
+    <rect x="760" y="0" width="140" height="60" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="830" y="25" text-anchor="middle" fill="#808080" font-weight="bold">5. Browse</text>
+    <text x="830" y="45" text-anchor="middle" fill="#606060" font-size="10">View in Asset tab</text>
+    
+    <line x1="905" y1="30" x2="935" y2="30" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="935,25 945,30 935,35" fill="#00ff00"/>
+    
+    <rect x="950" y="0" width="70" height="60" fill="#00ff00" rx="5"/>
+    <text x="985" y="35" text-anchor="middle" fill="#0a0a0a" font-weight="bold">Done</text>
+    
+    <text x="0" y="90" fill="#606060">Output directory: project/exports/[images|sounds|binary]/</text>
+    <text x="0" y="110" fill="#606060">Naming: [CharacterID]_[ClassName].[ext]</text>
+  </g>
+  
+  <!-- Asset Browser Preview -->
+  <rect x="30" y="645" width="520" height="180" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="290" y="670" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">ASSET BROWSER PANEL</text>
+  
+  <g transform="translate(50,690)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="480" height="120" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <!-- Filter bar -->
+    <rect x="10" y="10" width="80" height="20" fill="#2a2a2a" stroke="#00ff00" rx="2"/>
+    <text x="50" y="24" text-anchor="middle" fill="#00ff00" font-size="9">All</text>
+    <rect x="95" y="10" width="80" height="20" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="135" y="24" text-anchor="middle" fill="#808080" font-size="9">Images</text>
+    <rect x="180" y="10" width="80" height="20" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="220" y="24" text-anchor="middle" fill="#808080" font-size="9">Sounds</text>
+    <rect x="265" y="10" width="80" height="20" fill="#2a2a2a" stroke="#333" rx="2"/>
+    <text x="305" y="24" text-anchor="middle" fill="#808080" font-size="9">Binary</text>
+    
+    <!-- Thumbnails -->
+    <rect x="10" y="40" width="60" height="60" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="40" y="75" text-anchor="middle" fill="#00ff00" font-size="18">🖼️</text>
+    
+    <rect x="80" y="40" width="60" height="60" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="110" y="75" text-anchor="middle" fill="#808080" font-size="18">🖼️</text>
+    
+    <rect x="150" y="40" width="60" height="60" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="180" y="75" text-anchor="middle" fill="#808080" font-size="18">🔊</text>
+    
+    <rect x="220" y="40" width="60" height="60" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="250" y="75" text-anchor="middle" fill="#808080" font-size="18">📄</text>
+    
+    <text x="300" y="70" fill="#606060">...</text>
+    
+    <text x="10" y="115" fill="#808080">247 images | 32 sounds | 15 binary</text>
+  </g>
+  
+  <!-- Tools Commands -->
+  <rect x="570" y="645" width="500" height="180" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="820" y="670" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">CLI COMMANDS</text>
+  
+  <g transform="translate(590,690)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="460" height="120" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <text x="10" y="20" fill="#00ff00"># Export all images</text>
+    <text x="10" y="38" fill="#808080">ffdec -export image ./exports/images EvonyClient.swf</text>
+    
+    <text x="10" y="60" fill="#00ff00"># Export all sounds</text>
+    <text x="10" y="78" fill="#808080">ffdec -export sound ./exports/sounds EvonyClient.swf</text>
+    
+    <text x="10" y="100" fill="#00ff00"># Export everything</text>
+    <text x="10" y="118" fill="#808080">ffdec -export all ./exports EvonyClient.swf</text>
+  </g>
+</svg>

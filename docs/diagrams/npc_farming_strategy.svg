@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="npcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#npcGrad)"/>
+  <text x="450" y="35" text-anchor="middle" fill="#48bb78" font-size="22" font-weight="bold">🏰 NPC Farming Strategy</text>
+
+  <!-- NPC Levels -->
+  <rect x="30" y="60" width="840" height="180" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="450" y="85" text-anchor="middle" fill="#48bb78" font-size="16" font-weight="bold">NPC Level Compositions (Zero Loss)</text>
+
+  <!-- Table Header -->
+  <rect x="50" y="100" width="800" height="25" fill="#1e3a5f"/>
+  <text x="100" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Level</text>
+  <text x="200" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Archers</text>
+  <text x="300" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Warriors</text>
+  <text x="400" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Cavalry</text>
+  <text x="500" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Scouts</text>
+  <text x="600" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Hero ATK</text>
+  <text x="720" y="118" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Medals</text>
+
+  <!-- Rows -->
+  <text x="100" y="145" text-anchor="middle" fill="#48bb78" font-size="10">Level 1-4</text>
+  <text x="200" y="145" text-anchor="middle" fill="#a0aec0" font-size="10">500</text>
+  <text x="300" y="145" text-anchor="middle" fill="#a0aec0" font-size="10">50</text>
+  <text x="400" y="145" text-anchor="middle" fill="#a0aec0" font-size="10">-</text>
+  <text x="500" y="145" text-anchor="middle" fill="#a0aec0" font-size="10">2</text>
+  <text x="600" y="145" text-anchor="middle" fill="#a0aec0" font-size="10">50+</text>
+  <text x="720" y="145" text-anchor="middle" fill="#a0aec0" font-size="10">Cross, Rose</text>
+
+  <text x="100" y="165" text-anchor="middle" fill="#4299e1" font-size="10">Level 5</text>
+  <text x="200" y="165" text-anchor="middle" fill="#fff" font-size="10">5,000</text>
+  <text x="300" y="165" text-anchor="middle" fill="#fff" font-size="10">200</text>
+  <text x="400" y="165" text-anchor="middle" fill="#fff" font-size="10">-</text>
+  <text x="500" y="165" text-anchor="middle" fill="#fff" font-size="10">2</text>
+  <text x="600" y="165" text-anchor="middle" fill="#fff" font-size="10">100+</text>
+  <text x="720" y="165" text-anchor="middle" fill="#fff" font-size="10">Lion, Honor</text>
+
+  <text x="100" y="185" text-anchor="middle" fill="#ed8936" font-size="10">Level 6</text>
+  <text x="200" y="185" text-anchor="middle" fill="#fff" font-size="10">20,000</text>
+  <text x="300" y="185" text-anchor="middle" fill="#fff" font-size="10">500</text>
+  <text x="400" y="185" text-anchor="middle" fill="#fff" font-size="10">-</text>
+  <text x="500" y="185" text-anchor="middle" fill="#fff" font-size="10">2</text>
+  <text x="600" y="185" text-anchor="middle" fill="#fff" font-size="10">150+</text>
+  <text x="720" y="185" text-anchor="middle" fill="#fff" font-size="10">Courage, Wisdom</text>
+
+  <text x="100" y="205" text-anchor="middle" fill="#f56565" font-size="10">Level 7-8</text>
+  <text x="200" y="205" text-anchor="middle" fill="#fff" font-size="10">50,000</text>
+  <text x="300" y="205" text-anchor="middle" fill="#fff" font-size="10">1,000</text>
+  <text x="400" y="205" text-anchor="middle" fill="#fff" font-size="10">1,000</text>
+  <text x="500" y="205" text-anchor="middle" fill="#fff" font-size="10">2</text>
+  <text x="600" y="205" text-anchor="middle" fill="#fff" font-size="10">200+</text>
+  <text x="720" y="205" text-anchor="middle" fill="#fff" font-size="10">Justice, Nation</text>
+
+  <text x="100" y="225" text-anchor="middle" fill="#9f7aea" font-size="10">Level 9-10</text>
+  <text x="200" y="225" text-anchor="middle" fill="#fff" font-size="10">100,000+</text>
+  <text x="300" y="225" text-anchor="middle" fill="#fff" font-size="10">5,000</text>
+  <text x="400" y="225" text-anchor="middle" fill="#fff" font-size="10">5,000</text>
+  <text x="500" y="225" text-anchor="middle" fill="#fff" font-size="10">2</text>
+  <text x="600" y="225" text-anchor="middle" fill="#fff" font-size="10">300+</text>
+  <text x="720" y="225" text-anchor="middle" fill="#fff" font-size="10">Freedom</text>
+
+  <!-- Strategy Tips -->
+  <rect x="30" y="260" width="420" height="160" rx="8" fill="#1e3a5f" stroke="#4299e1" stroke-width="2"/>
+  <text x="240" y="285" text-anchor="middle" fill="#4299e1" font-size="14" font-weight="bold">⚔️ Attack Strategy</text>
+  <text x="45" y="310" fill="#fff" font-size="11">• Archers are primary damage (range 1200)</text>
+  <text x="45" y="330" fill="#fff" font-size="11">• Warriors act as meat shield</text>
+  <text x="45" y="350" fill="#fff" font-size="11">• Send 2 scouts first to reveal NPC</text>
+  <text x="45" y="370" fill="#fff" font-size="11">• Hero attack stat multiplies damage</text>
+  <text x="45" y="390" fill="#fff" font-size="11">• Never send cavalry alone vs NPC</text>
+  <text x="45" y="410" fill="#48bb78" font-size="10">Tip: Out-range ballista to avoid losses</text>
+
+  <!-- Hero Requirements -->
+  <rect x="470" y="260" width="400" height="160" rx="8" fill="#1e3a5f" stroke="#ed8936" stroke-width="2"/>
+  <text x="670" y="285" text-anchor="middle" fill="#ed8936" font-size="14" font-weight="bold">👤 Hero Requirements</text>
+  <text x="485" y="310" fill="#fff" font-size="11">Level 5 NPC: 100 ATK hero minimum</text>
+  <text x="485" y="330" fill="#fff" font-size="11">Level 6 NPC: 150 ATK hero minimum</text>
+  <text x="485" y="350" fill="#fff" font-size="11">Level 7 NPC: 200 ATK hero recommended</text>
+  <text x="485" y="370" fill="#fff" font-size="11">Level 8+ NPC: 250+ ATK hero</text>
+  <text x="485" y="395" fill="#a0aec0" font-size="10">Higher hero ATK = fewer troops needed</text>
+  <text x="485" y="410" fill="#48bb78" font-size="10">Bonus: Intel above 50 speeds march</text>
+
+  <!-- Bot Script Example -->
+  <rect x="30" y="440" width="840" height="145" rx="8" fill="#2d3748" stroke="#00ff88" stroke-width="2"/>
+  <text x="450" y="465" text-anchor="middle" fill="#00ff88" font-size="14" font-weight="bold">🤖 Bot Script Example</text>
+  <text x="50" y="490" fill="#9f7aea" font-size="11" font-family="monospace">set target = npc:5</text>
+  <text x="50" y="508" fill="#9f7aea" font-size="11" font-family="monospace">set troops = archer:5000,warrior:200</text>
+  <text x="50" y="526" fill="#9f7aea" font-size="11" font-family="monospace">set hero = best_attack</text>
+  <text x="50" y="544" fill="#fff" font-size="11" font-family="monospace">label farm_loop</text>
+  <text x="70" y="562" fill="#fff" font-size="11" font-family="monospace">scout $target | attack $target $troops $hero | wait 300 | goto farm_loop</text>
+
+  <text x="500" y="490" fill="#a0aec0" font-size="10"># Attack nearest level 5 NPC</text>
+  <text x="500" y="508" fill="#a0aec0" font-size="10"># Adjust troops for your research level</text>
+  <text x="500" y="526" fill="#a0aec0" font-size="10"># Uses hero with highest attack</text>
+  <text x="500" y="544" fill="#a0aec0" font-size="10"># Continuous farming loop</text>
+  <text x="500" y="562" fill="#a0aec0" font-size="10"># Wait 5 mins between attacks</text>
+</svg>

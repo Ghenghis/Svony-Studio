@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" width="1400" height="1000">
+  <defs>
+    <linearGradient id="borgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff00;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#00ffff;stop-opacity:0.1"/>
+    </linearGradient>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+    <marker id="arrowCyan" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ffff"/>
+    </marker>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1400" height="1000" fill="#0a0a0a"/>
+  
+  <!-- Title -->
+  <text x="700" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="28" font-weight="bold" filter="url(#glow)">⬢ SVONY STUDIO - SYSTEM ARCHITECTURE</text>
+  <text x="700" y="65" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="14">"The Collective Architecture"</text>
+  
+  <!-- User Layer -->
+  <rect x="50" y="90" width="1300" height="100" fill="none" stroke="#00ff00" stroke-width="2" stroke-dasharray="10,5" rx="10"/>
+  <text x="70" y="115" fill="#00ff00" font-family="Consolas, monospace" font-size="14">USER LAYER</text>
+  
+  <!-- User Icon -->
+  <g transform="translate(150, 115)">
+    <circle cx="40" cy="20" r="20" fill="none" stroke="#00ffff" stroke-width="2"/>
+    <text x="40" y="27" text-anchor="middle" fill="#00ffff" font-size="24">👤</text>
+    <text x="40" y="60" text-anchor="middle" fill="#e0e0e0" font-family="Arial" font-size="12">User (Borg)</text>
+  </g>
+  
+  <!-- User Actions -->
+  <g transform="translate(300, 115)" font-family="Arial" font-size="11" fill="#808080">
+    <rect x="0" y="0" width="100" height="50" fill="#1a1a1a" stroke="#333" rx="5"/>
+    <text x="50" y="20" text-anchor="middle" fill="#e0e0e0">Load SWF</text>
+    <text x="50" y="35" text-anchor="middle" fill="#606060">Edit/Analyze</text>
+    
+    <rect x="120" y="0" width="100" height="50" fill="#1a1a1a" stroke="#333" rx="5"/>
+    <text x="170" y="20" text-anchor="middle" fill="#e0e0e0">Manage SOL</text>
+    <text x="170" y="35" text-anchor="middle" fill="#606060">Accounts</text>
+    
+    <rect x="240" y="0" width="100" height="50" fill="#1a1a1a" stroke="#333" rx="5"/>
+    <text x="290" y="20" text-anchor="middle" fill="#e0e0e0">Bot Scripts</text>
+    <text x="290" y="35" text-anchor="middle" fill="#606060">Automate</text>
+    
+    <rect x="360" y="0" width="100" height="50" fill="#1a1a1a" stroke="#333" rx="5"/>
+    <text x="410" y="20" text-anchor="middle" fill="#e0e0e0">Build/Patch</text>
+    <text x="410" y="35" text-anchor="middle" fill="#606060">Deploy</text>
+  </g>
+  
+  <!-- Application Layer -->
+  <rect x="50" y="210" width="1300" height="320" fill="none" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="70" y="235" fill="#00ff00" font-family="Consolas, monospace" font-size="14">APPLICATION LAYER - SVONY STUDIO</text>
+  
+  <!-- Main Application Box -->
+  <rect x="80" y="250" width="350" height="260" fill="url(#borgGradient)" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="255" y="280" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="16" font-weight="bold">⬢ MAIN APPLICATION</text>
+  <text x="255" y="300" text-anchor="middle" fill="#808080" font-family="Arial" font-size="11">main.py (SvonyStudioApp)</text>
+  
+  <!-- UI Components -->
+  <g transform="translate(100, 320)">
+    <rect x="0" y="0" width="140" height="35" fill="#1a1a1a" stroke="#00ff00" rx="3"/>
+    <text x="70" y="22" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="11">UI Framework</text>
+    <text x="70" y="32" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">CustomTkinter</text>
+    
+    <rect x="0" y="45" width="140" height="35" fill="#1a1a1a" stroke="#00ffff" rx="3"/>
+    <text x="70" y="67" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">Project Panel</text>
+    
+    <rect x="0" y="90" width="140" height="35" fill="#1a1a1a" stroke="#00ffff" rx="3"/>
+    <text x="70" y="112" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">Tab View</text>
+    
+    <rect x="0" y="135" width="140" height="35" fill="#1a1a1a" stroke="#00ffff" rx="3"/>
+    <text x="70" y="157" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">SOL Panel</text>
+    
+    <rect x="170" y="0" width="140" height="35" fill="#1a1a1a" stroke="#00ff00" rx="3"/>
+    <text x="240" y="22" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="11">Event Handler</text>
+    
+    <rect x="170" y="45" width="140" height="35" fill="#1a1a1a" stroke="#00ffff" rx="3"/>
+    <text x="240" y="67" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">Menu System</text>
+    
+    <rect x="170" y="90" width="140" height="35" fill="#1a1a1a" stroke="#00ffff" rx="3"/>
+    <text x="240" y="112" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">Toolbar</text>
+    
+    <rect x="170" y="135" width="140" height="35" fill="#1a1a1a" stroke="#00ffff" rx="3"/>
+    <text x="240" y="157" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">Dialogs</text>
+  </g>
+  
+  <!-- Core Modules -->
+  <rect x="460" y="250" width="400" height="260" fill="url(#borgGradient)" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="660" y="280" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="16" font-weight="bold">CORE MODULES</text>
+  <text x="660" y="300" text-anchor="middle" fill="#808080" font-family="Arial" font-size="11">src/core/</text>
+  
+  <g transform="translate(480, 320)">
+    <rect x="0" y="0" width="170" height="50" fill="#1a1a1a" stroke="#00ff00" rx="5"/>
+    <text x="85" y="20" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="12" font-weight="bold">project.py</text>
+    <text x="85" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">SvonyProject</text>
+    
+    <rect x="0" y="60" width="170" height="50" fill="#1a1a1a" stroke="#00ff00" rx="5"/>
+    <text x="85" y="80" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="12" font-weight="bold">swf_tools.py</text>
+    <text x="85" y="98" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">FFDec/SWFTools Wrapper</text>
+    
+    <rect x="0" y="120" width="170" height="50" fill="#1a1a1a" stroke="#00ff00" rx="5"/>
+    <text x="85" y="140" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="12" font-weight="bold">sol_manager.py</text>
+    <text x="85" y="158" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">SOLManager</text>
+    
+    <rect x="190" y="0" width="170" height="50" fill="#1a1a1a" stroke="#00ff00" rx="5"/>
+    <text x="275" y="20" text-anchor="middle" fill="#00ff00" font-family="Arial" font-size="12" font-weight="bold">config.py</text>
+    <text x="275" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Config</text>
+    
+    <rect x="190" y="60" width="170" height="50" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <text x="275" y="80" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="12" font-weight="bold">search.py</text>
+    <text x="275" y="98" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">SearchEngine (planned)</text>
+    
+    <rect x="190" y="120" width="170" height="50" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <text x="275" y="140" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="12" font-weight="bold">patches.py</text>
+    <text x="275" y="158" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">PatchManager (planned)</text>
+  </g>
+  
+  <!-- Evony Module -->
+  <rect x="890" y="250" width="230" height="260" fill="url(#borgGradient)" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="1005" y="280" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="16" font-weight="bold">EVONY MODULE</text>
+  <text x="1005" y="300" text-anchor="middle" fill="#808080" font-family="Arial" font-size="11">src/evony/</text>
+  
+  <g transform="translate(910, 320)">
+    <rect x="0" y="0" width="190" height="45" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <text x="95" y="18" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">class_browser.py</text>
+    <text x="95" y="35" text-anchor="middle" fill="#808080" font-family="Arial" font-size="9">Evony Class Explorer</text>
+    
+    <rect x="0" y="55" width="190" height="45" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <text x="95" y="73" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">protocol.py</text>
+    <text x="95" y="90" text-anchor="middle" fill="#808080" font-family="Arial" font-size="9">Protocol Analyzer</text>
+    
+    <rect x="0" y="110" width="190" height="45" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <text x="95" y="128" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">bot_scripts.py</text>
+    <text x="95" y="145" text-anchor="middle" fill="#808080" font-family="Arial" font-size="9">Bot Script Engine</text>
+    
+    <rect x="0" y="165" width="190" height="45" fill="#1a1a1a" stroke="#00ffff" rx="5"/>
+    <text x="95" y="183" text-anchor="middle" fill="#00ffff" font-family="Arial" font-size="11">known_classes.py</text>
+    <text x="95" y="200" text-anchor="middle" fill="#808080" font-family="Arial" font-size="9">Evony Class Mappings</text>
+  </g>
+  
+  <!-- Config Layer -->
+  <rect x="1150" y="250" width="180" height="260" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="10"/>
+  <text x="1240" y="280" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="14">CONFIG</text>
+  
+  <g transform="translate(1165, 300)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="150" height="30" fill="#0a0a0a" stroke="#606060" rx="3"/>
+    <text x="75" y="20" text-anchor="middle" fill="#e0e0e0">config.json</text>
+    
+    <rect x="0" y="40" width="150" height="30" fill="#0a0a0a" stroke="#606060" rx="3"/>
+    <text x="75" y="60" text-anchor="middle" fill="#e0e0e0">project.svony</text>
+    
+    <rect x="0" y="80" width="150" height="30" fill="#0a0a0a" stroke="#606060" rx="3"/>
+    <text x="75" y="100" text-anchor="middle" fill="#e0e0e0">themes/borg.json</text>
+    
+    <rect x="0" y="120" width="150" height="30" fill="#0a0a0a" stroke="#606060" rx="3"/>
+    <text x="75" y="140" text-anchor="middle" fill="#e0e0e0">.env</text>
+  </g>
+  
+  <!-- External Tools Layer -->
+  <rect x="50" y="550" width="1300" height="180" fill="none" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="70" y="575" fill="#00ffff" font-family="Consolas, monospace" font-size="14">EXTERNAL TOOLS LAYER</text>
+  
+  <!-- FFDec -->
+  <g transform="translate(100, 595)">
+    <rect x="0" y="0" width="200" height="110" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <text x="100" y="30" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">FFDEC</text>
+    <text x="100" y="50" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">JPEXS Decompiler</text>
+    <line x1="20" y1="60" x2="180" y2="60" stroke="#333"/>
+    <text x="100" y="80" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• SWF Decompile</text>
+    <text x="100" y="95" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Export/Import</text>
+  </g>
+  
+  <!-- SWFTools -->
+  <g transform="translate(330, 595)">
+    <rect x="0" y="0" width="180" height="110" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <text x="90" y="30" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">SWFTools</text>
+    <text x="90" y="50" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Analysis Utilities</text>
+    <line x1="20" y1="60" x2="160" y2="60" stroke="#333"/>
+    <text x="90" y="80" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• swfdump</text>
+    <text x="90" y="95" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• swfstrings</text>
+  </g>
+  
+  <!-- RABCDAsm -->
+  <g transform="translate(540, 595)">
+    <rect x="0" y="0" width="180" height="110" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <text x="90" y="30" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">RABCDAsm</text>
+    <text x="90" y="50" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Bytecode Tools</text>
+    <line x1="20" y1="60" x2="160" y2="60" stroke="#333"/>
+    <text x="90" y="80" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• ABC Export</text>
+    <text x="90" y="95" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Bytecode Edit</text>
+  </g>
+  
+  <!-- Ruffle -->
+  <g transform="translate(750, 595)">
+    <rect x="0" y="0" width="180" height="110" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <text x="90" y="30" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">Ruffle</text>
+    <text x="90" y="50" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Flash Emulator</text>
+    <line x1="20" y1="60" x2="160" y2="60" stroke="#333"/>
+    <text x="90" y="80" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• SWF Playback</text>
+    <text x="90" y="95" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Testing</text>
+  </g>
+  
+  <!-- Flash Player -->
+  <g transform="translate(960, 595)">
+    <rect x="0" y="0" width="180" height="110" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <text x="90" y="30" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">Flash Player</text>
+    <text x="90" y="50" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Native Runtime</text>
+    <line x1="20" y1="60" x2="160" y2="60" stroke="#333"/>
+    <text x="90" y="80" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Debug Player</text>
+    <text x="90" y="95" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Projector</text>
+  </g>
+  
+  <!-- Python Libs -->
+  <g transform="translate(1170, 595)">
+    <rect x="0" y="0" width="160" height="110" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="10"/>
+    <text x="80" y="30" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="14" font-weight="bold">Python Libs</text>
+    <line x1="20" y1="45" x2="140" y2="45" stroke="#333"/>
+    <text x="80" y="65" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Py3AMF</text>
+    <text x="80" y="80" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• Pygments</text>
+    <text x="80" y="95" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">• PIL/Pillow</text>
+  </g>
+  
+  <!-- Data Layer -->
+  <rect x="50" y="750" width="1300" height="120" fill="none" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="70" y="775" fill="#ff6600" font-family="Consolas, monospace" font-size="14">DATA LAYER</text>
+  
+  <!-- SWF Files -->
+  <g transform="translate(100, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">📄 SWF Files</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Client/Bot Binaries</text>
+  </g>
+  
+  <!-- SOL Files -->
+  <g transform="translate(280, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">🔑 SOL Files</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Flash Cookies</text>
+  </g>
+  
+  <!-- Project Files -->
+  <g transform="translate(460, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">📁 Project Files</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">.svony Projects</text>
+  </g>
+  
+  <!-- Scripts -->
+  <g transform="translate(640, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">📜 Bot Scripts</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">.txt Script Files</text>
+  </g>
+  
+  <!-- Assets -->
+  <g transform="translate(820, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">🎨 Assets</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Images/Sounds</text>
+  </g>
+  
+  <!-- Database -->
+  <g transform="translate(1000, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">🗃️ SQLite DB</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">accounts.db</text>
+  </g>
+  
+  <!-- Exports -->
+  <g transform="translate(1180, 795)">
+    <rect x="0" y="0" width="150" height="55" fill="#1a1a1a" stroke="#ff6600" rx="5"/>
+    <text x="75" y="20" text-anchor="middle" fill="#ff6600" font-family="Arial" font-size="12">📦 Exports</text>
+    <text x="75" y="40" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Builds/Patches</text>
+  </g>
+  
+  <!-- Connection Arrows -->
+  <!-- User to App -->
+  <line x1="190" y1="175" x2="255" y2="250" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  
+  <!-- App to Core -->
+  <line x1="430" y1="380" x2="460" y2="380" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  
+  <!-- Core to Evony -->
+  <line x1="860" y1="380" x2="890" y2="380" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  
+  <!-- Core to Tools -->
+  <line x1="660" y1="510" x2="660" y2="550" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  
+  <!-- Tools to Data -->
+  <line x1="660" y1="730" x2="660" y2="750" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowGreen)"/>
+  
+  <!-- Legend -->
+  <rect x="50" y="890" width="1300" height="80" fill="#0a0a0a" stroke="#333" stroke-width="1" rx="5"/>
+  <text x="70" y="915" fill="#00ff00" font-family="Consolas, monospace" font-size="12">LEGEND:</text>
+  
+  <g transform="translate(150, 905)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="20" height="20" fill="url(#borgGradient)" stroke="#00ff00"/>
+    <text x="30" y="15" fill="#e0e0e0">Core Component</text>
+    
+    <rect x="150" y="0" width="20" height="20" fill="#1a1a1a" stroke="#00ffff"/>
+    <text x="180" y="15" fill="#e0e0e0">External Tool</text>
+    
+    <rect x="300" y="0" width="20" height="20" fill="#1a1a1a" stroke="#ff6600"/>
+    <text x="330" y="15" fill="#e0e0e0">Data Storage</text>
+    
+    <rect x="450" y="0" width="20" height="20" fill="#1a1a1a" stroke="#808080"/>
+    <text x="480" y="15" fill="#e0e0e0">Configuration</text>
+    
+    <line x1="600" y1="10" x2="640" y2="10" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="650" y="15" fill="#e0e0e0">Data Flow</text>
+    
+    <rect x="750" y="0" width="20" height="20" fill="none" stroke="#00ffff" stroke-dasharray="5,3"/>
+    <text x="780" y="15" fill="#e0e0e0">Planned Feature</text>
+  </g>
+  
+  <g transform="translate(150, 945)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0">Python 3.10+ | CustomTkinter 5.2+ | Java 8+ (for FFDec) | Windows 10/11 Primary</text>
+  </g>
+</svg>

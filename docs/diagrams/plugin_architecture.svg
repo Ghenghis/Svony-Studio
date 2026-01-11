@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="plugGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#plugGrad)"/>
+  <text x="400" y="35" text-anchor="middle" fill="#9f7aea" font-size="22" font-weight="bold">🔌 Plugin Architecture</text>
+
+  <!-- Core System -->
+  <rect x="280" y="60" width="240" height="80" rx="8" fill="#1e3a5f" stroke="#00ff88" stroke-width="3"/>
+  <text x="400" y="95" text-anchor="middle" fill="#00ff88" font-size="16" font-weight="bold">Svony Studio Core</text>
+  <text x="400" y="118" text-anchor="middle" fill="#a0aec0" font-size="11">Plugin Manager, Event System, API</text>
+
+  <!-- Plugin Interface -->
+  <rect x="280" y="160" width="240" height="60" rx="8" fill="#2d3748" stroke="#9f7aea" stroke-width="2"/>
+  <text x="400" y="190" text-anchor="middle" fill="#9f7aea" font-size="14" font-weight="bold">Plugin Interface</text>
+  <text x="400" y="210" text-anchor="middle" fill="#a0aec0" font-size="10">BasePlugin, hooks, lifecycle</text>
+
+  <!-- Arrow -->
+  <path d="M400 140 L400 160" stroke="#00ff88" stroke-width="2"/>
+
+  <!-- Plugins Row -->
+  <rect x="30" y="250" width="150" height="100" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="105" y="280" text-anchor="middle" fill="#4299e1" font-size="12" font-weight="bold">Analyzer Plugins</text>
+  <text x="45" y="305" fill="#a0aec0" font-size="9">• Custom parsers</text>
+  <text x="45" y="320" fill="#a0aec0" font-size="9">• Signature detect</text>
+  <text x="45" y="335" fill="#a0aec0" font-size="9">• Pattern match</text>
+
+  <rect x="200" y="250" width="150" height="100" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="275" y="280" text-anchor="middle" fill="#48bb78" font-size="12" font-weight="bold">Export Plugins</text>
+  <text x="215" y="305" fill="#a0aec0" font-size="9">• Format converters</text>
+  <text x="215" y="320" fill="#a0aec0" font-size="9">• Report generators</text>
+  <text x="215" y="335" fill="#a0aec0" font-size="9">• Data exporters</text>
+
+  <rect x="370" y="250" width="150" height="100" rx="8" fill="#2d3748" stroke="#ed8936" stroke-width="2"/>
+  <text x="445" y="280" text-anchor="middle" fill="#ed8936" font-size="12" font-weight="bold">Bot Plugins</text>
+  <text x="385" y="305" fill="#a0aec0" font-size="9">• New bot types</text>
+  <text x="385" y="320" fill="#a0aec0" font-size="9">• Script commands</text>
+  <text x="385" y="335" fill="#a0aec0" font-size="9">• Automation hooks</text>
+
+  <rect x="540" y="250" width="150" height="100" rx="8" fill="#2d3748" stroke="#f56565" stroke-width="2"/>
+  <text x="615" y="280" text-anchor="middle" fill="#f56565" font-size="12" font-weight="bold">UI Plugins</text>
+  <text x="555" y="305" fill="#a0aec0" font-size="9">• Custom panels</text>
+  <text x="555" y="320" fill="#a0aec0" font-size="9">• Menu items</text>
+  <text x="555" y="335" fill="#a0aec0" font-size="9">• Theme extensions</text>
+
+  <!-- Arrows to plugins -->
+  <path d="M300 220 L105 250" stroke="#9f7aea" stroke-width="1"/>
+  <path d="M350 220 L275 250" stroke="#9f7aea" stroke-width="1"/>
+  <path d="M450 220 L445 250" stroke="#9f7aea" stroke-width="1"/>
+  <path d="M500 220 L615 250" stroke="#9f7aea" stroke-width="1"/>
+
+  <!-- Plugin Structure -->
+  <rect x="30" y="380" width="350" height="105" rx="8" fill="#1e3a5f" stroke="#718096"/>
+  <text x="205" y="405" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Plugin Structure</text>
+  <text x="45" y="430" fill="#4299e1" font-size="10" font-family="monospace">plugins/</text>
+  <text x="65" y="445" fill="#a0aec0" font-size="10" font-family="monospace">my_plugin/</text>
+  <text x="85" y="460" fill="#a0aec0" font-size="10" font-family="monospace">__init__.py, plugin.py</text>
+  <text x="85" y="475" fill="#a0aec0" font-size="10" font-family="monospace">manifest.json</text>
+
+  <!-- Hooks -->
+  <rect x="400" y="380" width="370" height="105" rx="8" fill="#1e3a5f" stroke="#718096"/>
+  <text x="585" y="405" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Available Hooks</text>
+  <text x="415" y="430" fill="#48bb78" font-size="10">on_swf_load, on_swf_analyze, on_script_extract</text>
+  <text x="415" y="450" fill="#ed8936" font-size="10">on_bot_start, on_bot_command, on_bot_stop</text>
+  <text x="415" y="470" fill="#4299e1" font-size="10">on_ui_init, on_menu_build, on_settings_save</text>
+</svg>

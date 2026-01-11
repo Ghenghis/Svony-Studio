@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" width="1000" height="1200">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00ff00;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#00ffff;stop-opacity:0.1"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1000" height="1200" fill="#0a0a0a"/>
+  
+  <!-- Title -->
+  <text x="500" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="24" font-weight="bold" filter="url(#glow)">⬢ SWF FILE STRUCTURE</text>
+  <text x="500" y="65" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">"Anatomy of a Flash Binary"</text>
+  
+  <!-- Main SWF Container -->
+  <rect x="50" y="90" width="400" height="1070" fill="none" stroke="#00ff00" stroke-width="3" rx="10"/>
+  <text x="250" y="115" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="16" font-weight="bold">SWF FILE</text>
+  
+  <!-- Header Section -->
+  <rect x="70" y="130" width="360" height="180" fill="url(#headerGrad)" stroke="#00ff00" stroke-width="2" rx="8"/>
+  <text x="250" y="155" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">HEADER (8+ bytes)</text>
+  
+  <g transform="translate(90, 170)" font-family="Consolas, monospace" font-size="11">
+    <!-- Signature -->
+    <rect x="0" y="0" width="100" height="30" fill="#1a1a1a" stroke="#ff6600" stroke-width="2"/>
+    <text x="50" y="12" text-anchor="middle" fill="#ff6600" font-size="10">Signature</text>
+    <text x="50" y="25" text-anchor="middle" fill="#e0e0e0">3 bytes</text>
+    
+    <rect x="110" y="0" width="210" height="30" fill="#0a0a0a" stroke="#333"/>
+    <text x="215" y="20" text-anchor="middle" fill="#808080" font-size="10">"FWS" | "CWS" | "ZWS"</text>
+    
+    <!-- Version -->
+    <rect x="0" y="35" width="100" height="30" fill="#1a1a1a" stroke="#ff6600" stroke-width="2"/>
+    <text x="50" y="47" text-anchor="middle" fill="#ff6600" font-size="10">Version</text>
+    <text x="50" y="60" text-anchor="middle" fill="#e0e0e0">1 byte</text>
+    
+    <rect x="110" y="35" width="210" height="30" fill="#0a0a0a" stroke="#333"/>
+    <text x="215" y="55" text-anchor="middle" fill="#808080" font-size="10">Flash version (e.g., 11)</text>
+    
+    <!-- File Length -->
+    <rect x="0" y="70" width="100" height="30" fill="#1a1a1a" stroke="#ff6600" stroke-width="2"/>
+    <text x="50" y="82" text-anchor="middle" fill="#ff6600" font-size="10">FileLength</text>
+    <text x="50" y="95" text-anchor="middle" fill="#e0e0e0">4 bytes</text>
+    
+    <rect x="110" y="70" width="210" height="30" fill="#0a0a0a" stroke="#333"/>
+    <text x="215" y="90" text-anchor="middle" fill="#808080" font-size="10">Uncompressed size (LE)</text>
+    
+    <!-- Frame Size -->
+    <rect x="0" y="105" width="100" height="25" fill="#1a1a1a" stroke="#00ffff" stroke-width="1"/>
+    <text x="50" y="122" text-anchor="middle" fill="#00ffff" font-size="10">FrameSize</text>
+    
+    <!-- Frame Rate -->
+    <rect x="110" y="105" width="100" height="25" fill="#1a1a1a" stroke="#00ffff" stroke-width="1"/>
+    <text x="160" y="122" text-anchor="middle" fill="#00ffff" font-size="10">FrameRate</text>
+    
+    <!-- Frame Count -->
+    <rect x="220" y="105" width="100" height="25" fill="#1a1a1a" stroke="#00ffff" stroke-width="1"/>
+    <text x="270" y="122" text-anchor="middle" fill="#00ffff" font-size="10">FrameCount</text>
+  </g>
+  
+  <!-- Tags Section -->
+  <rect x="70" y="320" width="360" height="820" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+  <text x="250" y="345" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">TAGS (Variable)</text>
+  
+  <!-- Tag Structure -->
+  <g transform="translate(90, 360)">
+    <rect x="0" y="0" width="320" height="60" fill="#0a0a0a" stroke="#ff6600" stroke-width="1" rx="5"/>
+    <text x="160" y="20" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="12" font-weight="bold">TAG RECORD HEADER</text>
+    <text x="160" y="45" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="10">TagCodeAndLength (2 bytes) [+ Length (4 bytes if long)]</text>
+  </g>
+  
+  <!-- Control Tags -->
+  <g transform="translate(90, 435)">
+    <rect x="0" y="0" width="320" height="110" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="5"/>
+    <text x="160" y="22" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="12" font-weight="bold">CONTROL TAGS</text>
+    
+    <g font-family="Arial" font-size="10" fill="#808080">
+      <text x="20" y="45">• SetBackgroundColor (9)</text>
+      <text x="20" y="60">• ShowFrame (1)</text>
+      <text x="20" y="75">• FileAttributes (69)</text>
+      <text x="20" y="90">• Metadata (77)</text>
+      <text x="180" y="45">• EnableDebugger2 (64)</text>
+      <text x="180" y="60">• ScriptLimits (65)</text>
+      <text x="180" y="75">• End (0)</text>
+    </g>
+  </g>
+  
+  <!-- Definition Tags -->
+  <g transform="translate(90, 555)">
+    <rect x="0" y="0" width="320" height="150" fill="#0a0a0a" stroke="#00ffff" stroke-width="1" rx="5"/>
+    <text x="160" y="22" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="12" font-weight="bold">DEFINITION TAGS</text>
+    
+    <g font-family="Arial" font-size="10" fill="#808080">
+      <text x="20" y="45">• DefineShape (2, 22, 32, 83)</text>
+      <text x="20" y="60">• DefineBits (6, 21, 35, 90)</text>
+      <text x="20" y="75">• DefineSprite (39)</text>
+      <text x="20" y="90">• DefineText (11, 33)</text>
+      <text x="20" y="105">• DefineFont (10, 48, 75)</text>
+      <text x="20" y="120">• DefineSound (14)</text>
+      <text x="20" y="135">• DefineBinaryData (87)</text>
+    </g>
+  </g>
+  
+  <!-- ABC Tags (ActionScript 3) -->
+  <g transform="translate(90, 715)">
+    <rect x="0" y="0" width="320" height="200" fill="#0a0a0a" stroke="#ff6600" stroke-width="2" rx="5"/>
+    <text x="160" y="22" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="12" font-weight="bold">⚡ ABC TAGS (AS3 Code)</text>
+    
+    <!-- DoABC Tag -->
+    <rect x="15" y="35" width="290" height="150" fill="#1a1a1a" stroke="#ff6600" stroke-width="1" rx="3"/>
+    <text x="160" y="55" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">DoABC (Tag 82)</text>
+    
+    <g font-family="Consolas" font-size="9" fill="#606060">
+      <text x="30" y="75">Flags (4 bytes)</text>
+      <text x="30" y="90">Name (string, null-term)</text>
+      <text x="30" y="110" fill="#00ff00">ABC Data:</text>
+      <text x="45" y="125">• Constant Pool</text>
+      <text x="45" y="140">• Methods</text>
+      <text x="45" y="155">• Metadata</text>
+      <text x="45" y="170">• Classes/Scripts</text>
+      <text x="160" y="125">• Method Bodies</text>
+      <text x="160" y="140">• Bytecode</text>
+      <text x="160" y="155">• Exception Info</text>
+    </g>
+  </g>
+  
+  <!-- SymbolClass Tag -->
+  <g transform="translate(90, 925)">
+    <rect x="0" y="0" width="320" height="80" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="5"/>
+    <text x="160" y="22" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="12" font-weight="bold">SYMBOLCLASS TAG (76)</text>
+    <g font-family="Arial" font-size="10" fill="#808080">
+      <text x="20" y="45">Maps character IDs to AS3 class names</text>
+      <text x="20" y="65">• ID → com.evony.client.Main</text>
+    </g>
+  </g>
+  
+  <!-- End Tag -->
+  <g transform="translate(90, 1015)">
+    <rect x="0" y="0" width="320" height="50" fill="#0a0a0a" stroke="#ff0000" stroke-width="2" rx="5"/>
+    <text x="160" y="32" text-anchor="middle" fill="#ff0000" font-family="Consolas, monospace" font-size="12" font-weight="bold">END TAG (0)</text>
+  </g>
+  
+  <!-- Right Side - Detailed Breakdowns -->
+  
+  <!-- Compression Types -->
+  <g transform="translate(520, 90)">
+    <rect x="0" y="0" width="440" height="160" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+    <text x="220" y="25" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">COMPRESSION TYPES</text>
+    
+    <g font-family="Consolas" font-size="11">
+      <rect x="20" y="40" width="120" height="50" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+      <text x="80" y="60" text-anchor="middle" fill="#00ff00" font-weight="bold">FWS</text>
+      <text x="80" y="78" text-anchor="middle" fill="#808080" font-size="10">Uncompressed</text>
+      
+      <rect x="160" y="40" width="120" height="50" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+      <text x="220" y="60" text-anchor="middle" fill="#00ffff" font-weight="bold">CWS</text>
+      <text x="220" y="78" text-anchor="middle" fill="#808080" font-size="10">ZLIB (SWF6+)</text>
+      
+      <rect x="300" y="40" width="120" height="50" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+      <text x="360" y="60" text-anchor="middle" fill="#ff6600" font-weight="bold">ZWS</text>
+      <text x="360" y="78" text-anchor="middle" fill="#808080" font-size="10">LZMA (SWF13+)</text>
+    </g>
+    
+    <text x="220" y="120" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">After header, remaining data is compressed</text>
+    <text x="220" y="140" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">Evony uses LZMA (ZWS) for smaller file size</text>
+  </g>
+  
+  <!-- Evony-Specific Classes -->
+  <g transform="translate(520, 270)">
+    <rect x="0" y="0" width="440" height="280" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="8"/>
+    <text x="220" y="25" text-anchor="middle" fill="#ff6600" font-family="Consolas, monospace" font-size="14" font-weight="bold">⬢ EVONY CLASS STRUCTURE</text>
+    
+    <g font-family="Consolas" font-size="10" fill="#e0e0e0">
+      <text x="20" y="50" fill="#00ff00" font-weight="bold">Client Classes:</text>
+      <text x="30" y="70">com.evony.client.Main</text>
+      <text x="30" y="85">com.evony.client.LoginManager</text>
+      <text x="30" y="100">com.evony.client.action.ActionFactory</text>
+      <text x="30" y="115">com.evony.client.view.*</text>
+      
+      <text x="20" y="140" fill="#00ff00" font-weight="bold">Common Classes:</text>
+      <text x="30" y="160">com.evony.common.beans.*</text>
+      <text x="30" y="175">com.evony.common.module.*</text>
+      <text x="30" y="190">com.evony.common.constants.*</text>
+      
+      <text x="20" y="215" fill="#00ff00" font-weight="bold">AutoEvony/RoboEvony:</text>
+      <text x="30" y="235">autoevony.cmds.Commands</text>
+      <text x="30" y="250">autoevony.scripts.Script</text>
+      <text x="30" y="265">autoevony.data.AccountManager</text>
+    </g>
+  </g>
+  
+  <!-- ABC Bytecode Detail -->
+  <g transform="translate(520, 570)">
+    <rect x="0" y="0" width="440" height="260" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="8"/>
+    <text x="220" y="25" text-anchor="middle" fill="#00ffff" font-family="Consolas, monospace" font-size="14" font-weight="bold">ABC BYTECODE STRUCTURE</text>
+    
+    <g font-family="Consolas" font-size="10">
+      <rect x="20" y="40" width="190" height="200" fill="#0a0a0a" stroke="#333" rx="5"/>
+      <text x="115" y="60" text-anchor="middle" fill="#00ff00" font-weight="bold">Constant Pool</text>
+      <text x="30" y="80" fill="#808080">• int_count + ints</text>
+      <text x="30" y="95" fill="#808080">• uint_count + uints</text>
+      <text x="30" y="110" fill="#808080">• double_count + doubles</text>
+      <text x="30" y="125" fill="#808080">• string_count + strings</text>
+      <text x="30" y="140" fill="#808080">• namespace_count</text>
+      <text x="30" y="155" fill="#808080">• ns_set_count</text>
+      <text x="30" y="170" fill="#808080">• multiname_count</text>
+      <text x="30" y="190" fill="#606060" font-size="9">Used for class/method names</text>
+      <text x="30" y="205" fill="#606060" font-size="9">string references, etc.</text>
+      
+      <rect x="230" y="40" width="190" height="200" fill="#0a0a0a" stroke="#333" rx="5"/>
+      <text x="325" y="60" text-anchor="middle" fill="#00ff00" font-weight="bold">Code Structures</text>
+      <text x="240" y="80" fill="#808080">• method_count + methods</text>
+      <text x="240" y="95" fill="#808080">• metadata_count</text>
+      <text x="240" y="110" fill="#808080">• class_count + classes</text>
+      <text x="240" y="125" fill="#808080">• script_count + scripts</text>
+      <text x="240" y="140" fill="#808080">• method_body_count</text>
+      <text x="240" y="160" fill="#606060" font-size="9">Method bodies contain:</text>
+      <text x="250" y="175" fill="#606060" font-size="9">- max_stack, local_count</text>
+      <text x="250" y="190" fill="#606060" font-size="9">- code (bytecode)</text>
+      <text x="250" y="205" fill="#606060" font-size="9">- exception_info</text>
+    </g>
+  </g>
+  
+  <!-- Key Tags for RE -->
+  <g transform="translate(520, 850)">
+    <rect x="0" y="0" width="440" height="200" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+    <text x="220" y="25" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">🔍 KEY TAGS FOR RE</text>
+    
+    <g font-family="Arial" font-size="11">
+      <text x="20" y="50" fill="#ff6600" font-weight="bold">High Value Targets:</text>
+      <text x="30" y="70" fill="#e0e0e0">• DoABC (82) - All ActionScript 3 code</text>
+      <text x="30" y="90" fill="#e0e0e0">• DefineBinaryData (87) - Embedded resources</text>
+      <text x="30" y="110" fill="#e0e0e0">• SymbolClass (76) - Class name mappings</text>
+      
+      <text x="20" y="140" fill="#00ffff" font-weight="bold">Analysis Focus:</text>
+      <text x="30" y="160" fill="#808080">• Search for "SharedObject" in strings</text>
+      <text x="30" y="180" fill="#808080">• Look for URLLoader/URLRequest references</text>
+      <text x="30" y="200" fill="#808080">• Find encryption function names</text>
+    </g>
+  </g>
+  
+  <!-- Tools Reference -->
+  <g transform="translate(520, 1070)">
+    <rect x="0" y="0" width="440" height="80" fill="#0a0a0a" stroke="#808080" stroke-width="1" rx="5"/>
+    <text x="220" y="22" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">TOOLS FOR SWF ANALYSIS</text>
+    <g font-family="Arial" font-size="10" fill="#606060">
+      <text x="20" y="45">FFDec: Full decompilation, tag browsing, export</text>
+      <text x="20" y="62">SWFTools: swfdump for structure, swfstrings for text</text>
+      <text x="20" y="79">RABCDAsm: Low-level bytecode editing</text>
+    </g>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="50" y="1170" width="910" height="25" fill="#0a0a0a" stroke="#333" stroke-width="1" rx="3"/>
+  <g transform="translate(70, 1180)" font-family="Arial" font-size="10">
+    <rect x="0" y="2" width="12" height="12" fill="none" stroke="#ff6600" stroke-width="2"/>
+    <text x="20" y="12" fill="#e0e0e0">Required</text>
+    <rect x="90" y="2" width="12" height="12" fill="none" stroke="#00ff00" stroke-width="1"/>
+    <text x="110" y="12" fill="#e0e0e0">Control</text>
+    <rect x="180" y="2" width="12" height="12" fill="none" stroke="#00ffff" stroke-width="1"/>
+    <text x="200" y="12" fill="#e0e0e0">Definition</text>
+    <text x="300" y="12" fill="#808080">|</text>
+    <text x="320" y="12" fill="#808080">SWF Format: Adobe SWF File Format Specification v19</text>
+  </g>
+</svg>

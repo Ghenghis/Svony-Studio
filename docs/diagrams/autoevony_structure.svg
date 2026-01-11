@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 800" width="1050" height="800">
+  <rect width="1050" height="800" fill="#0a0a0a"/>
+  <text x="525" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ AUTOEVONY BOT - INTERNAL STRUCTURE</text>
+  <text x="525" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"AutoEvony2_NEW.swf - Automated Gameplay System"</text>
+  
+  <!-- Main Packages -->
+  <rect x="30" y="75" width="300" height="340" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="180" y="100" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">📦 autoevony.cmds</text>
+  
+  <g transform="translate(50,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="260" height="280" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="130" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Command Classes</text>
+    
+    <text x="15" y="45" fill="#ff6600">CityCommands</text>
+    <text x="25" y="62" fill="#808080">• buildBuilding(slot, type)</text>
+    <text x="25" y="77" fill="#808080">• upgradeBuilding(slot)</text>
+    <text x="25" y="92" fill="#808080">• demolishBuilding(slot)</text>
+    
+    <text x="15" y="115" fill="#00ffff">ArmyCommands</text>
+    <text x="25" y="132" fill="#808080">• trainTroops(type, count)</text>
+    <text x="25" y="147" fill="#808080">• marchArmy(target, units)</text>
+    <text x="25" y="162" fill="#808080">• recallArmy(marchId)</text>
+    
+    <text x="15" y="185" fill="#00ff00">AttackCommands</text>
+    <text x="25" y="202" fill="#808080">• attackNPC(level, waves)</text>
+    <text x="25" y="217" fill="#808080">• scoutTarget(x, y)</text>
+    <text x="25" y="232" fill="#808080">• attackPlayer(name)</text>
+    
+    <text x="15" y="255" fill="#808080">ResourceCommands</text>
+    <text x="25" y="272" fill="#606060">• transport(), trade()...</text>
+  </g>
+  
+  <!-- Scripts Package -->
+  <rect x="360" y="75" width="300" height="340" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="510" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📜 autoevony.scripts</text>
+  
+  <g transform="translate(380,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="260" height="280" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="130" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Script Engine</text>
+    
+    <text x="15" y="45" fill="#ff6600">ScriptParser</text>
+    <text x="25" y="62" fill="#808080">• loadScript(path)</text>
+    <text x="25" y="77" fill="#808080">• tokenize(text)</text>
+    <text x="25" y="92" fill="#808080">• parseCommand(line)</text>
+    
+    <text x="15" y="115" fill="#00ffff">ScriptExecutor</text>
+    <text x="25" y="132" fill="#808080">• run(script)</text>
+    <text x="25" y="147" fill="#808080">• executeStep(cmd)</text>
+    <text x="25" y="162" fill="#808080">• handleLoop(block)</text>
+    <text x="25" y="177" fill="#808080">• handleCondition(expr)</text>
+    
+    <text x="15" y="200" fill="#00ff00">ScriptContext</text>
+    <text x="25" y="217" fill="#808080">• variables: Map</text>
+    <text x="25" y="232" fill="#808080">• state: GameState</text>
+    <text x="25" y="247" fill="#808080">• currentLine: int</text>
+    
+    <text x="15" y="270" fill="#808080">• loopStack: Array</text>
+  </g>
+  
+  <!-- Data Package -->
+  <rect x="690" y="75" width="330" height="340" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="855" y="100" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">💾 autoevony.data</text>
+  
+  <g transform="translate(710,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="290" height="280" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="145" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Data Management</text>
+    
+    <text x="15" y="45" fill="#ff6600">AccountManager</text>
+    <text x="25" y="62" fill="#808080">• accounts: Array&lt;Account&gt;</text>
+    <text x="25" y="77" fill="#808080">• loadFromSOL()</text>
+    <text x="25" y="92" fill="#808080">• switchAccount(id)</text>
+    <text x="25" y="107" fill="#808080">• currentAccount: Account</text>
+    
+    <text x="15" y="130" fill="#00ffff">GameState</text>
+    <text x="25" y="147" fill="#808080">• cities: Array&lt;City&gt;</text>
+    <text x="25" y="162" fill="#808080">• heroes: Array&lt;Hero&gt;</text>
+    <text x="25" y="177" fill="#808080">• armies: Array&lt;Army&gt;</text>
+    <text x="25" y="192" fill="#808080">• resources: Object</text>
+    
+    <text x="15" y="215" fill="#00ff00">ConfigManager</text>
+    <text x="25" y="232" fill="#808080">• settings: Object</text>
+    <text x="25" y="247" fill="#808080">• scriptPaths: Array</text>
+    <text x="25" y="262" fill="#808080">• save() / load()</text>
+  </g>
+  
+  <!-- Script Syntax -->
+  <rect x="30" y="435" width="480" height="180" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="270" y="460" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">SCRIPT SYNTAX</text>
+  
+  <g transform="translate(50,475)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="220" height="125" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="10" y="15" fill="#606060">// farm_script.txt</text>
+    <text x="10" y="32" fill="#ff6600">LOOP</text><text x="45" y="32" fill="#00ffff">100</text>
+    <text x="20" y="49" fill="#00ff00">ATTACK_NPC</text><text x="95" y="49" fill="#00ffff">5 50</text>
+    <text x="20" y="66" fill="#00ff00">WAIT</text><text x="55" y="66" fill="#00ffff">120</text>
+    <text x="20" y="83" fill="#00ff00">IF</text><text x="35" y="83" fill="#808080">$troops &gt; 10000</text>
+    <text x="30" y="100" fill="#00ff00">RECALL_ALL</text>
+    <text x="20" y="117" fill="#ff6600">ENDIF</text>
+    <text x="10" y="134" fill="#ff6600">END</text>
+    
+    <rect x="240" y="0" width="200" height="125" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="250" y="18" fill="#00ff00" font-weight="bold">Commands:</text>
+    <text x="260" y="38" fill="#808080">ATTACK_NPC lvl count</text>
+    <text x="260" y="55" fill="#808080">TRAIN unit count</text>
+    <text x="260" y="72" fill="#808080">BUILD type slot</text>
+    <text x="260" y="89" fill="#808080">WAIT seconds</text>
+    <text x="260" y="106" fill="#808080">LOOP n ... END</text>
+    <text x="260" y="123" fill="#808080">IF cond ... ENDIF</text>
+  </g>
+  
+  <!-- Execution Flow -->
+  <rect x="540" y="435" width="480" height="180" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="780" y="460" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">EXECUTION FLOW</text>
+  
+  <g transform="translate(560,480)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="80" height="40" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="40" y="25" text-anchor="middle" fill="#00ff00">Load Script</text>
+    
+    <line x1="85" y1="20" x2="105" y2="20" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="105,15 115,20 105,25" fill="#00ff00"/>
+    
+    <rect x="120" y="0" width="80" height="40" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="160" y="25" text-anchor="middle" fill="#00ffff">Parse</text>
+    
+    <line x1="205" y1="20" x2="225" y2="20" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="225,15 235,20 225,25" fill="#00ff00"/>
+    
+    <rect x="240" y="0" width="80" height="40" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="280" y="25" text-anchor="middle" fill="#ff6600">Execute</text>
+    
+    <line x1="325" y1="20" x2="345" y2="20" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="345,15 355,20 345,25" fill="#00ff00"/>
+    
+    <rect x="360" y="0" width="80" height="40" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="400" y="25" text-anchor="middle" fill="#808080">Wait/Loop</text>
+    
+    <!-- Loop back arrow -->
+    <path d="M 400 45 L 400 65 L 280 65 L 280 45" fill="none" stroke="#808080" stroke-width="1" stroke-dasharray="3,3"/>
+    <polygon points="275,45 280,35 285,45" fill="#808080"/>
+    
+    <text x="0" y="90" fill="#808080">Each command is executed sequentially with delays</text>
+    <text x="0" y="108" fill="#808080">to avoid detection and rate limiting.</text>
+    
+    <text x="0" y="130" fill="#00ff00" font-weight="bold">Variables: </text>
+    <text x="70" y="130" fill="#808080">$gold, $food, $wood, $stone, $iron, $troops</text>
+  </g>
+  
+  <!-- Integration -->
+  <rect x="30" y="635" width="990" height="145" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="525" y="660" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⬢ SVONY STUDIO INTEGRATION</text>
+  
+  <g transform="translate(50,680)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="180" height="80" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="90" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">Script Browser</text>
+    <text x="90" y="40" text-anchor="middle" fill="#808080" font-size="10">View AutoEvony scripts</text>
+    <text x="90" y="55" text-anchor="middle" fill="#808080" font-size="10">from decompiled SWF</text>
+    <text x="90" y="70" text-anchor="middle" fill="#606060" font-size="9">autoevony.scripts.*</text>
+    
+    <rect x="200" y="0" width="180" height="80" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="290" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">Command Docs</text>
+    <text x="290" y="40" text-anchor="middle" fill="#808080" font-size="10">Reference for all</text>
+    <text x="290" y="55" text-anchor="middle" fill="#808080" font-size="10">available commands</text>
+    <text x="290" y="70" text-anchor="middle" fill="#606060" font-size="9">autoevony.cmds.*</text>
+    
+    <rect x="400" y="0" width="180" height="80" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="490" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Account Sync</text>
+    <text x="490" y="40" text-anchor="middle" fill="#808080" font-size="10">Load accounts from</text>
+    <text x="490" y="55" text-anchor="middle" fill="#808080" font-size="10">SOL → AutoEvony</text>
+    <text x="490" y="70" text-anchor="middle" fill="#606060" font-size="9">autoevony.data.*</text>
+    
+    <rect x="600" y="0" width="180" height="80" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="690" y="20" text-anchor="middle" fill="#808080" font-weight="bold">Script Editor</text>
+    <text x="690" y="40" text-anchor="middle" fill="#606060" font-size="10">Create/edit .txt</text>
+    <text x="690" y="55" text-anchor="middle" fill="#606060" font-size="10">script files</text>
+    <text x="690" y="70" text-anchor="middle" fill="#606060" font-size="9">Syntax highlighting</text>
+    
+    <rect x="800" y="0" width="150" height="80" fill="#00ff00" rx="5"/>
+    <text x="875" y="30" text-anchor="middle" fill="#0a0a0a" font-weight="bold">⬢ Launch</text>
+    <text x="875" y="50" text-anchor="middle" fill="#0a0a0a" font-size="10">Run bot with</text>
+    <text x="875" y="65" text-anchor="middle" fill="#0a0a0a" font-size="10">selected account</text>
+  </g>
+</svg>

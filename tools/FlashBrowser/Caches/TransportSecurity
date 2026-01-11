@@ -1,0 +1,50 @@
+{
+   "+loO+DGmT6DTr59JZFAnGSlBAwPkO5M/R9ec1Sw/9KA=": {
+      "expiry": 1798951632.343405,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1767415632.343407
+   },
+   "26YaoM4gVrY0ie3hywpFBUJh47nIlvTljf0QEZuoLCM=": {
+      "expiry": 1798951631.982738,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1767415631.98274
+   },
+   "M4bfUnCmQAi4PNb3B8aI/2+SVJhHKsMfMMT7fzi6ij4=": {
+      "expiry": 1798951561.570269,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1767415561.570272
+   },
+   "OJAwwDug+gPr+xWjx2kFIFhHDQULu5ljftVMMZ74I4o=": {
+      "expiry": 1798951554.336883,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1767415554.336886
+   },
+   "TZmujbl93Yt3JI8wZ4X/zjkA0WFNGNW44A+o7h4YyHw=": {
+      "expiry": 1782967632.226547,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1767415632.226549
+   },
+   "WYknkx9JAhu/Dw+LQoXCPmo3e56REYVja6s1C+iZzYE=": {
+      "expiry": 1783183555.45101,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1767415555.451012
+   },
+   "eMIhdBIeGO0Ugn/hljmbZogTnAA6ZNUajhwz+oVcsH0=": {
+      "expiry": 1798951554.690929,
+      "mode": "force-https",
+      "sts_include_subdomains": true,
+      "sts_observed": 1767415554.690932
+   },
+   "kYxWDeIDVgesBS02XkmPRTIpB0nkimBvKZESXctn8eA=": {
+      "expiry": 1798951632.129746,
+      "mode": "force-https",
+      "sts_include_subdomains": false,
+      "sts_observed": 1767415632.129748
+   }
+}

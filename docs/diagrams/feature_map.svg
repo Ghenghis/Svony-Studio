@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1100" width="1400" height="1100">
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1400" height="1100" fill="#0a0a0a"/>
+  
+  <text x="700" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="28" font-weight="bold" filter="url(#glow)">⬢ SVONY STUDIO - COMPLETE FEATURE MAP</text>
+  <text x="700" y="65" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">"All Features at a Glance"</text>
+  
+  <!-- Central Hub -->
+  <circle cx="700" cy="400" r="80" fill="#1a1a1a" stroke="#00ff00" stroke-width="3"/>
+  <text x="700" y="390" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="16" font-weight="bold">⬢ SVONY</text>
+  <text x="700" y="410" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="16" font-weight="bold">STUDIO</text>
+  <text x="700" y="430" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">v1.0.0</text>
+  
+  <!-- Category 1: File Operations (Top Left) -->
+  <g transform="translate(100, 100)">
+    <rect x="0" y="0" width="280" height="220" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#ff6600" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">📁 FILE OPERATIONS</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">New Project</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">Open Project (.svony)</text>
+      <text x="0" y="44" fill="#00ff00">✓</text><text x="20" y="44">Save / Save As</text>
+      <text x="0" y="66" fill="#00ff00">✓</text><text x="20" y="66">Recent Projects</text>
+      <text x="0" y="88" fill="#00ff00">✓</text><text x="20" y="88">Import SWF Files</text>
+      <text x="0" y="110" fill="#00ff00">✓</text><text x="20" y="110">Import SOL Files</text>
+      <text x="0" y="132" fill="#00ff00">✓</text><text x="20" y="132">Export Assets</text>
+      <text x="0" y="154" fill="#00ff00">✓</text><text x="20" y="154">Export Reports</text>
+    </g>
+    
+    <line x1="280" y1="110" x2="520" y2="320" stroke="#ff6600" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 2: SWF Analysis (Top Center) -->
+  <g transform="translate(560, 80)">
+    <rect x="0" y="0" width="280" height="240" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#00ff00" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">🔧 SWF ANALYSIS</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">Load SWF Files</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">Display SWF Info</text>
+      <text x="0" y="44" fill="#00ff00">✓</text><text x="20" y="44">Compression Detection</text>
+      <text x="0" y="66" fill="#00ff00">✓</text><text x="20" y="66">Tag Enumeration</text>
+      <text x="0" y="88" fill="#00ff00">✓</text><text x="20" y="88">Class Analysis</text>
+      <text x="0" y="110" fill="#00ff00">✓</text><text x="20" y="110">Script Decompilation</text>
+      <text x="0" y="132" fill="#00ff00">✓</text><text x="20" y="132">Asset Extraction</text>
+      <text x="0" y="154" fill="#00ffff">○</text><text x="20" y="154">Deobfuscation</text>
+      <text x="0" y="176" fill="#00ffff">○</text><text x="20" y="176">String Search</text>
+    </g>
+    
+    <line x1="140" y1="240" x2="700" y2="320" stroke="#00ff00" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 3: SOL Management (Top Right) -->
+  <g transform="translate(1020, 100)">
+    <rect x="0" y="0" width="280" height="220" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#00ffff" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">🔑 SOL MANAGEMENT</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">Auto-Scan Locations</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">Parse AMF Data</text>
+      <text x="0" y="44" fill="#00ff00">✓</text><text x="20" y="44">Display Accounts</text>
+      <text x="0" y="66" fill="#00ff00">✓</text><text x="20" y="66">Extract Credentials</text>
+      <text x="0" y="88" fill="#00ffff">○</text><text x="20" y="88">Edit SOL Values</text>
+      <text x="0" y="110" fill="#00ffff">○</text><text x="20" y="110">Export to JSON</text>
+      <text x="0" y="132" fill="#00ffff">○</text><text x="20" y="132">Import from JSON</text>
+      <text x="0" y="154" fill="#00ffff">○</text><text x="20" y="154">SQLite Database</text>
+    </g>
+    
+    <line x1="0" y1="110" x2="180" y2="320" stroke="#00ffff" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 4: Evony Features (Left) -->
+  <g transform="translate(50, 380)">
+    <rect x="0" y="0" width="280" height="280" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#ff6600" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">⬢ EVONY FEATURES</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">Borg Mode (Full Analysis)</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">SharedObject Finder</text>
+      <text x="0" y="44" fill="#00ff00">✓</text><text x="20" y="44">Network Call Scanner</text>
+      <text x="0" y="66" fill="#00ff00">✓</text><text x="20" y="66">Account Extraction</text>
+      <text x="0" y="88" fill="#00ffff">○</text><text x="20" y="88">Class Browser</text>
+      <text x="0" y="110" fill="#00ffff">○</text><text x="20" y="110">Protocol Documentation</text>
+      <text x="0" y="132" fill="#00ffff">○</text><text x="20" y="132">Quick Patches Menu</text>
+      <text x="0" y="154" fill="#00ffff">○</text><text x="20" y="154">Server URL Patcher</text>
+      <text x="0" y="176" fill="#00ffff">○</text><text x="20" y="176">Version Check Bypass</text>
+      <text x="0" y="198" fill="#00ffff">○</text><text x="20" y="198">Bot Script Manager</text>
+      <text x="0" y="220" fill="#808080">◇</text><text x="20" y="220">Protocol Analyzer</text>
+    </g>
+    
+    <line x1="280" y1="140" x2="620" y2="400" stroke="#ff6600" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 5: UI Components (Right) -->
+  <g transform="translate(1070, 380)">
+    <rect x="0" y="0" width="280" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#00ff00" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">🖥️ UI COMPONENTS</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">Project Explorer Panel</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">Tab View System</text>
+      <text x="0" y="44" fill="#00ff00">✓</text><text x="20" y="44">Overview Tab</text>
+      <text x="0" y="66" fill="#00ff00">✓</text><text x="20" y="66">Scripts Tab</text>
+      <text x="0" y="88" fill="#00ff00">✓</text><text x="20" y="88">Assets Tab</text>
+      <text x="0" y="110" fill="#00ff00">✓</text><text x="20" y="110">Search Tab</text>
+      <text x="0" y="132" fill="#00ff00">✓</text><text x="20" y="132">Console Tab</text>
+      <text x="0" y="154" fill="#00ff00">✓</text><text x="20" y="154">SOL Manager Panel</text>
+      <text x="0" y="176" fill="#00ff00">✓</text><text x="20" y="176">Toolbar</text>
+      <text x="0" y="198" fill="#00ff00">✓</text><text x="20" y="198">Status Bar</text>
+      <text x="0" y="220" fill="#00ffff">○</text><text x="20" y="220">Settings Dialog</text>
+    </g>
+    
+    <line x1="0" y1="140" x2="220" y2="400" stroke="#00ff00" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 6: External Tools (Bottom Left) -->
+  <g transform="translate(100, 720)">
+    <rect x="0" y="0" width="280" height="200" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#00ffff" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">🔧 EXTERNAL TOOLS</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">FFDec Integration</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">SWFTools Support</text>
+      <text x="0" y="44" fill="#00ff00">✓</text><text x="20" y="44">Ruffle Player</text>
+      <text x="0" y="66" fill="#00ff00">✓</text><text x="20" y="66">Flash Player Debug</text>
+      <text x="0" y="88" fill="#00ffff">○</text><text x="20" y="88">RABCDAsm</text>
+      <text x="0" y="110" fill="#00ffff">○</text><text x="20" y="110">Tool Path Config</text>
+      <text x="0" y="132" fill="#808080">◇</text><text x="20" y="132">Charles Proxy</text>
+    </g>
+    
+    <line x1="140" y1="0" x2="620" y2="80" stroke="#00ffff" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 7: Bot Features (Bottom Center) -->
+  <g transform="translate(560, 700)">
+    <rect x="0" y="0" width="280" height="220" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#ff6600" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">🤖 BOT FEATURES</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ff00">✓</text><text x="20" y="0">AutoEvony Analysis</text>
+      <text x="0" y="22" fill="#00ff00">✓</text><text x="20" y="22">RoboEvony Analysis</text>
+      <text x="0" y="44" fill="#00ffff">○</text><text x="20" y="44">Script Editor</text>
+      <text x="0" y="66" fill="#00ffff">○</text><text x="20" y="66">Script Syntax Highlight</text>
+      <text x="0" y="88" fill="#00ffff">○</text><text x="20" y="88">Command Reference</text>
+      <text x="0" y="110" fill="#808080">◇</text><text x="20" y="110">Script Execution</text>
+      <text x="0" y="132" fill="#808080">◇</text><text x="20" y="132">Task Scheduler</text>
+      <text x="0" y="154" fill="#808080">◇</text><text x="20" y="154">Multi-Account Bot</text>
+    </g>
+    
+    <line x1="140" y1="0" x2="700" y2="80" stroke="#ff6600" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Category 8: Build System (Bottom Right) -->
+  <g transform="translate(1020, 720)">
+    <rect x="0" y="0" width="280" height="200" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="10"/>
+    <rect x="0" y="0" width="280" height="35" fill="#808080" rx="10 10 0 0"/>
+    <text x="140" y="25" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="14" font-weight="bold">🔨 BUILD SYSTEM</text>
+    
+    <g font-family="Arial" font-size="11" fill="#e0e0e0" transform="translate(20, 50)">
+      <text x="0" y="0" fill="#00ffff">○</text><text x="20" y="0">Patch Pipeline</text>
+      <text x="0" y="22" fill="#00ffff">○</text><text x="20" y="22">Script Injection</text>
+      <text x="0" y="44" fill="#808080">◇</text><text x="20" y="44">Asset Replacement</text>
+      <text x="0" y="66" fill="#808080">◇</text><text x="20" y="66">Recompilation</text>
+      <text x="0" y="88" fill="#808080">◇</text><text x="20" y="88">Build Profiles</text>
+      <text x="0" y="110" fill="#808080">◇</text><text x="20" y="110">Output Packaging</text>
+      <text x="0" y="132" fill="#808080">◇</text><text x="20" y="132">Version Management</text>
+    </g>
+    
+    <line x1="140" y1="0" x2="780" y2="80" stroke="#808080" stroke-width="1" stroke-dasharray="5,5"/>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="50" y="950" width="1300" height="130" fill="#0a0a0a" stroke="#333" stroke-width="1" rx="5"/>
+  
+  <g transform="translate(80, 975)">
+    <text x="0" y="0" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">STATUS LEGEND:</text>
+    
+    <g transform="translate(0, 25)" font-family="Arial" font-size="12">
+      <text x="0" y="0" fill="#00ff00" font-size="14">✓</text>
+      <text x="25" y="0" fill="#e0e0e0">Implemented - Feature complete and working</text>
+      
+      <text x="350" y="0" fill="#00ffff" font-size="14">○</text>
+      <text x="375" y="0" fill="#e0e0e0">Planned v1.1 - In development roadmap</text>
+      
+      <text x="680" y="0" fill="#808080" font-size="14">◇</text>
+      <text x="705" y="0" fill="#e0e0e0">Future v2.0 - Long-term goal</text>
+    </g>
+    
+    <g transform="translate(0, 55)" font-family="Arial" font-size="11">
+      <text x="0" y="0" fill="#00ff00" font-weight="bold">STATISTICS:</text>
+      <text x="120" y="0" fill="#808080">Implemented: 32 features</text>
+      <text x="300" y="0" fill="#808080">|</text>
+      <text x="320" y="0" fill="#808080">Planned v1.1: 18 features</text>
+      <text x="510" y="0" fill="#808080">|</text>
+      <text x="530" y="0" fill="#808080">Future v2.0: 12 features</text>
+      <text x="720" y="0" fill="#808080">|</text>
+      <text x="740" y="0" fill="#00ff00">Total: 62 features</text>
+    </g>
+    
+    <g transform="translate(0, 85)" font-family="Arial" font-size="10" fill="#606060">
+      <text x="0" y="0">Core Focus: SWF Analysis + SOL Management + Evony-Specific Tools | Target: Evony Age II, AutoEvony, RoboEvony</text>
+    </g>
+  </g>
+</svg>

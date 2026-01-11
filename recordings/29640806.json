@@ -1,0 +1,30 @@
+{
+  "session_id": "29640806",
+  "name": "Command Test",
+  "started_at": 1767460875.304154,
+  "ended_at": 1767460875.3042002,
+  "actions": [
+    {
+      "action_id": "act_000001",
+      "action_type": "command",
+      "timestamp": 1767460875.3041618,
+      "target": "server",
+      "coordinates": [
+        0,
+        0
+      ],
+      "value": "attack",
+      "context": {
+        "params": {
+          "target": [
+            123,
+            456
+          ]
+        }
+      },
+      "duration": 0.0,
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

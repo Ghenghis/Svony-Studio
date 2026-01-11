@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+  </defs>
+  
+  <rect width="1000" height="750" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ BUILD &amp; PATCH PIPELINE</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Modifying SWF Files for Custom Deployments"</text>
+  
+  <!-- Input Stage -->
+  <rect x="30" y="80" width="200" height="140" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="130" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">📥 INPUT</text>
+  <g transform="translate(45,120)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="170" height="25" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="85" y="17" text-anchor="middle" fill="#ff6600">EvonyClient.swf</text>
+    <rect x="0" y="32" width="170" height="25" fill="#2a2a2a" stroke="#808080" rx="3"/>
+    <text x="85" y="49" text-anchor="middle" fill="#808080">AutoEvony2.swf</text>
+    <text x="0" y="80" fill="#606060">Original game files</text>
+  </g>
+  
+  <line x1="230" y1="150" x2="280" y2="150" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Decompile Stage -->
+  <rect x="290" y="80" width="200" height="140" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="390" y="105" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">🔓 DECOMPILE</text>
+  <g transform="translate(305,120)" font-family="Arial" font-size="10">
+    <text x="0" y="15" fill="#808080">FFDec CLI:</text>
+    <text x="0" y="35" fill="#00ffff" font-family="Consolas" font-size="9">ffdec -export script</text>
+    <text x="0" y="55" fill="#00ffff" font-family="Consolas" font-size="9">ffdec -export image</text>
+    <text x="0" y="75" fill="#00ffff" font-family="Consolas" font-size="9">ffdec -export binary</text>
+    <text x="0" y="100" fill="#606060">Extract all resources</text>
+  </g>
+  
+  <line x1="490" y1="150" x2="540" y2="150" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Edit Stage -->
+  <rect x="550" y="80" width="200" height="140" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="650" y="105" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">✏️ MODIFY</text>
+  <g transform="translate(565,120)" font-family="Arial" font-size="10">
+    <text x="0" y="15" fill="#808080">Edit extracted files:</text>
+    <text x="10" y="35" fill="#00ff00">• Scripts (.as)</text>
+    <text x="10" y="52" fill="#00ff00">• Images (.png)</text>
+    <text x="10" y="69" fill="#00ff00">• Binary data</text>
+    <text x="0" y="95" fill="#606060">Make your changes</text>
+  </g>
+  
+  <line x1="750" y1="150" x2="800" y2="150" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Rebuild Stage -->
+  <rect x="810" y="80" width="160" height="140" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="890" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">📦 REBUILD</text>
+  <g transform="translate(825,120)" font-family="Arial" font-size="10">
+    <text x="0" y="15" fill="#808080">FFDec CLI:</text>
+    <text x="0" y="35" fill="#ff6600" font-family="Consolas" font-size="9">ffdec -replace</text>
+    <text x="0" y="60" fill="#606060">Inject modified</text>
+    <text x="0" y="77" fill="#606060">files back into SWF</text>
+  </g>
+  
+  <!-- Quick Patches Section -->
+  <rect x="30" y="250" width="940" height="220" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="500" y="275" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⚡ QUICK PATCHES (Evony Menu)</text>
+  
+  <g transform="translate(50,295)">
+    <rect x="0" y="0" width="200" height="155" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="100" y="22" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="12" font-weight="bold">Server URL Patch</text>
+    <g font-family="Consolas" font-size="9" fill="#808080" transform="translate(15,40)">
+      <text x="0" y="0">Find:</text>
+      <text x="0" y="15" fill="#606060">"svr*.evony.com"</text>
+      <text x="0" y="35">Replace with:</text>
+      <text x="0" y="50" fill="#00ff00">"localhost:8080"</text>
+      <text x="0" y="75" fill="#606060">→ Redirect to private</text>
+      <text x="0" y="90" fill="#606060">   server or proxy</text>
+    </g>
+    
+    <rect x="220" y="0" width="200" height="155" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="320" y="22" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="12" font-weight="bold">Version Check Bypass</text>
+    <g font-family="Consolas" font-size="9" fill="#808080" transform="translate(235,40)">
+      <text x="0" y="0">Find:</text>
+      <text x="0" y="15" fill="#606060">checkVersion()</text>
+      <text x="0" y="35">Replace with:</text>
+      <text x="0" y="50" fill="#00ff00">return true;</text>
+      <text x="0" y="75" fill="#606060">→ Skip version</text>
+      <text x="0" y="90" fill="#606060">   validation</text>
+    </g>
+    
+    <rect x="440" y="0" width="200" height="155" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="540" y="22" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="12" font-weight="bold">Debug Mode Enable</text>
+    <g font-family="Consolas" font-size="9" fill="#808080" transform="translate(455,40)">
+      <text x="0" y="0">Find:</text>
+      <text x="0" y="15" fill="#606060">DEBUG = false</text>
+      <text x="0" y="35">Replace with:</text>
+      <text x="0" y="50" fill="#00ff00">DEBUG = true</text>
+      <text x="0" y="75" fill="#606060">→ Enable verbose</text>
+      <text x="0" y="90" fill="#606060">   logging output</text>
+    </g>
+    
+    <rect x="660" y="0" width="200" height="155" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="760" y="22" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="12" font-weight="bold">Remove Ads</text>
+    <g font-family="Consolas" font-size="9" fill="#606060" transform="translate(675,40)">
+      <text x="0" y="0">Find:</text>
+      <text x="0" y="15">loadAd() {...}</text>
+      <text x="0" y="35">Replace with:</text>
+      <text x="0" y="50" fill="#808080">loadAd() {}</text>
+      <text x="0" y="75">→ Empty function</text>
+      <text x="0" y="90">   removes ads</text>
+    </g>
+  </g>
+  
+  <!-- Output Options -->
+  <rect x="30" y="490" width="940" height="130" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="500" y="515" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">📤 OUTPUT OPTIONS</text>
+  
+  <g transform="translate(50,535)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="200" height="65" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="100" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">Patched SWF</text>
+    <text x="100" y="40" text-anchor="middle" fill="#808080">Modified_Client.swf</text>
+    <text x="100" y="55" text-anchor="middle" fill="#606060" font-size="9">Direct replacement</text>
+    
+    <rect x="230" y="0" width="200" height="65" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="330" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">Diff Patch</text>
+    <text x="330" y="40" text-anchor="middle" fill="#808080">client_patch.diff</text>
+    <text x="330" y="55" text-anchor="middle" fill="#606060" font-size="9">Portable patch file</text>
+    
+    <rect x="460" y="0" width="200" height="65" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="560" y="20" text-anchor="middle" fill="#808080" font-weight="bold">Export Scripts</text>
+    <text x="560" y="40" text-anchor="middle" fill="#606060">scripts/*.as</text>
+    <text x="560" y="55" text-anchor="middle" fill="#606060" font-size="9">For manual editing</text>
+    
+    <rect x="690" y="0" width="200" height="65" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="790" y="20" text-anchor="middle" fill="#808080" font-weight="bold">Build Package</text>
+    <text x="790" y="40" text-anchor="middle" fill="#606060">release.zip</text>
+    <text x="790" y="55" text-anchor="middle" fill="#606060" font-size="9">Ready for distribution</text>
+  </g>
+  
+  <!-- Warning -->
+  <rect x="30" y="640" width="940" height="80" fill="#0a0a0a" stroke="#ff6600" stroke-width="2" rx="5"/>
+  <text x="500" y="665" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="12" font-weight="bold">⚠️ IMPORTANT NOTES</text>
+  <g transform="translate(50,680)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0">• Modifying game clients may violate Terms of Service - use for educational/research purposes only</text>
+    <text x="0" y="18">• Always keep backups of original files before patching</text>
+    <text x="0" y="36">• Some patches may be detected by anti-cheat systems</text>
+    <text x="600" y="18" fill="#00ff00">⬢ Svony Studio is for RESEARCH</text>
+  </g>
+</svg>

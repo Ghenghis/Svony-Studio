@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ STRING &amp; CONSTANT EXTRACTION</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Mining Data from Compiled ActionScript"</text>
+  
+  <!-- String Sources -->
+  <rect x="30" y="75" width="300" height="280" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="180" y="100" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">STRING SOURCES</text>
+  
+  <g transform="translate(50,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="260" height="220" fill="#0a0a0a" stroke="#333" rx="5"/>
+    
+    <text x="15" y="25" fill="#00ff00" font-weight="bold">ABC Constant Pool:</text>
+    <text x="25" y="45" fill="#808080">• String literals</text>
+    <text x="25" y="60" fill="#808080">• Class/method names</text>
+    <text x="25" y="75" fill="#808080">• Package names</text>
+    <text x="25" y="90" fill="#808080">• Property names</text>
+    
+    <text x="15" y="115" fill="#00ffff" font-weight="bold">DefineBinaryData:</text>
+    <text x="25" y="135" fill="#808080">• XML configurations</text>
+    <text x="25" y="150" fill="#808080">• JSON data</text>
+    <text x="25" y="165" fill="#808080">• Embedded text</text>
+    
+    <text x="15" y="190" fill="#808080" font-weight="bold">DefineText Tags:</text>
+    <text x="25" y="210" fill="#606060">• Static UI text</text>
+  </g>
+  
+  <!-- Extraction Process -->
+  <rect x="350" y="75" width="300" height="280" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="500" y="100" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">EXTRACTION PROCESS</text>
+  
+  <g transform="translate(370,120)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="260" height="220" fill="#0a0a0a" stroke="#333" rx="5"/>
+    
+    <rect x="15" y="15" width="230" height="35" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="130" y="38" text-anchor="middle" fill="#ff6600">1. Parse SWF Tags</text>
+    
+    <line x1="130" y1="55" x2="130" y2="70" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="125,70 130,80 135,70" fill="#00ff00"/>
+    
+    <rect x="15" y="85" width="230" height="35" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="130" y="108" text-anchor="middle" fill="#00ffff">2. Locate DoABC Tags</text>
+    
+    <line x1="130" y1="125" x2="130" y2="140" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="125,140 130,150 135,140" fill="#00ff00"/>
+    
+    <rect x="15" y="155" width="230" height="35" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="130" y="178" text-anchor="middle" fill="#00ff00">3. Dump String Pool</text>
+  </g>
+  
+  <!-- Categories -->
+  <rect x="670" y="75" width="300" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="820" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">CATEGORIES</text>
+  
+  <g transform="translate(690,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="260" height="220" fill="#0a0a0a" stroke="#333" rx="5"/>
+    
+    <text x="15" y="25" fill="#ff6600">🌐 URLs &amp; Endpoints</text>
+    <text x="25" y="42" fill="#808080">svr[N].evony.com</text>
+    <text x="25" y="57" fill="#808080">api.evony.com/login</text>
+    
+    <text x="15" y="82" fill="#00ffff">📦 Class Names</text>
+    <text x="25" y="99" fill="#808080">com.evony.client.*</text>
+    <text x="25" y="114" fill="#808080">autoevony.cmds.*</text>
+    
+    <text x="15" y="139" fill="#00ff00">🔐 Crypto Strings</text>
+    <text x="25" y="156" fill="#808080">"MD5", "Base64"</text>
+    <text x="25" y="171" fill="#808080">"SharedObject"</text>
+    
+    <text x="15" y="196" fill="#808080">📝 Game Constants</text>
+    <text x="25" y="213" fill="#606060">"ATTACK", "BUILD"...</text>
+  </g>
+  
+  <!-- Extracted Strings View -->
+  <rect x="30" y="375" width="940" height="300" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="500" y="400" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">EXTRACTED STRINGS VIEW</text>
+  
+  <g transform="translate(50,420)" font-family="Consolas" font-size="10">
+    <!-- Filter bar -->
+    <rect x="0" y="0" width="200" height="25" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="10" y="17" fill="#606060">🔍 Filter strings...</text>
+    
+    <rect x="210" y="0" width="60" height="25" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="240" y="17" text-anchor="middle" fill="#ff6600">URLs</text>
+    
+    <rect x="280" y="0" width="60" height="25" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="310" y="17" text-anchor="middle" fill="#808080">Classes</text>
+    
+    <rect x="350" y="0" width="60" height="25" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="380" y="17" text-anchor="middle" fill="#808080">Crypto</text>
+    
+    <rect x="420" y="0" width="60" height="25" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="450" y="17" text-anchor="middle" fill="#808080">All</text>
+    
+    <!-- String list -->
+    <rect x="0" y="35" width="900" height="220" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <!-- Header -->
+    <rect x="5" y="40" width="890" height="20" fill="#2a2a2a"/>
+    <text x="15" y="55" fill="#808080">#</text>
+    <text x="50" y="55" fill="#808080">String Value</text>
+    <text x="500" y="55" fill="#808080">Category</text>
+    <text x="650" y="55" fill="#808080">Source</text>
+    <text x="800" y="55" fill="#808080">Count</text>
+    
+    <!-- Data rows -->
+    <rect x="5" y="65" width="890" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="82" fill="#808080">1</text>
+    <text x="50" y="82" fill="#ff6600">http://svr12.evony.com:443</text>
+    <text x="500" y="82" fill="#ff6600">URL</text>
+    <text x="650" y="82" fill="#808080">ABC:string_pool</text>
+    <text x="800" y="82" fill="#808080">3</text>
+    
+    <rect x="5" y="95" width="890" height="25" fill="#0a0a0a" rx="2"/>
+    <text x="15" y="112" fill="#808080">2</text>
+    <text x="50" y="112" fill="#ff6600">api.evony.com/v2/login</text>
+    <text x="500" y="112" fill="#ff6600">URL</text>
+    <text x="650" y="112" fill="#808080">ABC:string_pool</text>
+    <text x="800" y="112" fill="#808080">1</text>
+    
+    <rect x="5" y="125" width="890" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="142" fill="#808080">3</text>
+    <text x="50" y="142" fill="#00ffff">com.evony.client.Main</text>
+    <text x="500" y="142" fill="#00ffff">Class</text>
+    <text x="650" y="142" fill="#808080">ABC:multiname</text>
+    <text x="800" y="142" fill="#808080">5</text>
+    
+    <rect x="5" y="155" width="890" height="25" fill="#0a0a0a" rx="2"/>
+    <text x="15" y="172" fill="#808080">4</text>
+    <text x="50" y="172" fill="#00ff00">SharedObject</text>
+    <text x="500" y="172" fill="#00ff00">Crypto</text>
+    <text x="650" y="172" fill="#808080">ABC:string_pool</text>
+    <text x="800" y="172" fill="#808080">12</text>
+    
+    <rect x="5" y="185" width="890" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="202" fill="#808080">5</text>
+    <text x="50" y="202" fill="#00ff00">cevony_sol</text>
+    <text x="500" y="202" fill="#00ff00">Crypto</text>
+    <text x="650" y="202" fill="#808080">ABC:string_pool</text>
+    <text x="800" y="202" fill="#808080">4</text>
+    
+    <text x="400" y="235" fill="#606060">Showing 5 of 1,247 strings (filtered by: URLs)</text>
+  </g>
+</svg>

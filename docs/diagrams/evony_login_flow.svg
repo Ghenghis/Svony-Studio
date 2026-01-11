@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect width="1000" height="700" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ EVONY LOGIN AUTHENTICATION FLOW</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Client-Server Authentication Sequence"</text>
+  
+  <!-- Actors -->
+  <g font-family="Consolas" font-size="11">
+    <rect x="80" y="80" width="120" height="40" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="5"/>
+    <text x="140" y="105" text-anchor="middle" fill="#ff6600">Flash Client</text>
+    
+    <rect x="340" y="80" width="120" height="40" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="5"/>
+    <text x="400" y="105" text-anchor="middle" fill="#00ffff">Load Balancer</text>
+    
+    <rect x="600" y="80" width="120" height="40" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="5"/>
+    <text x="660" y="105" text-anchor="middle" fill="#00ff00">Game Server</text>
+    
+    <rect x="830" y="80" width="120" height="40" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="5"/>
+    <text x="890" y="105" text-anchor="middle" fill="#808080">Database</text>
+  </g>
+  
+  <!-- Lifelines -->
+  <line x1="140" y1="130" x2="140" y2="650" stroke="#ff6600" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="400" y1="130" x2="400" y2="650" stroke="#00ffff" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="660" y1="130" x2="660" y2="650" stroke="#00ff00" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="890" y1="130" x2="890" y2="650" stroke="#808080" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Step 1: Load SOL -->
+  <g transform="translate(0,150)" font-family="Consolas" font-size="10">
+    <rect x="100" y="0" width="80" height="25" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="140" y="17" text-anchor="middle" fill="#ff6600">1. Load SOL</text>
+    <text x="50" y="17" fill="#808080">cevony_sol</text>
+  </g>
+  
+  <!-- Step 2: Connect -->
+  <g transform="translate(0,190)" font-family="Consolas" font-size="10">
+    <line x1="140" y1="12" x2="400" y2="12" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="395,7 405,12 395,17" fill="#00ff00"/>
+    <text x="270" y="5" text-anchor="middle" fill="#00ff00">2. TCP Connect (443)</text>
+  </g>
+  
+  <!-- Step 3: SSL Handshake -->
+  <g transform="translate(0,230)" font-family="Consolas" font-size="10">
+    <line x1="140" y1="12" x2="400" y2="12" stroke="#00ffff" stroke-width="2"/>
+    <polygon points="395,7 405,12 395,17" fill="#00ffff"/>
+    <text x="270" y="5" text-anchor="middle" fill="#00ffff">3. SSL/TLS Handshake</text>
+    
+    <line x1="400" y1="25" x2="140" y2="25" stroke="#00ffff" stroke-width="2"/>
+    <polygon points="145,20 135,25 145,30" fill="#00ffff"/>
+    <text x="270" y="40" text-anchor="middle" fill="#808080">Certificate verified</text>
+  </g>
+  
+  <!-- Step 4: Route to Server -->
+  <g transform="translate(0,290)" font-family="Consolas" font-size="10">
+    <line x1="400" y1="12" x2="660" y2="12" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="655,7 665,12 655,17" fill="#00ff00"/>
+    <text x="530" y="5" text-anchor="middle" fill="#00ff00">4. Route to svr12</text>
+  </g>
+  
+  <!-- Step 5: Login Request -->
+  <g transform="translate(0,330)" font-family="Consolas" font-size="10">
+    <line x1="140" y1="12" x2="660" y2="12" stroke="#ff6600" stroke-width="2"/>
+    <polygon points="655,7 665,12 655,17" fill="#ff6600"/>
+    <text x="400" y="5" text-anchor="middle" fill="#ff6600">5. login.login (AMF3)</text>
+    
+    <rect x="160" y="20" width="280" height="45" fill="#1a1a1a" stroke="#333" rx="3"/>
+    <text x="170" y="38" fill="#808080">{cmd: "login.login",</text>
+    <text x="175" y="53" fill="#808080">user: "BorgKing", pass: MD5(...)}</text>
+  </g>
+  
+  <!-- Step 6: DB Query -->
+  <g transform="translate(0,400)" font-family="Consolas" font-size="10">
+    <line x1="660" y1="12" x2="890" y2="12" stroke="#808080" stroke-width="2"/>
+    <polygon points="885,7 895,12 885,17" fill="#808080"/>
+    <text x="775" y="5" text-anchor="middle" fill="#808080">6. Verify credentials</text>
+    
+    <line x1="890" y1="30" x2="660" y2="30" stroke="#808080" stroke-width="2"/>
+    <polygon points="665,25 655,30 665,35" fill="#808080"/>
+    <text x="775" y="48" text-anchor="middle" fill="#606060">User data + session</text>
+  </g>
+  
+  <!-- Step 7: Login Response -->
+  <g transform="translate(0,470)" font-family="Consolas" font-size="10">
+    <line x1="660" y1="12" x2="140" y2="12" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="145,7 135,12 145,17" fill="#00ff00"/>
+    <text x="400" y="5" text-anchor="middle" fill="#00ff00">7. Login Response (AMF3)</text>
+    
+    <rect x="160" y="20" width="350" height="60" fill="#1a1a1a" stroke="#00ff00" rx="3"/>
+    <text x="170" y="38" fill="#00ff00">{ok: true,</text>
+    <text x="175" y="53" fill="#808080">data: {playerId: 12345, token: "abc...",</text>
+    <text x="175" y="68" fill="#808080">playerData: {...}, cities: [...]}}</text>
+  </g>
+  
+  <!-- Step 8: Store Session -->
+  <g transform="translate(0,555)" font-family="Consolas" font-size="10">
+    <rect x="100" y="0" width="80" height="25" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="140" y="17" text-anchor="middle" fill="#00ff00">8. Store</text>
+    <text x="50" y="17" fill="#808080">Session</text>
+  </g>
+  
+  <!-- Step 9: Enter Game -->
+  <g transform="translate(0,595)" font-family="Consolas" font-size="10">
+    <rect x="100" y="0" width="80" height="25" fill="#00ff00" rx="3"/>
+    <text x="140" y="17" text-anchor="middle" fill="#0a0a0a" font-weight="bold">9. Game!</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="700" y="550" width="280" height="100" fill="#1a1a1a" stroke="#333" rx="5"/>
+  <text x="840" y="575" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="12" font-weight="bold">SECURITY NOTES</text>
+  <g transform="translate(715,585)" font-family="Consolas" font-size="9">
+    <text x="0" y="15" fill="#808080">• Password sent as MD5 hash</text>
+    <text x="0" y="30" fill="#808080">• SSL encrypts transport</text>
+    <text x="0" y="45" fill="#808080">• Session token is plain text</text>
+    <text x="0" y="60" fill="#606060">• Token expires in ~5 min idle</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+#!/bin/sh
+# Svony Studio Pre-commit Hook
+# Runs theme lint check before commit
+
+echo "Running theme lint check..."
+
+# Get list of staged Python files
+STAGED_FILES=$(git diff --cached --name-only --diff-filter=ACM | grep '\.py$')
+
+if [ -z "$STAGED_FILES" ]; then
+    echo "No Python files staged, skipping lint"
+    exit 0
+fi
+
+# Run lint check
+python scripts/theme_lint_check.py --strict
+
+if [ $? -ne 0 ]; then
+    echo ""
+    echo "Commit blocked: Theme lint violations found"
+    echo "Fix violations or use --no-verify to bypass"
+    exit 1
+fi
+
+echo "Theme lint passed!"
+exit 0

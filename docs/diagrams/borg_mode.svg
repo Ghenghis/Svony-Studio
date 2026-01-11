@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 900" width="1100" height="900">
+  <rect width="1100" height="900" fill="#0a0a0a"/>
+  <text x="550" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ BORG MODE - COMPLETE ASSIMILATION</text>
+  <text x="550" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Automated Deep Analysis of Evony Client and Account Data"</text>
+  
+  <!-- Phase 1: Input -->
+  <rect x="30" y="75" width="320" height="200" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="190" y="100" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">PHASE 1: INPUT COLLECTION</text>
+  
+  <g transform="translate(50,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="280" height="140" fill="#0a0a0a" stroke="#333" rx="5"/>
+    
+    <text x="15" y="25" fill="#00ff00">📁 SWF Files</text>
+    <text x="25" y="42" fill="#808080">• EvonyClient.swf</text>
+    <text x="25" y="57" fill="#808080">• AutoEvony2_NEW.swf</text>
+    <text x="25" y="72" fill="#808080">• RoboEvony.swf</text>
+    
+    <text x="15" y="95" fill="#00ffff">🔑 SOL Files</text>
+    <text x="25" y="112" fill="#808080">• cevony_sol.sol (accounts)</text>
+    <text x="25" y="127" fill="#808080">• settings.sol (preferences)</text>
+  </g>
+  
+  <!-- Phase 2: Decompilation -->
+  <rect x="380" y="75" width="320" height="200" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="540" y="100" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">PHASE 2: DECOMPILATION</text>
+  
+  <g transform="translate(400,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="280" height="140" fill="#0a0a0a" stroke="#333" rx="5"/>
+    
+    <text x="15" y="25" fill="#ff6600">⚙️ FFDec Processing</text>
+    <text x="25" y="42" fill="#808080">• Extract ActionScript 3</text>
+    <text x="25" y="57" fill="#808080">• Dump ABC bytecode</text>
+    <text x="25" y="72" fill="#808080">• Export assets (img/snd)</text>
+    
+    <text x="15" y="95" fill="#00ff00">📊 Output</text>
+    <text x="25" y="112" fill="#808080">• 124 script files</text>
+    <text x="25" y="127" fill="#808080">• 247 images, 32 sounds</text>
+  </g>
+  
+  <!-- Phase 3: Analysis -->
+  <rect x="730" y="75" width="340" height="200" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="900" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">PHASE 3: DEEP ANALYSIS</text>
+  
+  <g transform="translate(750,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="300" height="140" fill="#0a0a0a" stroke="#333" rx="5"/>
+    
+    <text x="15" y="25" fill="#ff6600">🔍 Pattern Scanning</text>
+    <text x="25" y="42" fill="#808080">• SharedObject references</text>
+    <text x="25" y="57" fill="#808080">• Network endpoints</text>
+    <text x="25" y="72" fill="#808080">• Crypto functions</text>
+    
+    <text x="15" y="95" fill="#00ffff">📝 String Extraction</text>
+    <text x="25" y="112" fill="#808080">• Server URLs</text>
+    <text x="25" y="127" fill="#808080">• API endpoints</text>
+  </g>
+  
+  <!-- Analysis Categories -->
+  <rect x="30" y="295" width="1040" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="550" y="320" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⬢ ANALYSIS MODULES</text>
+  
+  <g transform="translate(50,340)" font-family="Arial" font-size="10">
+    <!-- Module 1: Account -->
+    <rect x="0" y="0" width="190" height="110" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="95" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">🔑 Account Scanner</text>
+    <text x="15" y="40" fill="#808080">• Extract usernames</text>
+    <text x="15" y="55" fill="#808080">• Decode passwords (MD5)</text>
+    <text x="15" y="70" fill="#808080">• Map server endpoints</text>
+    <text x="15" y="85" fill="#808080">• Session tokens</text>
+    <text x="15" y="100" fill="#00ff00">Found: 5 accounts</text>
+    
+    <!-- Module 2: Network -->
+    <rect x="210" y="0" width="190" height="110" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="305" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">🌐 Network Analyzer</text>
+    <text x="225" y="40" fill="#808080">• Socket connections</text>
+    <text x="225" y="55" fill="#808080">• HTTP endpoints</text>
+    <text x="225" y="70" fill="#808080">• Protocol detection</text>
+    <text x="225" y="85" fill="#808080">• Port mapping</text>
+    <text x="225" y="100" fill="#00ff00">Found: 12 endpoints</text>
+    
+    <!-- Module 3: Crypto -->
+    <rect x="420" y="0" width="190" height="110" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="515" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">🔐 Crypto Detector</text>
+    <text x="435" y="40" fill="#808080">• Hash algorithms</text>
+    <text x="435" y="55" fill="#808080">• Encryption keys</text>
+    <text x="435" y="70" fill="#808080">• Obfuscation patterns</text>
+    <text x="435" y="85" fill="#808080">• Salt values</text>
+    <text x="435" y="100" fill="#00ff00">Found: MD5, Base64</text>
+    
+    <!-- Module 4: Class -->
+    <rect x="630" y="0" width="190" height="110" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="725" y="20" text-anchor="middle" fill="#808080" font-weight="bold">📦 Class Mapper</text>
+    <text x="645" y="40" fill="#606060">• Package structure</text>
+    <text x="645" y="55" fill="#606060">• Inheritance tree</text>
+    <text x="645" y="70" fill="#606060">• Interface mapping</text>
+    <text x="645" y="85" fill="#606060">• Method signatures</text>
+    <text x="645" y="100" fill="#808080">Found: 124 classes</text>
+    
+    <!-- Module 5: Bot -->
+    <rect x="840" y="0" width="180" height="110" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="930" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">🤖 Bot Analyzer</text>
+    <text x="855" y="40" fill="#808080">• Script commands</text>
+    <text x="855" y="55" fill="#808080">• Task queues</text>
+    <text x="855" y="70" fill="#808080">• AI strategies</text>
+    <text x="855" y="85" fill="#808080">• Automation hooks</text>
+    <text x="855" y="100" fill="#00ff00">Found: 45 commands</text>
+    
+    <!-- Second row -->
+    <rect x="0" y="130" width="190" height="90" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="95" y="150" text-anchor="middle" fill="#00ff00" font-weight="bold">🎨 Asset Catalog</text>
+    <text x="15" y="170" fill="#808080">• Images: 247</text>
+    <text x="15" y="185" fill="#808080">• Sounds: 32</text>
+    <text x="15" y="200" fill="#808080">• Binaries: 15</text>
+    
+    <rect x="210" y="130" width="190" height="90" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="305" y="150" text-anchor="middle" fill="#00ffff" font-weight="bold">📋 String Extractor</text>
+    <text x="225" y="170" fill="#808080">• Constants: 1,247</text>
+    <text x="225" y="185" fill="#808080">• URLs: 23</text>
+    <text x="225" y="200" fill="#808080">• Paths: 89</text>
+    
+    <rect x="420" y="130" width="190" height="90" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="515" y="150" text-anchor="middle" fill="#808080" font-weight="bold">⚡ API Mapper</text>
+    <text x="435" y="170" fill="#606060">• Commands: 78</text>
+    <text x="435" y="185" fill="#606060">• Events: 34</text>
+    <text x="435" y="200" fill="#606060">• Callbacks: 56</text>
+  </g>
+  
+  <!-- Output Report -->
+  <rect x="30" y="595" width="1040" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="550" y="620" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⬢ ASSIMILATION REPORT OUTPUT</text>
+  
+  <g transform="translate(50,640)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="1000" height="215" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    
+    <text x="15" y="20" fill="#00ff00" font-weight="bold">═══════════════════════════════════════════════════════════════════════════════════════════════</text>
+    <text x="15" y="38" fill="#00ff00" font-weight="bold">⬢ BORG MODE ASSIMILATION COMPLETE - FULL REPORT</text>
+    <text x="15" y="56" fill="#00ff00" font-weight="bold">═══════════════════════════════════════════════════════════════════════════════════════════════</text>
+    
+    <text x="15" y="80" fill="#ff6600" font-weight="bold">[ ACCOUNTS ASSIMILATED ]</text>
+    <text x="25" y="98" fill="#808080">• BorgKing @ svr12.evony.com (Active, Last: 2026-01-02)</text>
+    <text x="25" y="113" fill="#808080">• DroneAlpha @ svr8.evony.com (Active, Last: 2026-01-01)</text>
+    <text x="25" y="128" fill="#606060">• CollectiveUnit7 @ svr3.evony.com (Inactive)</text>
+    
+    <text x="500" y="80" fill="#00ffff" font-weight="bold">[ NETWORK INTELLIGENCE ]</text>
+    <text x="510" y="98" fill="#808080">• Primary: svr[N].evony.com:443 (SSL)</text>
+    <text x="510" y="113" fill="#808080">• API: api.evony.com/v2/*</text>
+    <text x="510" y="128" fill="#808080">• Protocol: AMF3 over TCP</text>
+    
+    <text x="15" y="152" fill="#00ff00" font-weight="bold">[ SECURITY ANALYSIS ]</text>
+    <text x="25" y="170" fill="#808080">• Password: MD5 (weak, reversible via rainbow table)</text>
+    <text x="25" y="185" fill="#808080">• Transport: SSL/TLS (secure)</text>
+    <text x="25" y="200" fill="#808080">• Session: Plain token (medium risk)</text>
+    
+    <text x="500" y="152" fill="#808080" font-weight="bold">[ RECOMMENDED ACTIONS ]</text>
+    <text x="510" y="170" fill="#606060">• Export accounts to secure storage</text>
+    <text x="510" y="185" fill="#606060">• Document API endpoints</text>
+    <text x="510" y="200" fill="#606060">• Generate protocol reference</text>
+  </g>
+</svg>

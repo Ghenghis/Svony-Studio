@@ -1,0 +1,17 @@
+# Transport 1B Food Test - CrazyKiwi
+# From: Castle at 786,994 (ID: 1242199)
+# To: 785,793 (Cum city)
+
+# Switch to the castle with troops
+city 786,994
+
+# Wait for city to load
+wait 2
+
+# Send transport with 1 billion food
+# march transport <target> <troops> [resources]
+march transport 785,793 t=1 food=1000000000
+
+# Alternative syntax if above doesn't work:
+# send 785,793 transport t=1 food=1000000000
+

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+  <defs>
+    <linearGradient id="battleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#battleGrad)"/>
+  <text x="450" y="35" text-anchor="middle" fill="#f56565" font-size="24" font-weight="bold">⚔️ Evony Battle Mechanics</text>
+
+  <!-- Combat Formula -->
+  <rect x="30" y="55" width="410" height="180" rx="8" fill="#2d3748" stroke="#f56565" stroke-width="2"/>
+  <text x="235" y="80" text-anchor="middle" fill="#f56565" font-size="16" font-weight="bold">Combat Damage Formula</text>
+  <text x="50" y="110" fill="#fff" font-size="13">Base Damage = Attack × (1 + Hero_ATK/100)</text>
+  <text x="50" y="135" fill="#fff" font-size="13">Actual Damage = Base × Tech_Mod × Range_Mod</text>
+  <text x="50" y="160" fill="#fff" font-size="13">Defense Reduction = Damage / (1 + DEF/100)</text>
+  <text x="50" y="185" fill="#a0aec0" font-size="12">Tech_Mod = 1 + (military_tech_level × 0.05)</text>
+  <text x="50" y="210" fill="#a0aec0" font-size="12">Range_Mod = 0.9 to 1.1 based on distance</text>
+  <text x="50" y="225" fill="#48bb78" font-size="11">Wall Bonus: DEF × (1 + wall_level × 0.1)</text>
+
+  <!-- Hero Attributes -->
+  <rect x="460" y="55" width="410" height="180" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="665" y="80" text-anchor="middle" fill="#4299e1" font-size="16" font-weight="bold">Hero Attribute Effects</text>
+  <text x="480" y="110" fill="#ed8936" font-size="13">⚔️ Attack: +1% troop attack per point</text>
+  <text x="480" y="135" fill="#48bb78" font-size="13">🛡️ Politics: +1% resource production</text>
+  <text x="480" y="160" fill="#4299e1" font-size="13">🧠 Intelligence: +1% research speed</text>
+  <text x="480" y="185" fill="#a0aec0" font-size="12">Base Stats: 10-90 (varies by hero grade)</text>
+  <text x="480" y="210" fill="#a0aec0" font-size="12">Max with items: 500+ per attribute</text>
+  <text x="480" y="225" fill="#9f7aea" font-size="11">Historic heroes have higher base caps</text>
+
+  <!-- Troop Stats Table -->
+  <rect x="30" y="255" width="840" height="200" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="450" y="280" text-anchor="middle" fill="#48bb78" font-size="16" font-weight="bold">Troop Statistics (Base Values)</text>
+
+  <!-- Table Header -->
+  <rect x="50" y="295" width="800" height="25" fill="#1e3a5f"/>
+  <text x="110" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Unit</text>
+  <text x="200" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Attack</text>
+  <text x="280" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Defense</text>
+  <text x="360" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">HP</text>
+  <text x="440" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Speed</text>
+  <text x="520" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Range</text>
+  <text x="600" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Load</text>
+  <text x="700" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Upkeep</text>
+  <text x="800" y="313" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Pop</text>
+
+  <!-- Rows -->
+  <text x="110" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">Worker</text>
+  <text x="200" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">10</text>
+  <text x="280" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">10</text>
+  <text x="360" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">50</text>
+  <text x="440" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">180</text>
+  <text x="520" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">20</text>
+  <text x="600" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">200</text>
+  <text x="700" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">3</text>
+  <text x="800" y="338" text-anchor="middle" fill="#a0aec0" font-size="10">1</text>
+
+  <text x="110" y="358" text-anchor="middle" fill="#fff" font-size="10">Warrior</text>
+  <text x="200" y="358" text-anchor="middle" fill="#fff" font-size="10">100</text>
+  <text x="280" y="358" text-anchor="middle" fill="#fff" font-size="10">100</text>
+  <text x="360" y="358" text-anchor="middle" fill="#fff" font-size="10">200</text>
+  <text x="440" y="358" text-anchor="middle" fill="#fff" font-size="10">200</text>
+  <text x="520" y="358" text-anchor="middle" fill="#fff" font-size="10">30</text>
+  <text x="600" y="358" text-anchor="middle" fill="#fff" font-size="10">20</text>
+  <text x="700" y="358" text-anchor="middle" fill="#fff" font-size="10">6</text>
+  <text x="800" y="358" text-anchor="middle" fill="#fff" font-size="10">1</text>
+
+  <text x="110" y="378" text-anchor="middle" fill="#4299e1" font-size="10">Archer</text>
+  <text x="200" y="378" text-anchor="middle" fill="#4299e1" font-size="10">120</text>
+  <text x="280" y="378" text-anchor="middle" fill="#4299e1" font-size="10">50</text>
+  <text x="360" y="378" text-anchor="middle" fill="#4299e1" font-size="10">100</text>
+  <text x="440" y="378" text-anchor="middle" fill="#4299e1" font-size="10">250</text>
+  <text x="520" y="378" text-anchor="middle" fill="#4299e1" font-size="10">1200</text>
+  <text x="600" y="378" text-anchor="middle" fill="#4299e1" font-size="10">10</text>
+  <text x="700" y="378" text-anchor="middle" fill="#4299e1" font-size="10">8</text>
+  <text x="800" y="378" text-anchor="middle" fill="#4299e1" font-size="10">1</text>
+
+  <text x="110" y="398" text-anchor="middle" fill="#ed8936" font-size="10">Cavalry</text>
+  <text x="200" y="398" text-anchor="middle" fill="#ed8936" font-size="10">250</text>
+  <text x="280" y="398" text-anchor="middle" fill="#ed8936" font-size="10">180</text>
+  <text x="360" y="398" text-anchor="middle" fill="#ed8936" font-size="10">300</text>
+  <text x="440" y="398" text-anchor="middle" fill="#ed8936" font-size="10">1000</text>
+  <text x="520" y="398" text-anchor="middle" fill="#ed8936" font-size="10">100</text>
+  <text x="600" y="398" text-anchor="middle" fill="#ed8936" font-size="10">100</text>
+  <text x="700" y="398" text-anchor="middle" fill="#ed8936" font-size="10">35</text>
+  <text x="800" y="398" text-anchor="middle" fill="#ed8936" font-size="10">3</text>
+
+  <text x="110" y="418" text-anchor="middle" fill="#f56565" font-size="10">Cataphract</text>
+  <text x="200" y="418" text-anchor="middle" fill="#f56565" font-size="10">350</text>
+  <text x="280" y="418" text-anchor="middle" fill="#f56565" font-size="10">350</text>
+  <text x="360" y="418" text-anchor="middle" fill="#f56565" font-size="10">450</text>
+  <text x="440" y="418" text-anchor="middle" fill="#f56565" font-size="10">750</text>
+  <text x="520" y="418" text-anchor="middle" fill="#f56565" font-size="10">80</text>
+  <text x="600" y="418" text-anchor="middle" fill="#f56565" font-size="10">200</text>
+  <text x="700" y="418" text-anchor="middle" fill="#f56565" font-size="10">80</text>
+  <text x="800" y="418" text-anchor="middle" fill="#f56565" font-size="10">6</text>
+
+  <text x="110" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">Ballista</text>
+  <text x="200" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">450</text>
+  <text x="280" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">160</text>
+  <text x="360" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">480</text>
+  <text x="440" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">100</text>
+  <text x="520" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">1400</text>
+  <text x="600" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">200</text>
+  <text x="700" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">100</text>
+  <text x="800" y="438" text-anchor="middle" fill="#9f7aea" font-size="10">8</text>
+
+  <!-- NPC Ballista Data -->
+  <rect x="30" y="475" width="410" height="210" rx="8" fill="#2d3748" stroke="#9f7aea" stroke-width="2"/>
+  <text x="235" y="500" text-anchor="middle" fill="#9f7aea" font-size="16" font-weight="bold">NPC Ballista Count by Level</text>
+  <text x="50" y="530" fill="#a0aec0" font-size="12">Level 1-4:   20 ballista</text>
+  <text x="50" y="550" fill="#a0aec0" font-size="12">Level 5:     50 ballista</text>
+  <text x="50" y="570" fill="#fff" font-size="12">Level 6:     170 ballista</text>
+  <text x="50" y="590" fill="#fff" font-size="12">Level 7:     250 ballista</text>
+  <text x="50" y="610" fill="#ed8936" font-size="12">Level 8:     550 ballista</text>
+  <text x="50" y="630" fill="#ed8936" font-size="12">Level 9:     1200 ballista</text>
+  <text x="50" y="650" fill="#f56565" font-size="12">Level 10:   2500+ ballista</text>
+  <text x="50" y="675" fill="#48bb78" font-size="11">Strategy: Out-range with archers (1200 range)</text>
+
+  <!-- Combat Phases -->
+  <rect x="460" y="475" width="410" height="210" rx="8" fill="#2d3748" stroke="#ed8936" stroke-width="2"/>
+  <text x="665" y="500" text-anchor="middle" fill="#ed8936" font-size="16" font-weight="bold">Combat Phase Order</text>
+  <text x="480" y="530" fill="#fff" font-size="12">1️⃣ Range Phase: Archers, Ballista fire</text>
+  <text x="480" y="555" fill="#fff" font-size="12">2️⃣ Cavalry Charge: Cavalry engages</text>
+  <text x="480" y="580" fill="#fff" font-size="12">3️⃣ Infantry Clash: Warriors, Pikemen</text>
+  <text x="480" y="605" fill="#fff" font-size="12">4️⃣ Siege Phase: Catapults vs walls</text>
+  <text x="480" y="630" fill="#a0aec0" font-size="11">Each phase: Attack rolls → Defense → Casualties</text>
+  <text x="480" y="655" fill="#a0aec0" font-size="11">Morale check after each phase (flee if &lt;20%)</text>
+  <text x="480" y="675" fill="#48bb78" font-size="11">Layering: Proper mix absorbs casualties better</text>
+</svg>

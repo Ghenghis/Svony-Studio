@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650">
+  <rect width="1000" height="650" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ SWF PATCH SYSTEM</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Modifying Evony Client Behavior"</text>
+  
+  <!-- Available Patches -->
+  <rect x="30" y="75" width="450" height="280" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="255" y="100" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">QUICK PATCHES</text>
+  
+  <g transform="translate(50,120)" font-family="Consolas" font-size="10">
+    <!-- Server URL Patch -->
+    <rect x="0" y="0" width="410" height="50" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="10" y="20" fill="#00ff00" font-weight="bold">☑ Change Server URL</text>
+    <text x="20" y="38" fill="#808080">Redirect client to custom server</text>
+    <rect x="280" y="10" width="120" height="25" fill="#1a1a1a" stroke="#00ff00" rx="3"/>
+    <text x="340" y="27" text-anchor="middle" fill="#e0e0e0">localhost</text>
+    
+    <!-- Version Check Patch -->
+    <rect x="0" y="60" width="410" height="50" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="10" y="80" fill="#00ffff" font-weight="bold">☑ Bypass Version Check</text>
+    <text x="20" y="98" fill="#808080">Skip mandatory update prompts</text>
+    <rect x="340" y="70" width="60" height="25" fill="#00ffff" rx="3"/>
+    <text x="370" y="87" text-anchor="middle" fill="#0a0a0a">ON</text>
+    
+    <!-- Debug Mode Patch -->
+    <rect x="0" y="120" width="410" height="50" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="10" y="140" fill="#808080" font-weight="bold">☐ Enable Debug Mode</text>
+    <text x="20" y="158" fill="#606060">Show debug console in client</text>
+    <rect x="340" y="130" width="60" height="25" fill="#2a2a2a" stroke="#808080" rx="3"/>
+    <text x="370" y="147" text-anchor="middle" fill="#808080">OFF</text>
+    
+    <!-- Ad Removal Patch -->
+    <rect x="0" y="180" width="410" height="50" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="10" y="200" fill="#808080" font-weight="bold">☐ Remove Advertisements</text>
+    <text x="20" y="218" fill="#606060">Disable in-game ad displays</text>
+    <rect x="340" y="190" width="60" height="25" fill="#2a2a2a" stroke="#808080" rx="3"/>
+    <text x="370" y="207" text-anchor="middle" fill="#808080">OFF</text>
+  </g>
+  
+  <!-- Patch Process -->
+  <rect x="510" y="75" width="460" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="740" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">PATCH WORKFLOW</text>
+  
+  <g transform="translate(530,120)" font-family="Arial" font-size="10">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="120" height="50" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="60" y="22" text-anchor="middle" fill="#ff6600" font-weight="bold">1. Load SWF</text>
+    <text x="60" y="38" text-anchor="middle" fill="#808080" font-size="9">Decompress</text>
+    
+    <line x1="125" y1="25" x2="155" y2="25" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="155,20 165,25 155,30" fill="#00ff00"/>
+    
+    <!-- Step 2 -->
+    <rect x="170" y="0" width="120" height="50" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="230" y="22" text-anchor="middle" fill="#00ffff" font-weight="bold">2. Find Pattern</text>
+    <text x="230" y="38" text-anchor="middle" fill="#808080" font-size="9">Locate bytes</text>
+    
+    <line x1="295" y1="25" x2="325" y2="25" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="325,20 335,25 325,30" fill="#00ff00"/>
+    
+    <!-- Step 3 -->
+    <rect x="340" y="0" width="100" height="50" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="390" y="22" text-anchor="middle" fill="#00ff00" font-weight="bold">3. Replace</text>
+    <text x="390" y="38" text-anchor="middle" fill="#808080" font-size="9">Modify bytes</text>
+    
+    <!-- Arrow down -->
+    <line x1="390" y1="55" x2="390" y2="75" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="385,75 390,85 395,75" fill="#00ff00"/>
+    
+    <!-- Step 4 -->
+    <rect x="340" y="90" width="100" height="50" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="390" y="112" text-anchor="middle" fill="#808080" font-weight="bold">4. Recompress</text>
+    <text x="390" y="128" text-anchor="middle" fill="#606060" font-size="9">LZMA/ZLIB</text>
+    
+    <line x1="335" y1="115" x2="295" y2="115" stroke="#00ff00" stroke-width="2"/>
+    <polygon points="295,110 285,115 295,120" fill="#00ff00"/>
+    
+    <!-- Step 5 -->
+    <rect x="170" y="90" width="120" height="50" fill="#00ff00" rx="5"/>
+    <text x="230" y="112" text-anchor="middle" fill="#0a0a0a" font-weight="bold">5. Save</text>
+    <text x="230" y="128" text-anchor="middle" fill="#0a0a0a" font-size="9">Patched.swf</text>
+    
+    <!-- Info box -->
+    <rect x="0" y="160" width="420" height="65" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="10" y="180" fill="#ff6600" font-family="Consolas" font-size="10" font-weight="bold">Patch Details:</text>
+    <text x="15" y="198" fill="#808080" font-family="Consolas" font-size="9">• Binary search and replace in ABC tag</text>
+    <text x="15" y="213" fill="#808080" font-family="Consolas" font-size="9">• Backup original before patching</text>
+  </g>
+  
+  <!-- Custom Patch Editor -->
+  <rect x="30" y="375" width="940" height="250" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="500" y="400" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">CUSTOM PATCH EDITOR</text>
+  
+  <g transform="translate(50,420)" font-family="Consolas" font-size="10">
+    <!-- Pattern input -->
+    <text x="0" y="15" fill="#ff6600">Search Pattern (hex):</text>
+    <rect x="0" y="25" width="400" height="30" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="10" y="45" fill="#00ff00">68 74 74 70 3A 2F 2F 73 76 72</text>
+    <text x="420" y="45" fill="#606060">// "http://svr"</text>
+    
+    <text x="0" y="80" fill="#00ffff">Replace With (hex):</text>
+    <rect x="0" y="90" width="400" height="30" fill="#0a0a0a" stroke="#00ffff" rx="3"/>
+    <text x="10" y="110" fill="#00ffff">68 74 74 70 3A 2F 2F 6C 6F 63</text>
+    <text x="420" y="110" fill="#606060">// "http://loc"</text>
+    
+    <!-- Options -->
+    <text x="550" y="15" fill="#808080" font-weight="bold">Options:</text>
+    <text x="560" y="40" fill="#808080">☑ Create backup (.bak)</text>
+    <text x="560" y="60" fill="#808080">☑ Verify patch success</text>
+    <text x="560" y="80" fill="#808080">☐ Apply to all matches</text>
+    
+    <!-- Buttons -->
+    <rect x="550" y="100" width="100" height="30" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="600" y="120" text-anchor="middle" fill="#00ffff">Test Pattern</text>
+    
+    <rect x="660" y="100" width="100" height="30" fill="#00ff00" rx="3"/>
+    <text x="710" y="120" text-anchor="middle" fill="#0a0a0a" font-weight="bold">Apply Patch</text>
+    
+    <!-- Status -->
+    <rect x="0" y="140" width="900" height="45" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="10" y="160" fill="#00ff00">[STATUS] Pattern found at offset 0x1A4F2. Ready to patch.</text>
+    <text x="10" y="178" fill="#808080">Original: 68 74 74 70 3A 2F 2F 73 76 72 → New: 68 74 74 70 3A 2F 2F 6C 6F 63</text>
+  </g>
+</svg>

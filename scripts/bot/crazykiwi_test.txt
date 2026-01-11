@@ -1,0 +1,124 @@
+// SVONY STUDIO - CrazyKiwi Test Script
+// Account: janette-scott@hotmail.com (CC2 - Parapet)
+// Load this script in AutoEvony to test exploits safely
+//
+// Instructions:
+// 1. Open AutoEvony
+// 2. Login with crazykiwi account
+// 3. Load this script (Scripts tab > Load File)
+// 4. Run individual sections as needed
+
+// ============================================================
+// SECTION 1: ACCOUNT INFO
+// ============================================================
+echo ========================================
+echo CRAZYKIWI TEST SESSION
+echo Server: CC2 (Parapet)
+echo ========================================
+
+// Get current castle info
+set castleId $c.castle.id$
+set castleName $c.castle.name$
+echo Castle: %castleName% (ID: %castleId%)
+
+// Get resources
+set gold $c.castle.resource.gold$
+set food $c.castle.resource.food$
+echo Gold: %gold%
+echo Food: %food%
+
+// ============================================================
+// SECTION 2: TROOP INFO
+// ============================================================
+label troopinfo
+echo --- TROOP COUNTS ---
+set workers $c.castle.troop.peasants$
+set warriors $c.castle.troop.militia$
+set scouts $c.castle.troop.scout$
+set pikes $c.castle.troop.pikemen$
+set swords $c.castle.troop.swordsmen$
+set archers $c.castle.troop.archer$
+set cavalry $c.castle.troop.lightCavalry$
+set cataphracts $c.castle.troop.heavyCavalry$
+
+echo Workers: %workers%
+echo Warriors: %warriors%
+echo Scouts: %scouts%
+echo Pikemen: %pikes%
+echo Swordsmen: %swords%
+echo Archers: %archers%
+echo Cavalry: %cavalry%
+echo Cataphracts: %cataphracts%
+
+// ============================================================
+// SECTION 3: SAFE EXPLOIT TESTS (Read-Only)
+// ============================================================
+label safetest
+echo --- SAFE TESTS (no modifications) ---
+
+// Test 1: Check quest list (safe - read only)
+echo [TEST] Checking quest list...
+// questlist
+
+// Test 2: Check item inventory (safe - read only)
+echo [TEST] Checking inventory...
+// itemlist
+
+// Test 3: Check hero list (safe - read only)
+echo [TEST] Checking heroes...
+// herolist
+
+echo Safe tests complete - no changes made
+
+// ============================================================
+// SECTION 4: TROOP OVERFLOW TEST (DANGEROUS - COMMENTED OUT)
+// ============================================================
+// WARNING: Uncomment only if you understand the risks!
+// This tests the integer overflow exploit
+
+label overflowtest
+echo --- OVERFLOW TEST (DISABLED) ---
+echo To enable: uncomment the lines below
+echo Overflow value: 2147483647 (MAX_INT)
+echo Cancel glitch value: 6135036
+
+// UNCOMMENT TO TEST (at your own risk):
+// set glitchnum 6135036
+// echo Attempting troop produce with %glitchnum%...
+// produceTroop archer %glitchnum%
+// sleep 2000
+// echo Cancelling production...
+// canceltroop 0
+
+// ============================================================
+// SECTION 5: ITEM USE TEST (DANGEROUS - COMMENTED OUT)
+// ============================================================
+label itemtest
+echo --- ITEM TEST (DISABLED) ---
+echo To test item race condition, uncomment below
+
+// UNCOMMENT TO TEST:
+// set itemId player.item.speed.1hr
+// echo Using item %itemId%...
+// useitem %itemId% 1
+
+// ============================================================
+// SECTION 6: QUEST REWARD TEST (DANGEROUS - COMMENTED OUT)  
+// ============================================================
+label questtest
+echo --- QUEST TEST (DISABLED) ---
+echo To test quest race condition, uncomment below
+
+// UNCOMMENT TO TEST:
+// set questId 1
+// echo Claiming quest %questId%...
+// questaward %questId%
+
+// ============================================================
+// END OF SCRIPT
+// ============================================================
+echo ========================================
+echo Script loaded successfully
+echo Run sections by typing: goto <label>
+echo Labels: troopinfo, safetest, overflowtest, itemtest, questtest
+echo ========================================

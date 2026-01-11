@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800">
+  <rect width="1000" height="800" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ REVERSE ENGINEERING METHODOLOGY</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Step-by-Step Approach to SWF Analysis"</text>
+  
+  <!-- Phase 1: Reconnaissance -->
+  <rect x="30" y="80" width="300" height="180" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="180" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">1️⃣ RECONNAISSANCE</text>
+  <g transform="translate(45,120)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0" fill="#00ff00">Goals:</text>
+    <text x="0" y="18">• Identify file type and version</text>
+    <text x="0" y="36">• Check compression method</text>
+    <text x="0" y="54">• Estimate complexity</text>
+    <text x="0" y="78" fill="#00ffff">Tools:</text>
+    <text x="0" y="96">• swfdump -D</text>
+    <text x="0" y="114">• File header analysis</text>
+    <text x="0" y="132">• Svony Studio Overview tab</text>
+  </g>
+  
+  <!-- Phase 2: Extraction -->
+  <rect x="350" y="80" width="300" height="180" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="500" y="105" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">2️⃣ EXTRACTION</text>
+  <g transform="translate(365,120)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0" fill="#00ff00">Goals:</text>
+    <text x="0" y="18">• Decompile all scripts</text>
+    <text x="0" y="36">• Extract assets</text>
+    <text x="0" y="54">• Export binary data</text>
+    <text x="0" y="78" fill="#00ffff">Tools:</text>
+    <text x="0" y="96">• FFDec export commands</text>
+    <text x="0" y="114">• RABCDAsm (bytecode)</text>
+    <text x="0" y="132">• Svony Studio Export menu</text>
+  </g>
+  
+  <!-- Phase 3: Analysis -->
+  <rect x="670" y="80" width="300" height="180" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="820" y="105" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">3️⃣ ANALYSIS</text>
+  <g transform="translate(685,120)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0" fill="#00ff00">Goals:</text>
+    <text x="0" y="18">• Map class structure</text>
+    <text x="0" y="36">• Identify key functions</text>
+    <text x="0" y="54">• Document protocols</text>
+    <text x="0" y="78" fill="#00ffff">Tools:</text>
+    <text x="0" y="96">• Borg Mode analysis</text>
+    <text x="0" y="114">• Class browser</text>
+    <text x="0" y="132">• String search</text>
+  </g>
+  
+  <!-- Phase 4: Documentation -->
+  <rect x="30" y="280" width="300" height="180" fill="#1a1a1a" stroke="#808080" stroke-width="2" rx="10"/>
+  <text x="180" y="305" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="14" font-weight="bold">4️⃣ DOCUMENTATION</text>
+  <g transform="translate(45,320)" font-family="Arial" font-size="10" fill="#606060">
+    <text x="0" y="0" fill="#00ff00">Goals:</text>
+    <text x="0" y="18">• Create class diagrams</text>
+    <text x="0" y="36">• Document API endpoints</text>
+    <text x="0" y="54">• Record findings</text>
+    <text x="0" y="78" fill="#00ffff">Outputs:</text>
+    <text x="0" y="96">• Protocol documentation</text>
+    <text x="0" y="114">• Class reference</text>
+    <text x="0" y="132">• Procedure notes</text>
+  </g>
+  
+  <!-- Phase 5: Modification -->
+  <rect x="350" y="280" width="300" height="180" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="500" y="305" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">5️⃣ MODIFICATION</text>
+  <g transform="translate(365,320)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0" fill="#00ff00">Goals:</text>
+    <text x="0" y="18">• Apply patches</text>
+    <text x="0" y="36">• Replace assets</text>
+    <text x="0" y="54">• Modify behavior</text>
+    <text x="0" y="78" fill="#00ffff">Tools:</text>
+    <text x="0" y="96">• FFDec replace</text>
+    <text x="0" y="114">• Quick Patches menu</text>
+    <text x="0" y="132">• Build pipeline</text>
+  </g>
+  
+  <!-- Phase 6: Testing -->
+  <rect x="670" y="280" width="300" height="180" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="820" y="305" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">6️⃣ TESTING</text>
+  <g transform="translate(685,320)" font-family="Arial" font-size="10" fill="#808080">
+    <text x="0" y="0" fill="#00ff00">Goals:</text>
+    <text x="0" y="18">• Verify modifications</text>
+    <text x="0" y="36">• Test functionality</text>
+    <text x="0" y="54">• Validate behavior</text>
+    <text x="0" y="78" fill="#00ffff">Tools:</text>
+    <text x="0" y="96">• Flash Player / Ruffle</text>
+    <text x="0" y="114">• Network sniffer</text>
+    <text x="0" y="132">• Debug logging</text>
+  </g>
+  
+  <!-- Evony-Specific Targets -->
+  <rect x="30" y="480" width="940" height="140" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="500" y="505" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">🎯 EVONY-SPECIFIC TARGETS</text>
+  
+  <g transform="translate(50,525)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="180" height="75" fill="#0a0a0a" stroke="#ff6600" rx="3"/>
+    <text x="90" y="18" text-anchor="middle" fill="#ff6600" font-weight="bold">Authentication</text>
+    <text x="10" y="38" fill="#808080">• LoginManager</text>
+    <text x="10" y="55" fill="#808080">• Password hashing</text>
+    <text x="10" y="72" fill="#808080">• Token handling</text>
+    
+    <rect x="195" y="0" width="180" height="75" fill="#0a0a0a" stroke="#00ffff" rx="3"/>
+    <text x="285" y="18" text-anchor="middle" fill="#00ffff" font-weight="bold">Network Protocol</text>
+    <text x="205" y="38" fill="#808080">• SocketHandler</text>
+    <text x="205" y="55" fill="#808080">• AMF serialization</text>
+    <text x="205" y="72" fill="#808080">• Command IDs</text>
+    
+    <rect x="390" y="0" width="180" height="75" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="480" y="18" text-anchor="middle" fill="#00ff00" font-weight="bold">Data Storage</text>
+    <text x="400" y="38" fill="#808080">• SharedObject</text>
+    <text x="400" y="55" fill="#808080">• Account data</text>
+    <text x="400" y="72" fill="#808080">• Settings cache</text>
+    
+    <rect x="585" y="0" width="180" height="75" fill="#0a0a0a" stroke="#808080" rx="3"/>
+    <text x="675" y="18" text-anchor="middle" fill="#808080" font-weight="bold">Game Logic</text>
+    <text x="595" y="38" fill="#606060">• ActionFactory</text>
+    <text x="595" y="55" fill="#606060">• CommandDispatcher</text>
+    <text x="595" y="72" fill="#606060">• Bean classes</text>
+    
+    <rect x="780" y="0" width="130" height="75" fill="#00ff00" rx="3"/>
+    <text x="845" y="35" text-anchor="middle" fill="#0a0a0a" font-weight="bold" font-size="14">⬢ Borg</text>
+    <text x="845" y="55" text-anchor="middle" fill="#0a0a0a" font-size="9">Auto-analyzes</text>
+    <text x="845" y="70" text-anchor="middle" fill="#0a0a0a" font-size="9">all targets</text>
+  </g>
+  
+  <!-- Best Practices -->
+  <rect x="30" y="640" width="940" height="130" fill="#0a0a0a" stroke="#333" rx="5"/>
+  <text x="500" y="665" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="12" font-weight="bold">💡 BEST PRACTICES</text>
+  <g transform="translate(50,685)" font-family="Arial" font-size="10" fill="#606060">
+    <text x="0" y="0">1. <tspan fill="#808080">Always work on copies</tspan> - Never modify original files directly</text>
+    <text x="0" y="20">2. <tspan fill="#808080">Document as you go</tspan> - Take notes on discoveries and patterns</text>
+    <text x="0" y="40">3. <tspan fill="#808080">Use version control</tspan> - Track changes to modified files</text>
+    <text x="0" y="60">4. <tspan fill="#808080">Verify assumptions</tspan> - Test theories before drawing conclusions</text>
+    <text x="500" y="0">5. <tspan fill="#808080">Search strings first</tspan> - URLs, endpoints, keywords reveal structure</text>
+    <text x="500" y="20">6. <tspan fill="#808080">Map data flow</tspan> - Trace how information moves through the app</text>
+    <text x="500" y="40">7. <tspan fill="#808080">Cross-reference</tspan> - Compare multiple client versions</text>
+    <text x="500" y="60">8. <tspan fill="#808080">Be patient</tspan> - Complex analysis takes time</text>
+  </g>
+</svg>

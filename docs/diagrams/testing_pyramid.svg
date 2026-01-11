@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="testGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#testGrad)"/>
+  <text x="400" y="35" text-anchor="middle" fill="#48bb78" font-size="22" font-weight="bold">🧪 Testing Pyramid</text>
+
+  <!-- Pyramid Shape -->
+  <polygon points="400,70 650,380 150,380" fill="none" stroke="#718096" stroke-width="2"/>
+
+  <!-- E2E Tests (top) -->
+  <polygon points="400,70 480,160 320,160" fill="#f56565" opacity="0.3"/>
+  <polygon points="400,70 480,160 320,160" fill="none" stroke="#f56565" stroke-width="2"/>
+  <text x="400" y="130" text-anchor="middle" fill="#f56565" font-size="12" font-weight="bold">E2E</text>
+  <text x="400" y="145" text-anchor="middle" fill="#fff" font-size="9">10%</text>
+
+  <!-- Integration Tests (middle) -->
+  <polygon points="320,160 480,160 560,280 240,280" fill="#ed8936" opacity="0.3"/>
+  <polygon points="320,160 480,160 560,280 240,280" fill="none" stroke="#ed8936" stroke-width="2"/>
+  <text x="400" y="210" text-anchor="middle" fill="#ed8936" font-size="14" font-weight="bold">Integration Tests</text>
+  <text x="400" y="230" text-anchor="middle" fill="#fff" font-size="10">20%</text>
+  <text x="400" y="250" text-anchor="middle" fill="#a0aec0" font-size="9">API, Database, Components</text>
+
+  <!-- Unit Tests (bottom) -->
+  <polygon points="240,280 560,280 650,380 150,380" fill="#48bb78" opacity="0.3"/>
+  <polygon points="240,280 560,280 650,380 150,380" fill="none" stroke="#48bb78" stroke-width="2"/>
+  <text x="400" y="325" text-anchor="middle" fill="#48bb78" font-size="16" font-weight="bold">Unit Tests</text>
+  <text x="400" y="350" text-anchor="middle" fill="#fff" font-size="11">70%</text>
+  <text x="400" y="370" text-anchor="middle" fill="#a0aec0" font-size="10">Functions, Classes, Modules</text>
+
+  <!-- Labels on right -->
+  <rect x="670" y="90" width="110" height="60" rx="5" fill="#2d3748"/>
+  <text x="725" y="115" text-anchor="middle" fill="#f56565" font-size="11" font-weight="bold">E2E Tests</text>
+  <text x="725" y="135" text-anchor="middle" fill="#a0aec0" font-size="9">Slow, Expensive</text>
+  <text x="725" y="145" text-anchor="middle" fill="#a0aec0" font-size="9">Full workflows</text>
+
+  <rect x="670" y="190" width="110" height="60" rx="5" fill="#2d3748"/>
+  <text x="725" y="215" text-anchor="middle" fill="#ed8936" font-size="11" font-weight="bold">Integration</text>
+  <text x="725" y="235" text-anchor="middle" fill="#a0aec0" font-size="9">Medium speed</text>
+  <text x="725" y="245" text-anchor="middle" fill="#a0aec0" font-size="9">Component links</text>
+
+  <rect x="670" y="290" width="110" height="60" rx="5" fill="#2d3748"/>
+  <text x="725" y="315" text-anchor="middle" fill="#48bb78" font-size="11" font-weight="bold">Unit Tests</text>
+  <text x="725" y="335" text-anchor="middle" fill="#a0aec0" font-size="9">Fast, Cheap</text>
+  <text x="725" y="345" text-anchor="middle" fill="#a0aec0" font-size="9">Isolated logic</text>
+
+  <!-- Test Categories -->
+  <rect x="50" y="400" width="700" height="85" rx="8" fill="#2d3748" stroke="#718096"/>
+  <text x="400" y="425" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Test Categories</text>
+
+  <text x="100" y="455" fill="#48bb78" font-size="10" font-weight="bold">Unit</text>
+  <text x="100" y="472" fill="#a0aec0" font-size="9">config, search, patches</text>
+
+  <text x="250" y="455" fill="#ed8936" font-size="10" font-weight="bold">Integration</text>
+  <text x="250" y="472" fill="#a0aec0" font-size="9">FFDec, SOL, Protocol</text>
+
+  <text x="420" y="455" fill="#f56565" font-size="10" font-weight="bold">E2E</text>
+  <text x="420" y="472" fill="#a0aec0" font-size="9">Full workflow tests</text>
+
+  <text x="560" y="455" fill="#9f7aea" font-size="10" font-weight="bold">Coverage Goal</text>
+  <text x="560" y="472" fill="#a0aec0" font-size="9">80%+ code coverage</text>
+</svg>

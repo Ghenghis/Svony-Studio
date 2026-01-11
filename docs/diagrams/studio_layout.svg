@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="borgGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff00;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#00ff00;stop-opacity:0.1"/>
+    </linearGradient>
+    <linearGradient id="darkBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#0a0a0a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#0a0a0a"/>
+  
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="24" font-weight="bold" filter="url(#glow)">⬢ SVONY STUDIO - UI LAYOUT</text>
+  <text x="600" y="60" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">"Resistance is Futile"</text>
+  
+  <!-- Main Window Frame -->
+  <rect x="50" y="80" width="1100" height="780" fill="none" stroke="#00ff00" stroke-width="2" rx="5"/>
+  
+  <!-- Header Bar (50px) -->
+  <rect x="52" y="82" width="1096" height="50" fill="#0a0a0a"/>
+  <text x="70" y="115" fill="#00ff00" font-family="Consolas, monospace" font-size="28" filter="url(#glow)">⬢</text>
+  <text x="100" y="115" fill="#00ff00" font-family="Arial, sans-serif" font-size="20" font-weight="bold">SVONY</text>
+  <text x="175" y="115" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="20">STUDIO</text>
+  <text x="270" y="115" fill="#808080" font-family="Arial, sans-serif" font-size="12" font-style="italic">// Resistance is Futile</text>
+  <text x="1050" y="115" fill="#808080" font-family="Arial, sans-serif" font-size="12">v1.0.0</text>
+  <rect x="1080" y="95" width="60" height="25" fill="none" stroke="#00ff00" stroke-width="1" rx="3"/>
+  <text x="1110" y="112" text-anchor="middle" fill="#00ff00" font-family="Arial, sans-serif" font-size="11">GitHub</text>
+  <line x1="52" y1="132" x2="1148" y2="132" stroke="#00ff00" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Menu Bar (35px) -->
+  <rect x="52" y="134" width="1096" height="35" fill="#1a1a1a"/>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#e0e0e0">
+    <text x="75" y="157">File</text>
+    <text x="125" y="157">Edit</text>
+    <text x="175" y="157">View</text>
+    <text x="230" y="157">Tools</text>
+    <text x="290" y="157">Evony</text>
+    <text x="355" y="157">Help</text>
+  </g>
+  <line x1="52" y1="169" x2="1148" y2="169" stroke="#333" stroke-width="1"/>
+  
+  <!-- Toolbar (50px) -->
+  <rect x="52" y="171" width="1096" height="50" fill="#1a1a1a"/>
+  
+  <!-- Toolbar - File Group -->
+  <g transform="translate(60, 178)">
+    <rect x="0" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="18" y="25" text-anchor="middle" font-size="18">📁</text>
+    <rect x="40" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="58" y="25" text-anchor="middle" font-size="18">💾</text>
+    <rect x="80" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="98" y="25" text-anchor="middle" font-size="18">📂</text>
+  </g>
+  
+  <!-- Toolbar Separator -->
+  <line x1="190" y1="181" x2="190" y2="211" stroke="#00ff00" stroke-width="2"/>
+  
+  <!-- Toolbar - Main Tools -->
+  <g transform="translate(200, 178)">
+    <rect x="0" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="18" y="25" text-anchor="middle" font-size="18">🔧</text>
+    <rect x="40" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="58" y="25" text-anchor="middle" font-size="18">▶️</text>
+    <rect x="80" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="98" y="25" text-anchor="middle" font-size="18">🔄</text>
+    <rect x="120" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="138" y="25" text-anchor="middle" font-size="18">📊</text>
+  </g>
+  
+  <!-- Toolbar Separator -->
+  <line x1="380" y1="181" x2="380" y2="211" stroke="#00ff00" stroke-width="2"/>
+  
+  <!-- Toolbar - Evony Tools -->
+  <g transform="translate(390, 178)">
+    <rect x="0" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="18" y="25" text-anchor="middle" font-size="18">🔑</text>
+    <rect x="40" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="58" y="25" text-anchor="middle" font-size="18">📜</text>
+    <rect x="80" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="98" y="25" text-anchor="middle" font-size="18">🎨</text>
+    <rect x="120" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="138" y="25" text-anchor="middle" font-size="18">🔍</text>
+    <rect x="160" y="0" width="36" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="2" rx="3"/>
+    <text x="178" y="25" text-anchor="middle" font-size="18" fill="#00ff00" filter="url(#glow)">⬢</text>
+  </g>
+  
+  <!-- Toolbar - Runner Select -->
+  <g transform="translate(980, 178)">
+    <text x="0" y="25" fill="#808080" font-family="Arial, sans-serif" font-size="12">Runner:</text>
+    <rect x="50" y="0" width="110" height="36" fill="#2a2a2a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="60" y="25" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="12">Flash Player 11</text>
+    <text x="145" y="25" fill="#00ff00" font-size="10">▼</text>
+  </g>
+  
+  <line x1="52" y1="221" x2="1148" y2="221" stroke="#333" stroke-width="1"/>
+  
+  <!-- Main Content Area -->
+  
+  <!-- Left Panel - Project Explorer (280px) -->
+  <rect x="52" y="223" width="280" height="610" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+  <rect x="52" y="223" width="280" height="35" fill="url(#borgGreen)"/>
+  <text x="70" y="247" fill="#00ff00" font-family="Consolas, monospace" font-size="14" font-weight="bold">⬢ COLLECTIVE</text>
+  <text x="310" y="247" fill="#808080" font-family="Arial, sans-serif" font-size="14">⟳</text>
+  
+  <!-- Search Box -->
+  <rect x="62" y="265" width="260" height="28" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+  <text x="75" y="284" fill="#606060" font-family="Arial, sans-serif" font-size="12" font-style="italic">Search the Collective...</text>
+  
+  <!-- Tree View -->
+  <rect x="62" y="300" width="260" height="520" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  <g font-family="Consolas, monospace" font-size="12" fill="#00ff00">
+    <text x="75" y="325">📁 MyProject.svony</text>
+    <text x="95" y="345">📁 clients/</text>
+    <text x="115" y="365">📄 EvonyClient.swf</text>
+    <text x="115" y="385">📄 AutoEvony2.swf</text>
+    <text x="95" y="405">📁 bots/</text>
+    <text x="115" y="425">📜 farm_script.txt</text>
+    <text x="95" y="445">📁 accounts/</text>
+    <text x="115" y="465">🔑 accounts.db</text>
+    <text x="95" y="485">📁 assets/</text>
+    <text x="95" y="505">📁 builds/</text>
+  </g>
+  
+  <!-- Panel Label -->
+  <text x="192" y="860" text-anchor="middle" fill="#606060" font-family="Consolas, monospace" font-size="10">PROJECT EXPLORER (280px)</text>
+  
+  <!-- Center Panel - Tab View -->
+  <rect x="337" y="223" width="530" height="610" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+  
+  <!-- Tab Bar -->
+  <rect x="337" y="223" width="530" height="40" fill="#1a1a1a"/>
+  <g font-family="Arial, sans-serif" font-size="12">
+    <rect x="347" y="230" width="90" height="28" fill="#00ff00" rx="3"/>
+    <text x="392" y="249" text-anchor="middle" fill="#0a0a0a" font-weight="bold">⬢ Overview</text>
+    
+    <rect x="442" y="230" width="80" height="28" fill="#2a2a2a" rx="3"/>
+    <text x="482" y="249" text-anchor="middle" fill="#e0e0e0">📜 Scripts</text>
+    
+    <rect x="527" y="230" width="75" height="28" fill="#2a2a2a" rx="3"/>
+    <text x="564" y="249" text-anchor="middle" fill="#e0e0e0">🎨 Assets</text>
+    
+    <rect x="607" y="230" width="75" height="28" fill="#2a2a2a" rx="3"/>
+    <text x="644" y="249" text-anchor="middle" fill="#e0e0e0">🔍 Search</text>
+    
+    <rect x="687" y="230" width="80" height="28" fill="#2a2a2a" rx="3"/>
+    <text x="727" y="249" text-anchor="middle" fill="#e0e0e0">📝 Console</text>
+  </g>
+  
+  <!-- Tab Content Area -->
+  <rect x="347" y="268" width="510" height="555" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  
+  <!-- Overview Tab Content -->
+  <!-- Target Designation Section -->
+  <rect x="357" y="278" width="490" height="180" fill="#2a2a2a" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="375" y="303" fill="#00ff00" font-family="Consolas, monospace" font-size="13" font-weight="bold">⬢ TARGET DESIGNATION</text>
+  
+  <g font-family="Arial, sans-serif" font-size="12" transform="translate(375, 320)">
+    <text x="0" y="0" fill="#808080">Designation:</text>
+    <text x="100" y="0" fill="#00ff00">EvonyClient.swf</text>
+    <text x="0" y="20" fill="#808080">Mass:</text>
+    <text x="100" y="20" fill="#00ff00">4.2 MB</text>
+    <text x="0" y="40" fill="#808080">Version:</text>
+    <text x="100" y="40" fill="#00ff00">Flash 11</text>
+    <text x="0" y="60" fill="#808080">Frequency:</text>
+    <text x="100" y="60" fill="#00ff00">30 fps</text>
+    <text x="0" y="80" fill="#808080">Dimensions:</text>
+    <text x="100" y="80" fill="#00ff00">1000x700</text>
+    
+    <text x="250" y="0" fill="#808080">Compression:</text>
+    <text x="350" y="0" fill="#00ff00">LZMA</text>
+    <text x="250" y="20" fill="#808080">Scripts:</text>
+    <text x="350" y="20" fill="#00ff00">847</text>
+    <text x="250" y="40" fill="#808080">Images:</text>
+    <text x="350" y="40" fill="#00ff00">1,234</text>
+    <text x="250" y="60" fill="#808080">Sounds:</text>
+    <text x="350" y="60" fill="#00ff00">56</text>
+  </g>
+  
+  <!-- Assimilation Protocols Section -->
+  <rect x="357" y="468" width="490" height="80" fill="#2a2a2a" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="375" y="493" fill="#00ff00" font-family="Consolas, monospace" font-size="13" font-weight="bold">⚡ ASSIMILATION PROTOCOLS</text>
+  
+  <g transform="translate(375, 510)">
+    <rect x="0" y="0" width="100" height="28" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="50" y="19" text-anchor="middle" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="11">Extract Scripts</text>
+    
+    <rect x="110" y="0" width="100" height="28" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="160" y="19" text-anchor="middle" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="11">Extract Images</text>
+    
+    <rect x="220" y="0" width="100" height="28" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="270" y="19" text-anchor="middle" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="11">Extract Sounds</text>
+    
+    <rect x="330" y="0" width="100" height="28" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="380" y="19" text-anchor="middle" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="11">Deobfuscate</text>
+  </g>
+  
+  <!-- Collective Analysis Section -->
+  <rect x="357" y="558" width="490" height="255" fill="#2a2a2a" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="375" y="583" fill="#00ff00" font-family="Consolas, monospace" font-size="13" font-weight="bold">🔬 COLLECTIVE ANALYSIS</text>
+  <rect x="367" y="595" width="470" height="205" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  <g font-family="Consolas, monospace" font-size="11" fill="#00ff00" transform="translate(377, 615)">
+    <text x="0" y="0">[SCAN] Evony Client Analysis Report</text>
+    <text x="0" y="18">=================================</text>
+    <text x="0" y="36">Classes Found: 847</text>
+    <text x="0" y="54">  - com.evony.client.*: 234</text>
+    <text x="0" y="72">  - com.evony.common.*: 156</text>
+    <text x="0" y="90">  - flash.*: 312</text>
+    <text x="0" y="108">SharedObjects: 12 references</text>
+    <text x="0" y="126">Network Calls: 89 endpoints</text>
+    <text x="0" y="144">Crypto Functions: 8 detected</text>
+  </g>
+  
+  <!-- Panel Label -->
+  <text x="602" y="860" text-anchor="middle" fill="#606060" font-family="Consolas, monospace" font-size="10">MAIN CONTENT (530px)</text>
+  
+  <!-- Right Panel - SOL Manager (320px) -->
+  <rect x="872" y="223" width="276" height="610" fill="#1a1a1a" stroke="#333" stroke-width="1"/>
+  
+  <!-- SOL Manager Section -->
+  <rect x="877" y="228" width="266" height="280" fill="#2a2a2a" stroke="#333" stroke-width="1" rx="3"/>
+  <rect x="877" y="228" width="266" height="35" fill="url(#borgGreen)"/>
+  <text x="895" y="252" fill="#00ff00" font-family="Consolas, monospace" font-size="13" font-weight="bold">🔑 ASSIMILATED DRONES</text>
+  <rect x="1095" y="235" width="40" height="22" fill="#00ff00" rx="3"/>
+  <text x="1115" y="251" text-anchor="middle" fill="#0a0a0a" font-family="Arial, sans-serif" font-size="10" font-weight="bold">Scan</text>
+  
+  <!-- Account List -->
+  <rect x="887" y="270" width="246" height="120" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  <g font-family="Consolas, monospace" font-size="11" fill="#00ff00">
+    <rect x="889" y="275" width="242" height="18" fill="#2a2a2a"/>
+    <text x="897" y="289" fill="#00ffff">⬢ player1@mail.com [cc2]</text>
+    <text x="897" y="309">⬢ player2@mail.com [na5]</text>
+    <text x="897" y="329">⬢ player3@mail.com [eu8]</text>
+    <text x="897" y="349">⬢ player4@mail.com [cc1]</text>
+    <text x="897" y="369">⬢ player5@mail.com [na2]</text>
+  </g>
+  
+  <!-- Account Details -->
+  <rect x="887" y="395" width="246" height="90" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  <g font-family="Arial, sans-serif" font-size="11" transform="translate(897, 412)">
+    <text x="0" y="0" fill="#808080">Username:</text>
+    <text x="80" y="0" fill="#00ff00">player1@mail.com</text>
+    <text x="0" y="18" fill="#808080">Server:</text>
+    <text x="80" y="18" fill="#00ff00">cc2</text>
+    <text x="0" y="36" fill="#808080">Player:</text>
+    <text x="80" y="36" fill="#00ff00">Borg</text>
+    <text x="0" y="54" fill="#808080">Alliance:</text>
+    <text x="80" y="54" fill="#00ff00">TheCollective</text>
+  </g>
+  
+  <!-- SOL Buttons -->
+  <g transform="translate(887, 490)">
+    <rect x="0" y="0" width="55" height="24" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="27" y="16" text-anchor="middle" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="10">Edit</text>
+    
+    <rect x="60" y="0" width="55" height="24" fill="#0a0a0a" stroke="#00ff00" stroke-width="1" rx="3"/>
+    <text x="87" y="16" text-anchor="middle" fill="#e0e0e0" font-family="Arial, sans-serif" font-size="10">Export</text>
+    
+    <rect x="145" y="0" width="100" height="24" fill="#00ff00" rx="3"/>
+    <text x="195" y="16" text-anchor="middle" fill="#0a0a0a" font-family="Arial, sans-serif" font-size="10" font-weight="bold">⬢ Assimilate</text>
+  </g>
+  
+  <!-- Telemetry Section -->
+  <rect x="877" y="525" width="266" height="300" fill="#2a2a2a" stroke="#333" stroke-width="1" rx="3"/>
+  <text x="895" y="550" fill="#00ff00" font-family="Consolas, monospace" font-size="13" font-weight="bold">📊 TELEMETRY</text>
+  <rect x="887" y="560" width="246" height="250" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  <g font-family="Consolas, monospace" font-size="10" fill="#00ff00" transform="translate(897, 580)">
+    <text x="0" y="0">Selected: EvonyClient.swf</text>
+    <text x="0" y="18">Type: SWF (Application)</text>
+    <text x="0" y="36">Modified: 2026-01-02</text>
+    <text x="0" y="54">─────────────────────</text>
+    <text x="0" y="72">FFDec: ✅ Connected</text>
+    <text x="0" y="90">Ruffle: ✅ Available</text>
+    <text x="0" y="108">Flash: ✅ Installed</text>
+  </g>
+  
+  <!-- Panel Label -->
+  <text x="1010" y="860" text-anchor="middle" fill="#606060" font-family="Consolas, monospace" font-size="10">SOL MANAGER (276px)</text>
+  
+  <!-- Status Bar -->
+  <rect x="52" y="835" width="1096" height="25" fill="#0a0a0a"/>
+  <text x="70" y="852" fill="#00ff00" font-size="14">⬢</text>
+  <text x="90" y="852" fill="#808080" font-family="Arial, sans-serif" font-size="11">Svony Studio initialized. Resistance is futile.</text>
+  <text x="950" y="852" fill="#808080" font-family="Arial, sans-serif" font-size="11">EvonyClient.swf</text>
+  <text x="1080" y="852" fill="#808080" font-family="Arial, sans-serif" font-size="11">Mem: 245 MB</text>
+  
+  <!-- Dimensions Callouts -->
+  <g font-family="Consolas, monospace" font-size="9" fill="#00ff00" opacity="0.6">
+    <!-- Header -->
+    <line x1="1160" y1="82" x2="1180" y2="82" stroke="#00ff00" stroke-width="1"/>
+    <line x1="1160" y1="132" x2="1180" y2="132" stroke="#00ff00" stroke-width="1"/>
+    <line x1="1180" y1="82" x2="1180" y2="132" stroke="#00ff00" stroke-width="1"/>
+    <text x="1185" y="110">50px</text>
+    
+    <!-- Menu -->
+    <line x1="1160" y1="134" x2="1175" y2="134" stroke="#00ff00" stroke-width="1"/>
+    <line x1="1160" y1="169" x2="1175" y2="169" stroke="#00ff00" stroke-width="1"/>
+    <text x="1185" y="155">35px</text>
+    
+    <!-- Toolbar -->
+    <line x1="1160" y1="171" x2="1175" y2="171" stroke="#00ff00" stroke-width="1"/>
+    <line x1="1160" y1="221" x2="1175" y2="221" stroke="#00ff00" stroke-width="1"/>
+    <text x="1185" y="200">50px</text>
+    
+    <!-- Status -->
+    <line x1="1160" y1="835" x2="1175" y2="835" stroke="#00ff00" stroke-width="1"/>
+    <line x1="1160" y1="860" x2="1175" y2="860" stroke="#00ff00" stroke-width="1"/>
+    <text x="1185" y="850">25px</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="50" y="870" width="1100" height="25" fill="#0a0a0a" stroke="#333" stroke-width="1"/>
+  <g font-family="Arial, sans-serif" font-size="10" fill="#808080">
+    <text x="70" y="887">Layout:</text>
+    <rect x="110" y="877" width="12" height="12" fill="#00ff00" opacity="0.3"/>
+    <text x="130" y="887">Header</text>
+    <rect x="180" y="877" width="12" height="12" fill="#1a1a1a"/>
+    <text x="200" y="887">Menu/Toolbar</text>
+    <rect x="280" y="877" width="12" height="12" fill="#2a2a2a"/>
+    <text x="300" y="887">Panels</text>
+    <rect x="350" y="877" width="12" height="12" fill="#0a0a0a"/>
+    <text x="370" y="887">Content</text>
+    <text x="500" y="887">|</text>
+    <text x="520" y="887">Window: 1600x1000 (default) | Min: 1200x800</text>
+  </g>
+</svg>

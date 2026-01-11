@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 950" width="1100" height="950">
+  <defs>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ff6600"/>
+    </marker>
+    <marker id="arrowCyan" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ffff"/>
+    </marker>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1100" height="950" fill="#0a0a0a"/>
+  
+  <text x="550" y="40" text-anchor="middle" fill="#00ff00" font-family="Consolas, monospace" font-size="24" font-weight="bold" filter="url(#glow)">⬢ EVONY NETWORK PROTOCOL FLOW</text>
+  <text x="550" y="65" text-anchor="middle" fill="#808080" font-family="Consolas, monospace" font-size="12">"Client-Server Communication Analysis"</text>
+  
+  <!-- Timeline Header -->
+  <g transform="translate(0, 90)">
+    <rect x="50" y="0" width="200" height="40" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="5"/>
+    <text x="150" y="27" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">CLIENT</text>
+    
+    <rect x="450" y="0" width="200" height="40" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="5"/>
+    <text x="550" y="27" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">NETWORK</text>
+    
+    <rect x="850" y="0" width="200" height="40" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="5"/>
+    <text x="950" y="27" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">SERVER</text>
+  </g>
+  
+  <!-- Vertical Lines -->
+  <line x1="150" y1="140" x2="150" y2="850" stroke="#ff6600" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="550" y1="140" x2="550" y2="850" stroke="#00ffff" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="950" y1="140" x2="950" y2="850" stroke="#00ff00" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Step 1: Load SOL -->
+  <g transform="translate(0, 150)">
+    <rect x="50" y="0" width="200" height="50" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="150" y="20" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">1. LOAD SOL</text>
+    <text x="150" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">SharedObject.getLocal()</text>
+  </g>
+  
+  <!-- Step 2: Connect -->
+  <g transform="translate(0, 210)">
+    <rect x="50" y="0" width="200" height="50" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="150" y="20" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">2. CONNECT</text>
+    <text x="150" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Socket.connect(host, port)</text>
+    
+    <line x1="250" y1="25" x2="540" y2="25" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="395" y="20" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">TCP SYN</text>
+    
+    <rect x="450" y="0" width="200" height="50" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="550" y="20" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="11" font-weight="bold">TCP HANDSHAKE</text>
+    <text x="550" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Port 443 (SSL)</text>
+    
+    <line x1="650" y1="25" x2="940" y2="25" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    
+    <rect x="850" y="0" width="200" height="50" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="950" y="20" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="11" font-weight="bold">ACCEPT</text>
+    <text x="950" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">svr[N].evony.com</text>
+  </g>
+  
+  <!-- Step 3: Login Request -->
+  <g transform="translate(0, 290)">
+    <rect x="50" y="0" width="200" height="70" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="150" y="18" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">3. LOGIN REQUEST</text>
+    <text x="150" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">user: string</text>
+    <text x="150" y="53" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">pass: MD5(password)</text>
+    <text x="150" y="68" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">server: string</text>
+    
+    <line x1="250" y1="35" x2="540" y2="35" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    
+    <rect x="450" y="5" width="200" height="60" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="550" y="23" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="11" font-weight="bold">AMF3 ENCODE</text>
+    <text x="550" y="43" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Serialize Command</text>
+    <text x="550" y="58" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">login.LoginCmd</text>
+    
+    <line x1="650" y1="35" x2="940" y2="35" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    
+    <rect x="850" y="0" width="200" height="70" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="950" y="18" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="11" font-weight="bold">VALIDATE</text>
+    <text x="950" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Check Credentials</text>
+    <text x="950" y="55" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Generate Token</text>
+  </g>
+  
+  <!-- Step 4: Login Response -->
+  <g transform="translate(0, 380)">
+    <rect x="850" y="0" width="200" height="60" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="950" y="18" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="11" font-weight="bold">4. LOGIN RESPONSE</text>
+    <text x="950" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">sessionToken: string</text>
+    <text x="950" y="53" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">playerData: object</text>
+    
+    <line x1="850" y1="30" x2="560" y2="30" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    
+    <rect x="450" y="0" width="200" height="60" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="550" y="18" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="11" font-weight="bold">AMF3 DECODE</text>
+    <text x="550" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Deserialize Response</text>
+    
+    <line x1="450" y1="30" x2="260" y2="30" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    
+    <rect x="50" y="0" width="200" height="60" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="150" y="18" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">STORE SESSION</text>
+    <text x="150" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Update SOL</text>
+    <text x="150" y="53" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Load UI</text>
+  </g>
+  
+  <!-- Step 5: Game Commands -->
+  <g transform="translate(0, 460)">
+    <rect x="50" y="0" width="200" height="80" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="150" y="18" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">5. GAME COMMANDS</text>
+    <text x="150" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">city.upgrade()</text>
+    <text x="150" y="53" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">army.train()</text>
+    <text x="150" y="68" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">trade.transport()</text>
+    
+    <line x1="250" y1="40" x2="540" y2="40" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="395" y="35" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">Command Queue</text>
+    
+    <rect x="450" y="5" width="200" height="70" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="550" y="23" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="11" font-weight="bold">COMMAND PACKET</text>
+    <text x="550" y="43" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">[Len][CmdID][Data]</text>
+    <text x="550" y="60" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">AMF3 Serialized</text>
+    
+    <line x1="650" y1="40" x2="940" y2="40" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    
+    <rect x="850" y="0" width="200" height="80" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="950" y="18" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="11" font-weight="bold">PROCESS</text>
+    <text x="950" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Validate Action</text>
+    <text x="950" y="55" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Update Game State</text>
+    <text x="950" y="72" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Queue Response</text>
+  </g>
+  
+  <!-- Step 6: Server Push -->
+  <g transform="translate(0, 560)">
+    <rect x="850" y="0" width="200" height="70" fill="#0a0a0a" stroke="#00ff00" rx="5"/>
+    <text x="950" y="18" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="11" font-weight="bold">6. SERVER PUSH</text>
+    <text x="950" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Events/Updates</text>
+    <text x="950" y="55" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Real-time Data</text>
+    
+    <line x1="850" y1="35" x2="560" y2="35" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="705" y="28" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">Async Push</text>
+    
+    <line x1="450" y1="35" x2="260" y2="35" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    
+    <rect x="50" y="0" width="200" height="70" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="150" y="18" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="11" font-weight="bold">UPDATE UI</text>
+    <text x="150" y="38" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Event Dispatch</text>
+    <text x="150" y="55" text-anchor="middle" fill="#808080" font-family="Arial" font-size="10">Refresh Views</text>
+  </g>
+  
+  <!-- Step 7: Keep Alive -->
+  <g transform="translate(0, 650)">
+    <rect x="50" y="0" width="200" height="50" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="150" y="18" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11" font-weight="bold">7. KEEPALIVE</text>
+    <text x="150" y="38" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">Ping every 30s</text>
+    
+    <line x1="250" y1="25" x2="540" y2="25" stroke="#808080" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrowOrange)"/>
+    <line x1="650" y1="25" x2="940" y2="25" stroke="#808080" stroke-width="1" stroke-dasharray="3,3" marker-end="url(#arrowCyan)"/>
+    
+    <rect x="850" y="0" width="200" height="50" fill="#0a0a0a" stroke="#808080" rx="5"/>
+    <text x="950" y="18" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11" font-weight="bold">PONG</text>
+    <text x="950" y="38" text-anchor="middle" fill="#606060" font-family="Arial" font-size="10">Session Active</text>
+  </g>
+  
+  <!-- Protocol Details Box -->
+  <rect x="50" y="720" width="480" height="130" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="8"/>
+  <text x="290" y="745" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">PACKET STRUCTURE</text>
+  
+  <g transform="translate(70, 760)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="60" height="30" fill="#2a2a2a" stroke="#00ff00"/>
+    <text x="30" y="20" text-anchor="middle" fill="#00ff00">Length</text>
+    
+    <rect x="65" y="0" width="80" height="30" fill="#2a2a2a" stroke="#00ffff"/>
+    <text x="105" y="20" text-anchor="middle" fill="#00ffff">Command ID</text>
+    
+    <rect x="150" y="0" width="280" height="30" fill="#2a2a2a" stroke="#ff6600"/>
+    <text x="290" y="20" text-anchor="middle" fill="#ff6600">AMF3 Payload</text>
+    
+    <text x="0" y="55" fill="#808080">Length: 4 bytes (big-endian)</text>
+    <text x="0" y="72" fill="#808080">Command ID: varies by action type</text>
+    <text x="0" y="89" fill="#808080">Payload: AMF3 serialized object</text>
+  </g>
+  
+  <!-- RE Analysis Box -->
+  <rect x="570" y="720" width="480" height="130" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="8"/>
+  <text x="810" y="745" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">🔍 RE ANALYSIS TARGETS</text>
+  
+  <g transform="translate(590, 765)" font-family="Arial" font-size="11">
+    <text x="0" y="0" fill="#ff6600" font-weight="bold">Capture Points:</text>
+    <text x="0" y="20" fill="#808080">• Socket.send() - outgoing commands</text>
+    <text x="0" y="40" fill="#808080">• Socket.readBytes() - incoming responses</text>
+    
+    <text x="230" y="0" fill="#00ffff" font-weight="bold">Analysis Tools:</text>
+    <text x="230" y="20" fill="#808080">• Charles Proxy (MITM)</text>
+    <text x="230" y="40" fill="#808080">• Wireshark (packet capture)</text>
+    <text x="230" y="60" fill="#808080">• Custom AMF decoder</text>
+    
+    <text x="0" y="80" fill="#606060" font-size="10">Note: SSL/TLS encryption requires cert pinning bypass or key extraction</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="50" y="860" width="1000" height="80" fill="#0a0a0a" stroke="#333" rx="5"/>
+  <text x="100" y="885" fill="#00ff00" font-family="Consolas" font-size="12">LEGEND:</text>
+  
+  <g transform="translate(170, 875)" font-family="Arial" font-size="10">
+    <line x1="0" y1="10" x2="30" y2="10" stroke="#ff6600" stroke-width="2" marker-end="url(#arrowOrange)"/>
+    <text x="40" y="14" fill="#e0e0e0">Client → Server</text>
+    
+    <line x1="150" y1="10" x2="180" y2="10" stroke="#00ff00" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <text x="190" y="14" fill="#e0e0e0">Server → Client</text>
+    
+    <line x1="310" y1="10" x2="340" y2="10" stroke="#00ffff" stroke-width="2" marker-end="url(#arrowCyan)"/>
+    <text x="350" y="14" fill="#e0e0e0">Network Layer</text>
+    
+    <line x1="470" y1="10" x2="500" y2="10" stroke="#808080" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="510" y="14" fill="#e0e0e0">Keep-Alive</text>
+  </g>
+  
+  <text x="100" y="920" fill="#808080" font-family="Arial" font-size="10">Protocol: AMF3 over TCP/SSL | Port: 443 | Encoding: Big-endian | Compression: ZLIB optional</text>
+</svg>

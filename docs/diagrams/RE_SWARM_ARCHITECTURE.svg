@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="agentGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f3460"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="captureGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e94560"/>
+      <stop offset="100%" style="stop-color:#c73659"/>
+    </linearGradient>
+    <linearGradient id="decryptGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#00b4d8"/>
+      <stop offset="100%" style="stop-color:#0077b6"/>
+    </linearGradient>
+    <linearGradient id="analysisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06d6a0"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+    <linearGradient id="extractGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd60a"/>
+      <stop offset="100%" style="stop-color:#e5a000"/>
+    </linearGradient>
+    <linearGradient id="injectGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9d4edd"/>
+      <stop offset="100%" style="stop-color:#7b2cbf"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="3" stdDeviation="4" flood-opacity="0.3"/>
+    </filter>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff88"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="#0d1117"/>
+
+  <!-- Title -->
+  <rect x="0" y="0" width="1200" height="60" fill="url(#headerGrad)"/>
+  <text x="600" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#00ff88" text-anchor="middle">
+    BORG SWARM RE AUTOMATION FRAMEWORK
+  </text>
+
+  <!-- Swarm Coordinator Box -->
+  <rect x="400" y="80" width="400" height="80" rx="10" fill="url(#agentGrad)" filter="url(#shadow)" stroke="#00ff88" stroke-width="2"/>
+  <text x="600" y="115" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#fff" text-anchor="middle">SWARM COORDINATOR</text>
+  <text x="600" y="140" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">Orchestrates all RE agents and distributes tasks</text>
+
+  <!-- Agent Row 1: Capture Agents -->
+  <g transform="translate(50, 200)">
+    <rect width="200" height="120" rx="8" fill="url(#captureGrad)" filter="url(#shadow)"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">CAPTURE AGENT</text>
+    <text x="100" y="50" font-family="Arial, sans-serif" font-size="10" fill="#ffd" text-anchor="middle">Account #1</text>
+    <line x1="20" y1="60" x2="180" y2="60" stroke="#fff" stroke-opacity="0.3"/>
+    <text x="100" y="78" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• MITM Proxy</text>
+    <text x="100" y="93" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Packet Logger</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• SSL Intercept</text>
+  </g>
+
+  <g transform="translate(280, 200)">
+    <rect width="200" height="120" rx="8" fill="url(#captureGrad)" filter="url(#shadow)"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">CAPTURE AGENT</text>
+    <text x="100" y="50" font-family="Arial, sans-serif" font-size="10" fill="#ffd" text-anchor="middle">Account #2</text>
+    <line x1="20" y1="60" x2="180" y2="60" stroke="#fff" stroke-opacity="0.3"/>
+    <text x="100" y="78" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• MITM Proxy</text>
+    <text x="100" y="93" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Packet Logger</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• SSL Intercept</text>
+  </g>
+
+  <g transform="translate(510, 200)">
+    <rect width="200" height="120" rx="8" fill="url(#captureGrad)" filter="url(#shadow)"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">CAPTURE AGENT</text>
+    <text x="100" y="50" font-family="Arial, sans-serif" font-size="10" fill="#ffd" text-anchor="middle">Account #3</text>
+    <line x1="20" y1="60" x2="180" y2="60" stroke="#fff" stroke-opacity="0.3"/>
+    <text x="100" y="78" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• MITM Proxy</text>
+    <text x="100" y="93" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Packet Logger</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• SSL Intercept</text>
+  </g>
+
+  <!-- Decrypt Agent -->
+  <g transform="translate(740, 200)">
+    <rect width="200" height="120" rx="8" fill="url(#decryptGrad)" filter="url(#shadow)"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">DECRYPT AGENT</text>
+    <text x="100" y="50" font-family="Arial, sans-serif" font-size="10" fill="#ffd" text-anchor="middle">Shared Service</text>
+    <line x1="20" y1="60" x2="180" y2="60" stroke="#fff" stroke-opacity="0.3"/>
+    <text x="100" y="78" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• XOR/AES/Blowfish</text>
+    <text x="100" y="93" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Key Rotation</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• AMF/JSON Decode</text>
+  </g>
+
+  <!-- Inject Agent -->
+  <g transform="translate(970, 200)">
+    <rect width="200" height="120" rx="8" fill="url(#injectGrad)" filter="url(#shadow)"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">INJECT AGENT</text>
+    <text x="100" y="50" font-family="Arial, sans-serif" font-size="10" fill="#ffd" text-anchor="middle">Command Sender</text>
+    <line x1="20" y1="60" x2="180" y2="60" stroke="#fff" stroke-opacity="0.3"/>
+    <text x="100" y="78" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Packet Builder</text>
+    <text x="100" y="93" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Encrypt & Send</text>
+    <text x="100" y="108" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">• Response Validate</text>
+  </g>
+
+  <!-- Agent Row 2: Analysis & Extraction -->
+  <g transform="translate(150, 380)">
+    <rect width="250" height="140" rx="8" fill="url(#analysisGrad)" filter="url(#shadow)"/>
+    <text x="125" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">ANALYSIS AGENT</text>
+    <line x1="20" y1="45" x2="230" y2="45" stroke="#fff" stroke-opacity="0.3"/>
+    <text x="125" y="65" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">PacketTypeDetector</text>
+    <text x="125" y="82" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">Protocol Analyzer</text>
+    <text x="125" y="99" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">Command Mapper</text>
+    <text x="125" y="116" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">Pattern Recognition</text>
+    <text x="125" y="133" font-family="Arial, sans-serif" font-size="11" fill="#fff" text-anchor="middle">Validation Rules</text>
+  </g>
+
+  <g transform="translate(450, 380)">
+    <rect width="300" height="140" rx="8" fill="url(#extractGrad)" filter="url(#shadow)"/>
+    <text x="150" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">EXTRACTION AGENT</text>
+    <line x1="20" y1="45" x2="280" y2="45" stroke="#111" stroke-opacity="0.3"/>
+    <text x="75" y="70" font-family="Arial, sans-serif" font-size="11" fill="#111" text-anchor="middle">Game State</text>
+    <text x="75" y="87" font-family="Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">Resources, Troops</text>
+    <text x="225" y="70" font-family="Arial, sans-serif" font-size="11" fill="#111" text-anchor="middle">Player Info</text>
+    <text x="225" y="87" font-family="Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">Profile, Alliance</text>
+    <text x="75" y="110" font-family="Arial, sans-serif" font-size="11" fill="#111" text-anchor="middle">Map Data</text>
+    <text x="75" y="127" font-family="Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">Coords, NPCs</text>
+    <text x="225" y="110" font-family="Arial, sans-serif" font-size="11" fill="#111" text-anchor="middle">Security</text>
+    <text x="225" y="127" font-family="Arial, sans-serif" font-size="9" fill="#333" text-anchor="middle">Keys, Tokens</text>
+  </g>
+
+  <g transform="translate(800, 380)">
+    <rect width="200" height="140" rx="8" fill="url(#agentGrad)" filter="url(#shadow)" stroke="#00ff88" stroke-width="1"/>
+    <text x="100" y="30" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00ff88" text-anchor="middle">KEY VAULT</text>
+    <line x1="20" y1="45" x2="180" y2="45" stroke="#00ff88" stroke-opacity="0.3"/>
+    <text x="100" y="65" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">XOR Keys</text>
+    <text x="100" y="82" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">AES-256 Keys</text>
+    <text x="100" y="99" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">Blowfish Keys</text>
+    <text x="100" y="116" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">Session Tokens</text>
+    <text x="100" y="133" font-family="Arial, sans-serif" font-size="10" fill="#fff" text-anchor="middle">RSA Public Keys</text>
+  </g>
+
+  <!-- Collective Memory / Database -->
+  <rect x="100" y="570" width="1000" height="150" rx="10" fill="url(#agentGrad)" filter="url(#shadow)" stroke="#00ff88" stroke-width="2"/>
+  <text x="600" y="600" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00ff88" text-anchor="middle">COLLECTIVE MEMORY DATABASE</text>
+
+  <!-- Database tables -->
+  <g transform="translate(130, 620)">
+    <rect width="140" height="80" rx="5" fill="#1a1a2e" stroke="#e94560"/>
+    <text x="70" y="25" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e94560" text-anchor="middle">protocols.db</text>
+    <text x="70" y="45" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Command IDs</text>
+    <text x="70" y="60" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Parameters</text>
+    <text x="70" y="75" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Validation</text>
+  </g>
+
+  <g transform="translate(290, 620)">
+    <rect width="140" height="80" rx="5" fill="#1a1a2e" stroke="#00b4d8"/>
+    <text x="70" y="25" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#00b4d8" text-anchor="middle">game_state.db</text>
+    <text x="70" y="45" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Resources</text>
+    <text x="70" y="60" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Troops</text>
+    <text x="70" y="75" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Buildings</text>
+  </g>
+
+  <g transform="translate(450, 620)">
+    <rect width="140" height="80" rx="5" fill="#1a1a2e" stroke="#06d6a0"/>
+    <text x="70" y="25" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#06d6a0" text-anchor="middle">players.db</text>
+    <text x="70" y="45" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Profiles</text>
+    <text x="70" y="60" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Alliances</text>
+    <text x="70" y="75" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Heroes</text>
+  </g>
+
+  <g transform="translate(610, 620)">
+    <rect width="140" height="80" rx="5" fill="#1a1a2e" stroke="#ffd60a"/>
+    <text x="70" y="25" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffd60a" text-anchor="middle">map_data.db</text>
+    <text x="70" y="45" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Coordinates</text>
+    <text x="70" y="60" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">NPCs</text>
+    <text x="70" y="75" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Valleys</text>
+  </g>
+
+  <g transform="translate(770, 620)">
+    <rect width="140" height="80" rx="5" fill="#1a1a2e" stroke="#9d4edd"/>
+    <text x="70" y="25" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#9d4edd" text-anchor="middle">security.db</text>
+    <text x="70" y="45" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Keys</text>
+    <text x="70" y="60" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Salts</text>
+    <text x="70" y="75" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Tokens</text>
+  </g>
+
+  <g transform="translate(930, 620)">
+    <rect width="140" height="80" rx="5" fill="#1a1a2e" stroke="#ff6b6b"/>
+    <text x="70" y="25" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff6b6b" text-anchor="middle">packets.db</text>
+    <text x="70" y="45" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Raw Logs</text>
+    <text x="70" y="60" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Decoded</text>
+    <text x="70" y="75" font-family="Arial, sans-serif" font-size="9" fill="#888" text-anchor="middle">Indexed</text>
+  </g>
+
+  <!-- Connection lines -->
+  <path d="M 600 160 L 600 200" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 150 320 L 150 380" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 380 320 L 380 380" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 610 320 L 610 380" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 840 320 L 840 380" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 1070 320 L 1070 420 L 800 420" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <path d="M 275 520 L 275 570" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 600 520 L 600 570" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <path d="M 900 520 L 900 570" stroke="#00ff88" stroke-width="2" marker-end="url(#arrowhead)"/>
+
+  <!-- Data Flow Labels -->
+  <text x="50" y="760" font-family="Arial, sans-serif" font-size="12" fill="#888">
+    Data Flow: Capture → Decrypt → Analyze → Extract → Store → Inject
+  </text>
+
+  <!-- Status indicators -->
+  <g transform="translate(50, 800)">
+    <circle cx="10" cy="10" r="6" fill="#06d6a0"/>
+    <text x="25" y="14" font-family="Arial, sans-serif" font-size="11" fill="#888">Active</text>
+    <circle cx="100" cy="10" r="6" fill="#ffd60a"/>
+    <text x="115" y="14" font-family="Arial, sans-serif" font-size="11" fill="#888">Processing</text>
+    <circle cx="210" cy="10" r="6" fill="#e94560"/>
+    <text x="225" y="14" font-family="Arial, sans-serif" font-size="11" fill="#888">Critical</text>
+  </g>
+
+  <!-- Version -->
+  <text x="1150" y="880" font-family="Arial, sans-serif" font-size="10" fill="#444" text-anchor="end">Svony Studio v2.0</text>
+</svg>

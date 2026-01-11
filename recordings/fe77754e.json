@@ -1,0 +1,39 @@
+{
+  "session_id": "fe77754e",
+  "name": "Script Test",
+  "started_at": 1767460900.4163108,
+  "ended_at": 1767460900.4163451,
+  "actions": [
+    {
+      "action_id": "act_000001",
+      "action_type": "click",
+      "timestamp": 1767460900.4163296,
+      "target": "btn1",
+      "coordinates": [
+        10,
+        20
+      ],
+      "value": null,
+      "context": {
+        "button": "left"
+      },
+      "duration": 0.0,
+      "metadata": {}
+    },
+    {
+      "action_id": "act_000002",
+      "action_type": "text_input",
+      "timestamp": 1767460900.416339,
+      "target": "txt1",
+      "coordinates": [
+        0,
+        0
+      ],
+      "value": "value",
+      "context": {},
+      "duration": 0.0,
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

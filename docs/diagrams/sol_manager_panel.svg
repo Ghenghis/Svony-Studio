@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 700" width="950" height="700">
+  <rect width="950" height="700" fill="#0a0a0a"/>
+  <text x="475" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ SOL MANAGER PANEL</text>
+  <text x="475" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"Flash SharedObject Account Management"</text>
+  
+  <!-- Account List -->
+  <rect x="30" y="75" width="400" height="450" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="230" y="100" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">🔑 ASSIMILATED DRONES</text>
+  
+  <g transform="translate(45,115)" font-family="Consolas" font-size="10">
+    <!-- Toolbar -->
+    <rect x="0" y="0" width="60" height="25" fill="#00ff00" rx="3"/>
+    <text x="30" y="17" text-anchor="middle" fill="#0a0a0a">⟳ Scan</text>
+    
+    <rect x="70" y="0" width="60" height="25" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="100" y="17" text-anchor="middle" fill="#00ffff">Edit</text>
+    
+    <rect x="140" y="0" width="70" height="25" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="175" y="17" text-anchor="middle" fill="#ff6600">Export</text>
+    
+    <rect x="220" y="0" width="80" height="25" fill="#2a2a2a" stroke="#808080" rx="3"/>
+    <text x="260" y="17" text-anchor="middle" fill="#808080">🚀 Launch</text>
+    
+    <!-- Account list -->
+    <rect x="0" y="35" width="370" height="380" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <!-- Header -->
+    <rect x="5" y="40" width="360" height="20" fill="#2a2a2a"/>
+    <text x="15" y="54" fill="#808080" font-size="9">Username</text>
+    <text x="140" y="54" fill="#808080" font-size="9">Server</text>
+    <text x="250" y="54" fill="#808080" font-size="9">Last Login</text>
+    
+    <!-- Selected row -->
+    <rect x="5" y="65" width="360" height="25" fill="#00ff00" rx="2"/>
+    <text x="15" y="82" fill="#0a0a0a">⬢ BorgKing</text>
+    <text x="140" y="82" fill="#0a0a0a">svr12.evony.com</text>
+    <text x="250" y="82" fill="#0a0a0a">2026-01-02</text>
+    
+    <!-- Other rows -->
+    <rect x="5" y="95" width="360" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="112" fill="#e0e0e0">DroneAlpha</text>
+    <text x="140" y="112" fill="#808080">svr8.evony.com</text>
+    <text x="250" y="112" fill="#808080">2026-01-01</text>
+    
+    <rect x="5" y="125" width="360" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="142" fill="#e0e0e0">CollectiveUnit7</text>
+    <text x="140" y="142" fill="#808080">svr3.evony.com</text>
+    <text x="250" y="142" fill="#808080">2025-12-28</text>
+    
+    <rect x="5" y="155" width="360" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="172" fill="#e0e0e0">Assimilated99</text>
+    <text x="140" y="172" fill="#808080">svr12.evony.com</text>
+    <text x="250" y="172" fill="#808080">2025-12-25</text>
+    
+    <rect x="5" y="185" width="360" height="25" fill="#1a1a1a" rx="2"/>
+    <text x="15" y="202" fill="#606060">FarmBot_001</text>
+    <text x="140" y="202" fill="#606060">svr1.evony.com</text>
+    <text x="250" y="202" fill="#606060">2025-12-20</text>
+    
+    <text x="15" y="390" fill="#606060">5 accounts found in SOL files</text>
+  </g>
+  
+  <!-- Account Details -->
+  <rect x="450" y="75" width="470" height="280" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="685" y="100" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">📊 TELEMETRY</text>
+  
+  <g transform="translate(470,120)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="430" height="220" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <text x="15" y="25" fill="#ff6600" font-weight="bold">Selected: BorgKing</text>
+    
+    <text x="15" y="55" fill="#00ff00">Username:</text>
+    <text x="120" y="55" fill="#e0e0e0">BorgKing</text>
+    
+    <text x="15" y="75" fill="#00ff00">Server:</text>
+    <text x="120" y="75" fill="#e0e0e0">svr12.evony.com</text>
+    
+    <text x="15" y="95" fill="#00ff00">Server IP:</text>
+    <text x="120" y="95" fill="#e0e0e0">203.0.113.42</text>
+    
+    <text x="15" y="115" fill="#00ff00">Player ID:</text>
+    <text x="120" y="115" fill="#e0e0e0">1284756392</text>
+    
+    <text x="15" y="135" fill="#00ff00">Alliance:</text>
+    <text x="120" y="135" fill="#e0e0e0">The Collective</text>
+    
+    <text x="15" y="155" fill="#00ff00">Last Login:</text>
+    <text x="120" y="155" fill="#e0e0e0">2026-01-02 14:32:18</text>
+    
+    <text x="15" y="175" fill="#00ff00">Auto Login:</text>
+    <text x="120" y="175" fill="#e0e0e0">true</text>
+    
+    <text x="15" y="195" fill="#00ff00">Remember:</text>
+    <text x="120" y="195" fill="#e0e0e0">true</text>
+    
+    <!-- Second column -->
+    <text x="250" y="55" fill="#00ffff">SOL Path:</text>
+    <text x="250" y="75" fill="#606060" font-size="8">%APPDATA%/Macromedia/Flash</text>
+    <text x="250" y="90" fill="#606060" font-size="8">Player/#SharedObjects/ABCD1234</text>
+    <text x="250" y="105" fill="#606060" font-size="8">/evony.com/cevony_sol.sol</text>
+    
+    <text x="250" y="135" fill="#808080">Password: ••••••••</text>
+    <rect x="340" y="125" width="60" height="18" fill="#2a2a2a" stroke="#ff6600" rx="2"/>
+    <text x="370" y="138" text-anchor="middle" fill="#ff6600" font-size="9">Show</text>
+  </g>
+  
+  <!-- SOL Data View -->
+  <rect x="450" y="370" width="470" height="155" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="685" y="395" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📦 RAW SOL DATA</text>
+  
+  <g transform="translate(470,415)" font-family="Consolas" font-size="9">
+    <rect x="0" y="0" width="430" height="95" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="10" y="18" fill="#808080">{</text>
+    <text x="20" y="33" fill="#00ff00">"username"</text><text x="90" y="33" fill="#808080">: </text><text x="100" y="33" fill="#00ffff">"BorgKing"</text><text x="170" y="33" fill="#808080">,</text>
+    <text x="20" y="48" fill="#00ff00">"password"</text><text x="90" y="48" fill="#808080">: </text><text x="100" y="48" fill="#00ffff">"[MD5 HASH]"</text><text x="185" y="48" fill="#808080">,</text>
+    <text x="20" y="63" fill="#00ff00">"server"</text><text x="75" y="63" fill="#808080">: </text><text x="85" y="63" fill="#00ffff">"svr12.evony.com"</text><text x="210" y="63" fill="#808080">,</text>
+    <text x="20" y="78" fill="#00ff00">"autoLogin"</text><text x="95" y="78" fill="#808080">: </text><text x="105" y="78" fill="#ff6600">true</text><text x="130" y="78" fill="#808080">, ...</text>
+    <text x="10" y="93" fill="#808080">}</text>
+    
+    <text x="280" y="50" fill="#606060">[View Full JSON]</text>
+  </g>
+  
+  <!-- Actions -->
+  <rect x="30" y="540" width="890" height="140" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="475" y="565" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">⬢ ACTIONS</text>
+  
+  <g transform="translate(50,585)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="130" height="75" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="65" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">🚀 Launch Bot</text>
+    <text x="65" y="40" text-anchor="middle" fill="#808080" font-size="9">Start AutoEvony with</text>
+    <text x="65" y="55" text-anchor="middle" fill="#808080" font-size="9">selected account</text>
+    
+    <rect x="150" y="0" width="130" height="75" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="215" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">📋 Copy Login</text>
+    <text x="215" y="40" text-anchor="middle" fill="#808080" font-size="9">Copy username &amp;</text>
+    <text x="215" y="55" text-anchor="middle" fill="#808080" font-size="9">password to clipboard</text>
+    
+    <rect x="300" y="0" width="130" height="75" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="365" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">📤 Export JSON</text>
+    <text x="365" y="40" text-anchor="middle" fill="#808080" font-size="9">Save account data</text>
+    <text x="365" y="55" text-anchor="middle" fill="#808080" font-size="9">as JSON file</text>
+    
+    <rect x="450" y="0" width="130" height="75" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="515" y="20" text-anchor="middle" fill="#808080" font-weight="bold">✏️ Edit SOL</text>
+    <text x="515" y="40" text-anchor="middle" fill="#606060" font-size="9">Modify SOL values</text>
+    <text x="515" y="55" text-anchor="middle" fill="#606060" font-size="9">(advanced)</text>
+    
+    <rect x="600" y="0" width="130" height="75" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="665" y="20" text-anchor="middle" fill="#808080" font-weight="bold">💾 Save to DB</text>
+    <text x="665" y="40" text-anchor="middle" fill="#606060" font-size="9">Store in SQLite</text>
+    <text x="665" y="55" text-anchor="middle" fill="#606060" font-size="9">for quick access</text>
+    
+    <rect x="750" y="0" width="100" height="75" fill="#00ff00" rx="5"/>
+    <text x="800" y="30" text-anchor="middle" fill="#0a0a0a" font-weight="bold">⬢ Borg</text>
+    <text x="800" y="50" text-anchor="middle" fill="#0a0a0a" font-size="9">Full Scan</text>
+  </g>
+</svg>

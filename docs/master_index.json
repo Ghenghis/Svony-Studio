@@ -1,0 +1,222 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generated": "2026-01-02",
+    "purpose": "Svony Studio Master Resource Index",
+    "total_files_indexed": 20000
+  },
+  "encryption_keys": {
+    "known_keys": {
+      "api": "9f758e2deccbe6244f734371b9642eda",
+      "token": "IUGI_md5_key_{djfiji3*4930}-{fjdi3284$9dlld}",
+      "action": "TAO_{313-894*&*($*#-FDIU(430}-{facebook_dioe(&*%$l}",
+      "evony_key1": "PlayEvony",
+      "evony_key2": "Celebrate",
+      "evony_key3": "EarnPrestige",
+      "evony_key4": "VisitAndReward"
+    },
+    "known_salts": {
+      "password": "evony_salt_2010",
+      "session": "evony_session_2010",
+      "game": "evony_game_2010",
+      "player": "player_salt",
+      "castle": "castle_salt"
+    },
+    "static_keys": {
+      "game": "EvonyGameKey2009",
+      "network": "EvonyNetKey2009",
+      "resource": "EvonyResKey2009",
+      "config": "EvonyConfigKey2009",
+      "data": "EvonyDataKey2009"
+    },
+    "xor_key": "0xAA"
+  },
+  "critical_files": {
+    "source_code": [
+      {
+        "name": "Commands.as",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\_development\\tools\\extracted\\swf5_contents\\scripts\\autoevony\\cmds\\Commands.as",
+        "lines": 2186,
+        "purpose": "All bot commands implementation",
+        "priority": "CRITICAL"
+      },
+      {
+        "name": "Connection.as",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\_development\\tools\\extracted\\swf5_contents\\scripts\\autoevony\\net\\Connection.as",
+        "lines": 807,
+        "purpose": "AMF network protocol and session management",
+        "priority": "CRITICAL"
+      },
+      {
+        "name": "Script.as",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\_development\\tools\\extracted\\swf5_contents\\scripts\\autoevony\\scripts\\Script.as",
+        "purpose": "Script execution engine",
+        "priority": "CRITICAL"
+      },
+      {
+        "name": "CityManager.as",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\_development\\tools\\extracted\\swf5_contents\\scripts\\autoevony\\management\\CityManager.as",
+        "purpose": "City automation controller",
+        "priority": "CRITICAL"
+      },
+      {
+        "name": "LoginHelper.as",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\_development\\tools\\extracted\\swf5_contents\\scripts\\autoevony\\player\\LoginHelper.as",
+        "purpose": "Authentication handling",
+        "priority": "CRITICAL"
+      }
+    ],
+    "decryption_tools": [
+      {
+        "name": "evony_full_decryptor.py",
+        "path": "G:\\Local-Games-Projects\\evony_scripts_collection\\evony_full_decryptor.py",
+        "lines": 827,
+        "purpose": "Complete decryption toolkit with all keys",
+        "priority": "CRITICAL"
+      },
+      {
+        "name": "evony_crypto.py",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\evony_crypto.py",
+        "lines": 280,
+        "purpose": "Crypto utilities and markers",
+        "priority": "CRITICAL"
+      }
+    ],
+    "server_configs": [
+      {
+        "name": "config_cc2.evony.com.xml",
+        "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\evony_analysis\\config_cc2.evony.com.xml",
+        "server_id": "CC2",
+        "server_alias": "Parapet",
+        "server_ip": "216.66.17.168",
+        "port": 443
+      }
+    ]
+  },
+  "directories": {
+    "primary_source": "G:\\Evony_CentOS\\Electron_Browser\\tools\\_development\\tools\\extracted\\swf5_contents\\scripts\\autoevony",
+    "analysis_tools": "G:\\Evony_CentOS\\Electron_Browser\\tools",
+    "bot_scripts": "G:\\Evony_CentOS\\Electron_Browser\\tools\\scripts",
+    "decryption_scripts": "G:\\Local-Games-Projects\\evony_scripts_collection",
+    "guides_docs": "G:\\Local-Games-Projects\\Evony_Age_II",
+    "bot_accounts_marki": "D:\\Users\\marki\\Desktop\\ETK accounts",
+    "bot_accounts_admin": "D:\\Users\\Admin\\Desktop\\ETK accounts",
+    "evony_2024": "D:\\Users\\Admin\\Desktop\\evony_2024",
+    "svony_studio": "D:\\svony_studio"
+  },
+  "autoevony_modules": {
+    "cmds": {
+      "path": "autoevony/cmds",
+      "files": ["Commands.as"]
+    },
+    "common": {
+      "path": "autoevony/common",
+      "files": ["Utils.as", "Items.as", "BuildingType.as", "TechType.as", "GearType.as", "TrainTroopHelper.as", "CityStateConstants.as", "CityStateCommands.as"]
+    },
+    "event": {
+      "path": "autoevony/event",
+      "files": ["OnLoginEvent.as", "OnLoggedOutEvent.as", "CityStateCompleteEvent.as", "ScriptLogEvent.as", "WarLogEvent.as", "StopScriptEvent.as"]
+    },
+    "gui": {
+      "path": "autoevony/gui",
+      "files": ["MainScreen.as", "LoginScreen.as", "CityPanel.as", "ChatPanel.as", "MapCanvas.as", "Snippets.as", "TopInfo.as", "AlertWin.as", "ArmyDetailsWin.as"]
+    },
+    "management": {
+      "path": "autoevony/management",
+      "files": ["CityManager.as", "BuildingManager.as", "CityConfigs.as", "CityCondition.as"]
+    },
+    "net": {
+      "path": "autoevony/net",
+      "files": ["Connection.as"]
+    },
+    "player": {
+      "path": "autoevony/player",
+      "files": ["LoginHelper.as", "Map.as", "MasterTimer.as"]
+    },
+    "scripts": {
+      "path": "autoevony/scripts",
+      "files": ["Script.as", "ScriptCmd.as", "ScriptCommand.as", "CityState.as", "BuildSelectionPolicy.as", "CreationPolicy.as"]
+    }
+  },
+  "evony_beans": [
+    "ArmyBean", "CastleBean", "ColonyBean", "HeroBean", "MailBean",
+    "MapCastleBean", "PlayerInfoBean", "ReportBean", "ResourceBean",
+    "TroopBean", "PackageBean", "MilitarySituation", "UnitAlliance"
+  ],
+  "bot_scripts": {
+    "automation": {
+      "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\scripts\\automation",
+      "files": [
+        {"name": "script_generator.py", "purpose": "Generate bot scripts"},
+        {"name": "script_validator.py", "purpose": "Validate script syntax"},
+        {"name": "glitch_manager.py", "purpose": "Manage exploits"},
+        {"name": "chatbot_manager.py", "purpose": "Chat automation"},
+        {"name": "window_automation.py", "purpose": "Window control"},
+        {"name": "process_automation.py", "purpose": "Process management"}
+      ]
+    },
+    "combat": {
+      "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\scripts\\combat",
+      "files": [
+        {"name": "combat_strategy.py", "purpose": "Combat AI"},
+        {"name": "troop_manager.py", "purpose": "Troop coordination"},
+        {"name": "troop_operations.py", "purpose": "Attack ops"},
+        {"name": "troop_safety.py", "purpose": "Defense"},
+        {"name": "troop_exploits.py", "purpose": "Exploits"}
+      ]
+    }
+  },
+  "executables": [
+    {
+      "name": "roboevony.exe",
+      "versions": ["1.60", "1.79f"],
+      "locations": ["D:\\Users\\Admin\\Desktop\\evony_2024", "D:\\Users\\marki\\Desktop\\evony"]
+    },
+    {
+      "name": "EvonyToolKit2.0.0.0.exe",
+      "path": "D:\\Users\\Admin\\Desktop\\evony_2024\\EvonyToolKit2.0.0.0.exe"
+    },
+    {
+      "name": "as3s.exe",
+      "path": "G:\\Evony_CentOS\\Electron_Browser\\tools\\AS3 Sorcerer\\as3s.exe",
+      "purpose": "AS3 Decompiler"
+    }
+  ],
+  "ai_integration": {
+    "current": {
+      "openai_key_file": "D:\\Users\\Admin\\Desktop\\evony\\evony_openAI_API_KEY.txt",
+      "chat_log": "D:\\Users\\Admin\\Desktop\\evony\\AI-Evony_Chat.txt"
+    },
+    "proposed_features": [
+      "Map Vision AI - GPT-4V/Claude screenshot analysis",
+      "Script NLP - Natural language to bot script",
+      "Decision Engine - Local ML combat decisions",
+      "Pattern Learning - Attack timing optimization"
+    ]
+  },
+  "network_protocol": {
+    "max_package_size": 1048576,
+    "version_command": "gameClient.version",
+    "connection_check_interval": 300000,
+    "reconnect_interval": 10000,
+    "session_cookies": ["EvonySessionCookies", "FBSessionCookies"]
+  },
+  "feature_roadmap": {
+    "phase1_core": {
+      "weeks": "1-2",
+      "features": ["AMF Protocol Client", "Command Executor", "Script Parser", "Decryption Engine", "City Manager"]
+    },
+    "phase2_automation": {
+      "weeks": "3-4",
+      "features": ["Multi-City Tabs", "Army Deployment", "Script Generator", "Glitch Manager", "Chat Automation"]
+    },
+    "phase3_ai": {
+      "weeks": "5-6",
+      "features": ["Map Vision AI", "Script NLP", "Decision Engine", "Pattern Learning"]
+    },
+    "phase4_advanced": {
+      "weeks": "7-8",
+      "features": ["Protocol Replay", "Live SWF Editing", "Memory Scanner", "Multi-Account"]
+    }
+  }
+}

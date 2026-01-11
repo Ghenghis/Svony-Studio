@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 650" width="950" height="650">
+  <rect width="950" height="650" fill="#0a0a0a"/>
+  <text x="475" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ SCRIPT EDITOR PANEL</text>
+  <text x="475" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"ActionScript Viewer with Syntax Highlighting"</text>
+  
+  <!-- Script List -->
+  <rect x="30" y="75" width="280" height="400" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="170" y="100" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">SCRIPT LIST</text>
+  
+  <g transform="translate(45,115)" font-family="Consolas" font-size="10">
+    <!-- Search box -->
+    <rect x="0" y="0" width="250" height="25" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="10" y="16" fill="#606060">🔍 Filter scripts...</text>
+    
+    <!-- Tree view -->
+    <rect x="0" y="35" width="250" height="305" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <text x="10" y="55" fill="#ff6600">📁 com.evony</text>
+    <text x="25" y="72" fill="#808080">📁 client</text>
+    <text x="40" y="89" fill="#00ffff">📄 Main.as</text>
+    <text x="40" y="106" fill="#808080">📄 LoginManager.as</text>
+    <text x="40" y="123" fill="#808080">📄 SessionManager.as</text>
+    <text x="25" y="140" fill="#808080">📁 common</text>
+    <text x="40" y="157" fill="#808080">📄 PlayerBean.as</text>
+    <text x="40" y="174" fill="#808080">📄 CityBean.as</text>
+    
+    <text x="10" y="198" fill="#ff6600">📁 autoevony</text>
+    <text x="25" y="215" fill="#808080">📁 cmds</text>
+    <text x="40" y="232" fill="#00ff00">📄 Commands.as</text>
+    <text x="25" y="249" fill="#808080">📁 scripts</text>
+    <text x="40" y="266" fill="#808080">📄 Script.as</text>
+    
+    <text x="10" y="290" fill="#ff6600">📁 roboevony</text>
+    <text x="25" y="307" fill="#808080">📁 core</text>
+    <text x="25" y="324" fill="#808080">📁 tasks</text>
+    
+    <text x="10" y="348" fill="#606060">124 scripts total</text>
+  </g>
+  
+  <!-- Editor Area -->
+  <rect x="330" y="75" width="590" height="400" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  
+  <!-- Tab bar -->
+  <g transform="translate(340,80)">
+    <rect x="0" y="0" width="100" height="25" fill="#00ffff" rx="3"/>
+    <text x="50" y="17" text-anchor="middle" fill="#0a0a0a" font-family="Consolas" font-size="10" font-weight="bold">Main.as ×</text>
+    <rect x="105" y="0" width="120" height="25" fill="#2a2a2a" stroke="#333" rx="3"/>
+    <text x="165" y="17" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="10">Commands.as</text>
+  </g>
+  
+  <!-- Code area with line numbers -->
+  <g transform="translate(340,110)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="570" height="350" fill="#0a0a0a" stroke="#333" rx="3"/>
+    
+    <!-- Line numbers -->
+    <rect x="0" y="0" width="35" height="350" fill="#1a1a1a"/>
+    <text x="25" y="18" text-anchor="end" fill="#606060">1</text>
+    <text x="25" y="36" text-anchor="end" fill="#606060">2</text>
+    <text x="25" y="54" text-anchor="end" fill="#606060">3</text>
+    <text x="25" y="72" text-anchor="end" fill="#606060">4</text>
+    <text x="25" y="90" text-anchor="end" fill="#606060">5</text>
+    <text x="25" y="108" text-anchor="end" fill="#606060">6</text>
+    <text x="25" y="126" text-anchor="end" fill="#606060">7</text>
+    <text x="25" y="144" text-anchor="end" fill="#606060">8</text>
+    <text x="25" y="162" text-anchor="end" fill="#606060">9</text>
+    <text x="25" y="180" text-anchor="end" fill="#606060">10</text>
+    <text x="25" y="198" text-anchor="end" fill="#606060">11</text>
+    <text x="25" y="216" text-anchor="end" fill="#606060">12</text>
+    <text x="25" y="234" text-anchor="end" fill="#606060">13</text>
+    <text x="25" y="252" text-anchor="end" fill="#606060">14</text>
+    <text x="25" y="270" text-anchor="end" fill="#606060">15</text>
+    
+    <!-- Syntax highlighted code -->
+    <text x="45" y="18" fill="#808080">// Main.as - Evony Client Entry Point</text>
+    <text x="45" y="36"><tspan fill="#ff6600">package</tspan><tspan fill="#e0e0e0"> com.evony.client {</tspan></text>
+    <text x="45" y="54"/>
+    <text x="45" y="72"><tspan fill="#ff6600">    import</tspan><tspan fill="#e0e0e0"> flash.display.Sprite;</tspan></text>
+    <text x="45" y="90"><tspan fill="#ff6600">    import</tspan><tspan fill="#e0e0e0"> flash.net.SharedObject;</tspan></text>
+    <text x="45" y="108"/>
+    <text x="45" y="126"><tspan fill="#ff6600">    public class</tspan><tspan fill="#00ffff"> Main</tspan><tspan fill="#ff6600"> extends</tspan><tspan fill="#e0e0e0"> Sprite {</tspan></text>
+    <text x="45" y="144"/>
+    <text x="45" y="162"><tspan fill="#ff6600">        private var</tspan><tspan fill="#e0e0e0"> _sol:</tspan><tspan fill="#00ffff">SharedObject</tspan><tspan fill="#e0e0e0">;</tspan></text>
+    <text x="45" y="180"><tspan fill="#ff6600">        private var</tspan><tspan fill="#e0e0e0"> _session:</tspan><tspan fill="#00ffff">SessionManager</tspan><tspan fill="#e0e0e0">;</tspan></text>
+    <text x="45" y="198"/>
+    <text x="45" y="216"><tspan fill="#ff6600">        public function</tspan><tspan fill="#00ff00"> Main</tspan><tspan fill="#e0e0e0">() {</tspan></text>
+    <text x="45" y="234"><tspan fill="#e0e0e0">            _sol = SharedObject.getLocal(</tspan><tspan fill="#00ff00">"cevony_sol"</tspan><tspan fill="#e0e0e0">);</tspan></text>
+    <text x="45" y="252"><tspan fill="#e0e0e0">            initialize();</tspan></text>
+    <text x="45" y="270"><tspan fill="#e0e0e0">        }</tspan></text>
+    
+    <!-- Scrollbar -->
+    <rect x="555" y="5" width="10" height="100" fill="#2a2a2a" rx="2"/>
+    <rect x="555" y="5" width="10" height="30" fill="#00ff00" rx="2"/>
+  </g>
+  
+  <!-- Toolbar -->
+  <rect x="30" y="490" width="890" height="50" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <g transform="translate(50,505)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="70" height="30" fill="#2a2a2a" stroke="#00ff00" rx="3"/>
+    <text x="35" y="20" text-anchor="middle" fill="#00ff00">📋 Copy</text>
+    
+    <rect x="80" y="0" width="70" height="30" fill="#2a2a2a" stroke="#00ffff" rx="3"/>
+    <text x="115" y="20" text-anchor="middle" fill="#00ffff">🔍 Find</text>
+    
+    <rect x="160" y="0" width="90" height="30" fill="#2a2a2a" stroke="#ff6600" rx="3"/>
+    <text x="205" y="20" text-anchor="middle" fill="#ff6600">📤 Export</text>
+    
+    <rect x="260" y="0" width="90" height="30" fill="#2a2a2a" stroke="#808080" rx="3"/>
+    <text x="305" y="20" text-anchor="middle" fill="#808080">↩ Reload</text>
+    
+    <text x="400" y="20" fill="#606060">|</text>
+    
+    <text x="420" y="20" fill="#808080">Font:</text>
+    <rect x="455" y="0" width="60" height="30" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="485" y="20" text-anchor="middle" fill="#e0e0e0">12</text>
+    
+    <text x="530" y="20" fill="#808080">Theme:</text>
+    <rect x="575" y="0" width="80" height="30" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="615" y="20" text-anchor="middle" fill="#00ff00">Borg</text>
+  </g>
+  
+  <!-- Syntax Legend -->
+  <rect x="30" y="555" width="890" height="80" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="475" y="578" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="12" font-weight="bold">SYNTAX HIGHLIGHTING LEGEND</text>
+  
+  <g transform="translate(50,595)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="15" height="15" fill="#ff6600" rx="2"/>
+    <text x="25" y="12" fill="#e0e0e0">Keywords</text>
+    
+    <rect x="120" y="0" width="15" height="15" fill="#00ffff" rx="2"/>
+    <text x="145" y="12" fill="#e0e0e0">Classes</text>
+    
+    <rect x="240" y="0" width="15" height="15" fill="#00ff00" rx="2"/>
+    <text x="265" y="12" fill="#e0e0e0">Strings/Functions</text>
+    
+    <rect x="400" y="0" width="15" height="15" fill="#808080" rx="2"/>
+    <text x="425" y="12" fill="#e0e0e0">Comments</text>
+    
+    <rect x="520" y="0" width="15" height="15" fill="#e0e0e0" rx="2"/>
+    <text x="545" y="12" fill="#e0e0e0">Default Text</text>
+    
+    <rect x="660" y="0" width="15" height="15" fill="#ff0000" rx="2"/>
+    <text x="685" y="12" fill="#e0e0e0">Errors</text>
+    
+    <text x="780" y="12" fill="#606060">Powered by Pygments</text>
+  </g>
+</svg>

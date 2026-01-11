@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="proxyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#proxyGrad)"/>
+  <text x="400" y="35" text-anchor="middle" fill="#ed8936" font-size="22" font-weight="bold">🔍 Proxy Traffic Capture</text>
+
+  <!-- Flash Client -->
+  <rect x="50" y="80" width="140" height="100" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="120" y="115" text-anchor="middle" fill="#4299e1" font-size="14" font-weight="bold">Evony Client</text>
+  <text x="120" y="140" text-anchor="middle" fill="#a0aec0" font-size="10">Flash SWF</text>
+  <text x="120" y="160" text-anchor="middle" fill="#a0aec0" font-size="10">Modified for proxy</text>
+
+  <!-- Arrow -->
+  <path d="M190 130 L260 130" stroke="#4299e1" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="225" y="120" text-anchor="middle" fill="#a0aec0" font-size="9">AMF</text>
+
+  <!-- Proxy -->
+  <rect x="270" y="60" width="200" height="140" rx="8" fill="#1e3a5f" stroke="#ed8936" stroke-width="3"/>
+  <text x="370" y="90" text-anchor="middle" fill="#ed8936" font-size="14" font-weight="bold">mitmproxy</text>
+  <text x="285" y="115" fill="#fff" font-size="10">• Intercept all traffic</text>
+  <text x="285" y="135" fill="#fff" font-size="10">• Decode AMF3 packets</text>
+  <text x="285" y="155" fill="#fff" font-size="10">• Log commands/responses</text>
+  <text x="285" y="175" fill="#fff" font-size="10">• Modify on-the-fly</text>
+  <text x="285" y="190" fill="#48bb78" font-size="9">Port: 8080 (HTTP/SOCKS)</text>
+
+  <!-- Arrow -->
+  <path d="M470 130 L540 130" stroke="#ed8936" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="505" y="120" text-anchor="middle" fill="#a0aec0" font-size="9">Forward</text>
+
+  <!-- Evony Server -->
+  <rect x="550" y="80" width="140" height="100" rx="8" fill="#2d3748" stroke="#f56565" stroke-width="2"/>
+  <text x="620" y="115" text-anchor="middle" fill="#f56565" font-size="14" font-weight="bold">Evony Server</text>
+  <text x="620" y="140" text-anchor="middle" fill="#a0aec0" font-size="10">TCP:9339</text>
+  <text x="620" y="160" text-anchor="middle" fill="#a0aec0" font-size="10">AMF3 Protocol</text>
+
+  <!-- Captured Data -->
+  <rect x="50" y="230" width="340" height="160" rx="8" fill="#2d3748" stroke="#48bb78" stroke-width="2"/>
+  <text x="220" y="255" text-anchor="middle" fill="#48bb78" font-size="14" font-weight="bold">Captured Data</text>
+  <text x="65" y="280" fill="#fff" font-size="10">• Command IDs and names</text>
+  <text x="65" y="300" fill="#fff" font-size="10">• Request/response parameters</text>
+  <text x="65" y="320" fill="#fff" font-size="10">• Session tokens and auth data</text>
+  <text x="65" y="340" fill="#fff" font-size="10">• Timing and sequence info</text>
+  <text x="65" y="360" fill="#fff" font-size="10">• Encryption/encoding patterns</text>
+  <text x="65" y="380" fill="#48bb78" font-size="9">Export to JSON, PCAP, or Wireshark</text>
+
+  <!-- Analysis Panel -->
+  <rect x="410" y="230" width="340" height="160" rx="8" fill="#2d3748" stroke="#9f7aea" stroke-width="2"/>
+  <text x="580" y="255" text-anchor="middle" fill="#9f7aea" font-size="14" font-weight="bold">Analysis Tools</text>
+  <text x="425" y="280" fill="#fff" font-size="10">• Real-time packet viewer</text>
+  <text x="425" y="300" fill="#fff" font-size="10">• AMF decoder with type info</text>
+  <text x="425" y="320" fill="#fff" font-size="10">• Command frequency stats</text>
+  <text x="425" y="340" fill="#fff" font-size="10">• Pattern detection</text>
+  <text x="425" y="360" fill="#fff" font-size="10">• Replay attack testing</text>
+  <text x="425" y="380" fill="#9f7aea" font-size="9">Svony Studio Protocol Analyzer</text>
+
+  <!-- Setup Instructions -->
+  <rect x="50" y="410" width="700" height="75" rx="8" fill="#1e3a5f" stroke="#718096"/>
+  <text x="400" y="435" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Quick Setup</text>
+  <text x="65" y="460" fill="#a0aec0" font-size="10">1. Install mitmproxy: pip install mitmproxy</text>
+  <text x="65" y="478" fill="#a0aec0" font-size="10">2. Start proxy: mitmproxy --mode socks5 -p 8080</text>
+  <text x="400" y="460" fill="#a0aec0" font-size="10">3. Patch SWF to use localhost:8080</text>
+  <text x="400" y="478" fill="#a0aec0" font-size="10">4. Run client and monitor traffic</text>
+</svg>

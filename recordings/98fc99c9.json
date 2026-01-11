@@ -1,0 +1,25 @@
+{
+  "session_id": "98fc99c9",
+  "name": "Click Test",
+  "started_at": 1767460900.3939242,
+  "ended_at": 1767460900.3939736,
+  "actions": [
+    {
+      "action_id": "act_000001",
+      "action_type": "click",
+      "timestamp": 1767460900.3939593,
+      "target": "btnAttack",
+      "coordinates": [
+        100,
+        200
+      ],
+      "value": null,
+      "context": {
+        "button": "left"
+      },
+      "duration": 0.0,
+      "metadata": {}
+    }
+  ],
+  "metadata": {}
+}

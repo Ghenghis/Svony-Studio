@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 850" width="950" height="850">
+  <rect width="950" height="850" fill="#0a0a0a"/>
+  <text x="475" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ SVONY STUDIO - PROJECT STRUCTURE</text>
+  
+  <!-- File System Layout -->
+  <rect x="30" y="60" width="420" height="760" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="240" y="85" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">📁 FILE SYSTEM LAYOUT</text>
+  
+  <g transform="translate(50,100)" font-family="Consolas" font-size="11" fill="#e0e0e0">
+    <text x="0" y="0" fill="#00ff00">svony_studio/</text>
+    <text x="20" y="20" fill="#ff6600">├── main.py</text><text x="200" y="20" fill="#606060"># Main app (54KB)</text>
+    <text x="20" y="40" fill="#ff6600">├── run.ps1</text><text x="200" y="40" fill="#606060"># PowerShell launcher</text>
+    <text x="20" y="60">├── requirements.txt</text><text x="200" y="60" fill="#606060"># Dependencies</text>
+    <text x="20" y="80">├── README.md</text><text x="200" y="80" fill="#606060"># Documentation</text>
+    <text x="20" y="100">├── LICENSE</text><text x="200" y="100" fill="#606060"># MIT</text>
+    <text x="20" y="120">├── CHANGELOG.md</text>
+    <text x="20" y="140">├── CONTRIBUTING.md</text>
+    <text x="20" y="160">├── .gitignore</text>
+    <text x="20" y="180">│</text>
+    
+    <text x="20" y="200" fill="#00ffff">├── src/</text><text x="200" y="200" fill="#606060"># Source code</text>
+    <text x="40" y="220">├── __init__.py</text>
+    <text x="40" y="240" fill="#00ffff">├── core/</text><text x="200" y="240" fill="#606060"># Core modules</text>
+    <text x="60" y="260">├── project.py</text><text x="200" y="260" fill="#606060"># SvonyProject</text>
+    <text x="60" y="280">├── swf_tools.py</text><text x="200" y="280" fill="#606060"># FFDec wrapper</text>
+    <text x="60" y="300">├── sol_manager.py</text><text x="200" y="300" fill="#606060"># SOL parser</text>
+    <text x="60" y="320">├── config.py</text><text x="200" y="320" fill="#606060"># Config mgr</text>
+    <text x="60" y="340">├── search.py</text><text x="200" y="340" fill="#606060"># Search engine</text>
+    <text x="60" y="360">└── patches.py</text><text x="200" y="360" fill="#606060"># Patch system</text>
+    <text x="40" y="380" fill="#00ffff">├── ui/</text><text x="200" y="380" fill="#606060"># UI components</text>
+    <text x="60" y="400">├── dialogs/</text>
+    <text x="60" y="420">├── panels/</text>
+    <text x="60" y="440">└── widgets/</text>
+    <text x="40" y="460" fill="#00ffff">└── evony/</text><text x="200" y="460" fill="#606060"># Evony-specific</text>
+    <text x="60" y="480">├── class_browser.py</text>
+    <text x="60" y="500">├── protocol.py</text>
+    <text x="60" y="520">└── bot_scripts.py</text>
+    <text x="20" y="540">│</text>
+    
+    <text x="20" y="560" fill="#ff6600">├── docs/</text><text x="200" y="560" fill="#606060"># Documentation</text>
+    <text x="40" y="580">├── diagrams/</text><text x="200" y="580" fill="#606060"># SVG diagrams</text>
+    <text x="40" y="600">├── ARCHITECTURE.md</text>
+    <text x="40" y="620">├── USER_GUIDE.md</text>
+    <text x="40" y="640">└── API_REFERENCE.md</text>
+    <text x="20" y="660">│</text>
+    
+    <text x="20" y="680" fill="#808080">├── assets/</text><text x="200" y="680" fill="#606060"># App assets</text>
+    <text x="40" y="700">├── icons/</text>
+    <text x="40" y="720">└── themes/</text>
+    <text x="20" y="740" fill="#808080">└── projects/</text><text x="200" y="740" fill="#606060"># User projects</text>
+  </g>
+  
+  <!-- Project File Structure -->
+  <rect x="480" y="60" width="440" height="380" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="700" y="85" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">📄 .SVONY PROJECT FILE</text>
+  
+  <g transform="translate(500,105)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="400" height="320" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="10" y="20" fill="#808080">// MyProject.svony (JSON format)</text>
+    <text x="10" y="40" fill="#ff6600">{</text>
+    <text x="20" y="60" fill="#00ff00">"name"</text><text x="70" y="60" fill="#808080">: "MyProject",</text>
+    <text x="20" y="80" fill="#00ff00">"version"</text><text x="90" y="80" fill="#808080">: "1.0.0",</text>
+    <text x="20" y="100" fill="#00ff00">"created"</text><text x="90" y="100" fill="#808080">: "2026-01-02",</text>
+    <text x="20" y="120" fill="#00ff00">"author"</text><text x="80" y="120" fill="#808080">: "Borg",</text>
+    <text x="20" y="145" fill="#00ff00">"swf_files"</text><text x="100" y="145" fill="#808080">: [</text>
+    <text x="30" y="165" fill="#808080">"clients/EvonyClient.swf",</text>
+    <text x="30" y="185" fill="#808080">"clients/AutoEvony2.swf"</text>
+    <text x="20" y="205" fill="#808080">],</text>
+    <text x="20" y="225" fill="#00ff00">"sol_paths"</text><text x="100" y="225" fill="#808080">: [</text>
+    <text x="30" y="245" fill="#808080">"%APPDATA%/Macromedia/..."</text>
+    <text x="20" y="265" fill="#808080">],</text>
+    <text x="20" y="285" fill="#00ff00">"settings"</text><text x="95" y="285" fill="#808080">: {...},</text>
+    <text x="20" y="305" fill="#00ff00">"notes"</text><text x="75" y="305" fill="#808080">: "..."</text>
+    <text x="10" y="325" fill="#ff6600">}</text>
+  </g>
+  
+  <!-- Config File -->
+  <rect x="480" y="460" width="440" height="360" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="700" y="485" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">⚙️ CONFIG.JSON</text>
+  
+  <g transform="translate(500,505)" font-family="Consolas" font-size="10">
+    <rect x="0" y="0" width="400" height="295" fill="#0a0a0a" stroke="#333" rx="5"/>
+    <text x="10" y="20" fill="#808080">// %APPDATA%/SvonyStudio/config.json</text>
+    <text x="10" y="40" fill="#ff6600">{</text>
+    <text x="20" y="60" fill="#00ff00">"tools"</text><text x="70" y="60" fill="#808080">: {</text>
+    <text x="30" y="80" fill="#00ffff">"ffdec"</text><text x="75" y="80" fill="#808080">: "C:/ffdec/ffdec.bat",</text>
+    <text x="30" y="100" fill="#00ffff">"swftools"</text><text x="100" y="100" fill="#808080">: "C:/swftools/",</text>
+    <text x="30" y="120" fill="#00ffff">"flash"</text><text x="80" y="120" fill="#808080">: "C:/Flash/player.exe",</text>
+    <text x="30" y="140" fill="#00ffff">"ruffle"</text><text x="85" y="140" fill="#808080">: "C:/ruffle/ruffle.exe"</text>
+    <text x="20" y="160" fill="#808080">},</text>
+    <text x="20" y="180" fill="#00ff00">"appearance"</text><text x="115" y="180" fill="#808080">: {</text>
+    <text x="30" y="200" fill="#808080">"theme": "borg",</text>
+    <text x="30" y="220" fill="#808080">"font_size": 12</text>
+    <text x="20" y="240" fill="#808080">},</text>
+    <text x="20" y="260" fill="#00ff00">"recent_projects"</text><text x="155" y="260" fill="#808080">: [...],</text>
+    <text x="20" y="280" fill="#00ff00">"window_state"</text><text x="130" y="280" fill="#808080">: {...}</text>
+    <text x="10" y="300" fill="#ff6600">}</text>
+  </g>
+  
+  <!-- Legend -->
+  <rect x="30" y="830" width="890" height="15" fill="transparent"/>
+  <g transform="translate(50,840)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="10" height="10" fill="#ff6600"/>
+    <text x="15" y="9" fill="#e0e0e0">Critical Files</text>
+    <rect x="100" y="0" width="10" height="10" fill="#00ffff"/>
+    <text x="115" y="9" fill="#e0e0e0">Modules</text>
+    <rect x="180" y="0" width="10" height="10" fill="#808080"/>
+    <text x="195" y="9" fill="#e0e0e0">Assets/Config</text>
+    <text x="300" y="9" fill="#606060">|</text>
+    <text x="320" y="9" fill="#606060">All paths relative to svony_studio/ root</text>
+  </g>
+</svg>

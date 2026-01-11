@@ -1,0 +1,254 @@
+{
+  "project": {
+    "name": "Svony Studio",
+    "version": "2.1.0",
+    "location": "D:\\svony_studio",
+    "last_updated": "2026-01-03T18:30:00Z",
+    "last_session_id": "session_20260103_002",
+    "total_progress_percent": 65
+  },
+  "session": {
+    "current_phase": 8,
+    "current_task": "Advanced RE Automation Framework - Borg Swarm Agents",
+    "last_file_edited": "src/extraction/security_extractor.py",
+    "last_action": "Created full extraction pipeline: PacketTypeDetector, MITM Proxy, GameStateExtractor, ProtocolAnalyzer, SecurityExtractor",
+    "notes": "Phase 0-6 complete. Phase 7 Flash Asset Studio complete. Phase 8 Advanced RE Framework 75% complete - core extraction modules done."
+  },
+  "phases": {
+    "phase_0_to_6": {
+      "name": "Core + Tools + Themes + ML + Borg",
+      "status": "completed",
+      "progress_percent": 100,
+      "tests_passing": 284,
+      "completed": "2026-01-03"
+    },
+    "phase_7": {
+      "name": "Flash Asset Studio",
+      "status": "in_progress",
+      "progress_percent": 60,
+      "started": "2026-01-03",
+      "completed": null,
+      "tasks": {
+        "asset_library": {
+          "name": "Asset Library - catalog extracted assets",
+          "status": "completed",
+          "file": "src/flash/asset_library.py"
+        },
+        "template_system": {
+          "name": "Template System - button/menu/feature templates",
+          "status": "completed",
+          "file": "src/flash/template_system.py"
+        },
+        "swf_patcher": {
+          "name": "SWF Patcher - FFDEC/JPEXS integration",
+          "status": "completed",
+          "file": "src/flash/swf_patcher.py"
+        },
+        "flash_browser_panel": {
+          "name": "Flash Browser Tab - side-by-side editing",
+          "status": "completed",
+          "file": "src/ui/panels/flash_browser_panel.py"
+        }
+      }
+    },
+    "phase_8": {
+      "name": "Advanced RE Automation Framework",
+      "status": "in_progress",
+      "progress_percent": 90,
+      "started": "2026-01-03",
+      "completed": null,
+      "description": "Full Borg Swarm Agent-driven reverse engineering with authentication, anti-cheat, and game logic",
+      "vision_document": "docs/ADVANCED_RE_FRAMEWORK.md",
+      "architecture_diagrams": "docs/diagrams/RE_SWARM_ARCHITECTURE.svg",
+      "tasks": {
+        "key_vault": {
+          "name": "Key Vault System",
+          "status": "completed",
+          "file": "src/realtime/key_vault.py"
+        },
+        "crypto_engine": {
+          "name": "Real-Time Crypto Engine",
+          "status": "completed",
+          "file": "src/realtime/crypto_engine.py"
+        },
+        "packet_interceptor": {
+          "name": "Packet Interceptor (MITM)",
+          "status": "completed",
+          "file": "src/realtime/packet_interceptor.py"
+        },
+        "packet_type_detector": {
+          "name": "PacketTypeDetector",
+          "status": "completed",
+          "file": "src/realtime/packet_type_detector.py"
+        },
+        "action_recorder": {
+          "name": "Action Recorder",
+          "status": "completed",
+          "file": "src/realtime/action_recorder.py"
+        },
+        "auth_manager": {
+          "name": "Authentication Manager",
+          "status": "completed",
+          "file": "src/realtime/auth_manager.py",
+          "description": "Token validation, session management, login flow"
+        },
+        "anti_cheat": {
+          "name": "Anti-Cheat Detection/Evasion",
+          "status": "completed",
+          "file": "src/realtime/anti_cheat.py",
+          "description": "Rate limiting, behavior simulation, fingerprint rotation"
+        },
+        "game_state_extractor": {
+          "name": "Game State Extractor",
+          "status": "completed",
+          "file": "src/extraction/game_state_extractor.py"
+        },
+        "protocol_analyzer": {
+          "name": "Protocol Analyzer",
+          "status": "completed",
+          "file": "src/extraction/protocol_analyzer.py"
+        },
+        "security_extractor": {
+          "name": "Security Extractor",
+          "status": "completed",
+          "file": "src/extraction/security_extractor.py"
+        },
+        "game_logic": {
+          "name": "Game Logic Engine",
+          "status": "completed",
+          "file": "src/extraction/game_logic.py",
+          "description": "Combat formulas, resource mechanics, edge cases, glitch mechanics"
+        },
+        "borg_capture_agent": {
+          "name": "Borg Capture Agent",
+          "status": "completed",
+          "file": "src/borg/re_agents/capture_agent.py"
+        },
+        "borg_decrypt_agent": {
+          "name": "Borg Decrypt Agent",
+          "status": "completed",
+          "file": "src/borg/re_agents/decrypt_agent.py"
+        },
+        "borg_analysis_agent": {
+          "name": "Borg Analysis Agent",
+          "status": "completed",
+          "file": "src/borg/re_agents/analysis_agent.py"
+        },
+        "borg_extract_agent": {
+          "name": "Borg Extract Agent",
+          "status": "completed",
+          "file": "src/borg/re_agents/extract_agent.py"
+        },
+        "borg_inject_agent": {
+          "name": "Borg Inject Agent",
+          "status": "completed",
+          "file": "src/borg/re_agents/inject_agent.py"
+        },
+        "amf_codec": {
+          "name": "AMF Encoder/Decoder",
+          "status": "pending",
+          "file": "src/realtime/amf_codec.py"
+        },
+        "live_re_dashboard": {
+          "name": "Live RE Dashboard UI",
+          "status": "pending",
+          "file": "src/ui/panels/live_re_dashboard.py"
+        }
+      }
+    }
+  },
+  "realtime_features": {
+    "possible_with_keys": {
+      "live_packet_decryption": {"status": "planned", "priority": "critical"},
+      "command_replay": {"status": "planned", "priority": "critical"},
+      "value_modification": {"status": "planned", "priority": "critical"},
+      "button_click_recording": {"status": "planned", "priority": "critical"},
+      "custom_command_injection": {"status": "planned", "priority": "critical"},
+      "chat_interception": {"status": "planned", "priority": "high"},
+      "session_hijacking": {"status": "planned", "priority": "high"},
+      "bot_script_generation": {"status": "planned", "priority": "high"},
+      "automated_farming": {"status": "planned", "priority": "high"},
+      "multi_account_sync": {"status": "planned", "priority": "high"}
+    },
+    "partially_possible": {
+      "server_validation_bypass": "Must stay within valid ranges",
+      "rate_limiting": "Implement delays, rotate accounts",
+      "anti_cheat": "Mimic human behavior patterns",
+      "dynamic_keys": "Auto-extract on each login"
+    },
+    "not_possible": {
+      "server_memory_edit": "No server access",
+      "bypass_server_logic": "Validation is server-side",
+      "create_resources": "Server authoritative",
+      "infinite_troops": "Server tracks actual counts"
+    }
+  },
+  "known_keys": {
+    "from_client_swf": [
+      {"type": "XOR", "usage": "String obfuscation"},
+      {"type": "AES-256", "usage": "Sensitive data"},
+      {"type": "SHA1 Salt", "usage": "Password hashing"}
+    ],
+    "from_autoevony_swf": [
+      {"type": "Blowfish", "usage": "Packet encryption"},
+      {"type": "Chat Cipher", "usage": "Alliance chat"},
+      {"type": "Token Secret", "usage": "API authentication"}
+    ],
+    "from_login_response": [
+      {"type": "Session Token", "usage": "AMF authentication"},
+      {"type": "RSA Public", "usage": "Key exchange"}
+    ]
+  },
+  "tools": {
+    "network": {
+      "mitm_proxy": {"done": false, "priority": "critical", "file": "src/realtime/packet_interceptor.py"},
+      "amf_decoder": {"done": false, "priority": "critical", "file": "src/realtime/amf_codec.py"},
+      "traffic_logger": {"done": false, "priority": "critical", "file": "src/realtime/traffic_logger.py"},
+      "packet_replayer": {"done": false, "priority": "critical", "file": "src/realtime/playback_engine.py"},
+      "packet_injector": {"done": false, "priority": "critical", "file": "src/realtime/injection_system.py"}
+    },
+    "crypto": {
+      "key_vault": {"done": false, "priority": "critical", "file": "src/realtime/key_vault.py"},
+      "xor_cipher": {"done": false, "priority": "critical", "file": "src/realtime/crypto_engine.py"},
+      "aes_cipher": {"done": false, "priority": "critical", "file": "src/realtime/crypto_engine.py"},
+      "blowfish_cipher": {"done": false, "priority": "critical", "file": "src/realtime/crypto_engine.py"},
+      "rsa_handler": {"done": false, "priority": "high", "file": "src/realtime/crypto_engine.py"}
+    },
+    "recording": {
+      "action_recorder": {"done": false, "priority": "critical", "file": "src/realtime/action_recorder.py"},
+      "event_serializer": {"done": false, "priority": "critical", "file": "src/realtime/action_recorder.py"},
+      "timeline_view": {"done": false, "priority": "high", "file": "src/ui/panels/recorder_controls.py"},
+      "script_generator": {"done": false, "priority": "high", "file": "src/realtime/script_generator.py"}
+    }
+  },
+  "evony_glitch_rules": {
+    "_comment": "CRITICAL GAME MECHANICS - These rules are embedded in the glitch automation",
+    "food_flip_threshold": 999000000,
+    "safe_food_max": 485000000,
+    "safe_troop_max_single_type": 700000000,
+    "max_transport_to_valley": 495000000,
+    "amulet_target_daily": 15000,
+    "cents_target_daily": 20000,
+    "wave_troop_count": 33000,
+    "valley_tile_distance_max": 3,
+    "valley_tile_distance_optimal": 1
+  },
+  "files_created": [
+    "src/flash/__init__.py",
+    "src/flash/asset_library.py",
+    "src/flash/template_system.py",
+    "src/flash/swf_patcher.py",
+    "src/ui/panels/flash_browser_panel.py",
+    "tests/test_flash_module.py",
+    "docs/REALTIME_RE_VISION.md",
+    "docs/diagrams/REALTIME_RE_ARCHITECTURE.md"
+  ],
+  "notes_history": [
+    {"date": "2026-01-02", "note": "Initial state tracking system created"},
+    {"date": "2026-01-02", "note": "Verified Phase 0 stub_functions and missing_imports mostly complete"},
+    {"date": "2026-01-02", "note": "Added Phase 6: Borg Collective Agent Swarm with valley/resource glitch automation"},
+    {"date": "2026-01-03", "note": "Phases 0-6 complete with 284 tests passing"},
+    {"date": "2026-01-03", "note": "Phase 7: Flash Asset Studio - asset library, templates, SWF patcher created"},
+    {"date": "2026-01-03", "note": "Phase 8: Real-Time RE Automation System vision and architecture documented"}
+  ]
+}

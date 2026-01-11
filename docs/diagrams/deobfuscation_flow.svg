@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550">
+  <defs>
+    <linearGradient id="deobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="550" fill="url(#deobGrad)"/>
+  <text x="400" y="35" text-anchor="middle" fill="#9f7aea" font-size="22" font-weight="bold">🔓 Deobfuscation Flow</text>
+
+  <!-- Input -->
+  <rect x="50" y="60" width="180" height="80" rx="8" fill="#2d3748" stroke="#f56565" stroke-width="2"/>
+  <text x="140" y="90" text-anchor="middle" fill="#f56565" font-size="14" font-weight="bold">Obfuscated SWF</text>
+  <text x="140" y="115" text-anchor="middle" fill="#a0aec0" font-size="10">Mangled names</text>
+  <text x="140" y="130" text-anchor="middle" fill="#a0aec0" font-size="10">Dead code, junk</text>
+
+  <!-- Arrow -->
+  <path d="M230 100 L280 100" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 1: String Analysis -->
+  <rect x="290" y="60" width="220" height="100" rx="8" fill="#1e3a5f" stroke="#4299e1" stroke-width="2"/>
+  <text x="400" y="85" text-anchor="middle" fill="#4299e1" font-size="13" font-weight="bold">1. String Analysis</text>
+  <text x="305" y="108" fill="#a0aec0" font-size="10">• Extract all strings</text>
+  <text x="305" y="125" fill="#a0aec0" font-size="10">• Identify encrypted strings</text>
+  <text x="305" y="142" fill="#a0aec0" font-size="10">• Find decryption routines</text>
+
+  <!-- Arrow -->
+  <path d="M510 110 L560 110" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: Name Recovery -->
+  <rect x="570" y="60" width="180" height="100" rx="8" fill="#1e3a5f" stroke="#48bb78" stroke-width="2"/>
+  <text x="660" y="85" text-anchor="middle" fill="#48bb78" font-size="13" font-weight="bold">2. Name Recovery</text>
+  <text x="585" y="108" fill="#a0aec0" font-size="10">• Rename a→Socket</text>
+  <text x="585" y="125" fill="#a0aec0" font-size="10">• Pattern matching</text>
+  <text x="585" y="142" fill="#a0aec0" font-size="10">• Context inference</text>
+
+  <!-- Step 3 -->
+  <rect x="50" y="190" width="220" height="100" rx="8" fill="#1e3a5f" stroke="#ed8936" stroke-width="2"/>
+  <text x="160" y="215" text-anchor="middle" fill="#ed8936" font-size="13" font-weight="bold">3. Control Flow</text>
+  <text x="65" y="238" fill="#a0aec0" font-size="10">• Remove opaque predicates</text>
+  <text x="65" y="255" fill="#a0aec0" font-size="10">• Flatten switch tables</text>
+  <text x="65" y="272" fill="#a0aec0" font-size="10">• Simplify branches</text>
+
+  <!-- Arrow -->
+  <path d="M270 240 L320 240" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="330" y="190" width="200" height="100" rx="8" fill="#1e3a5f" stroke="#9f7aea" stroke-width="2"/>
+  <text x="430" y="215" text-anchor="middle" fill="#9f7aea" font-size="13" font-weight="bold">4. Dead Code Removal</text>
+  <text x="345" y="238" fill="#a0aec0" font-size="10">• Remove unreachable</text>
+  <text x="345" y="255" fill="#a0aec0" font-size="10">• Eliminate junk ops</text>
+  <text x="345" y="272" fill="#a0aec0" font-size="10">• Clean up NOPs</text>
+
+  <!-- Arrow -->
+  <path d="M530 240 L580 240" stroke="#fff" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <rect x="590" y="190" width="160" height="100" rx="8" fill="#1e3a5f" stroke="#00ff88" stroke-width="2"/>
+  <text x="670" y="215" text-anchor="middle" fill="#00ff88" font-size="13" font-weight="bold">5. Recompile</text>
+  <text x="605" y="238" fill="#a0aec0" font-size="10">• Rebuild ABC</text>
+  <text x="605" y="255" fill="#a0aec0" font-size="10">• Update SWF</text>
+  <text x="605" y="272" fill="#a0aec0" font-size="10">• Verify output</text>
+
+  <!-- Obfuscators -->
+  <rect x="50" y="320" width="350" height="100" rx="8" fill="#2d3748" stroke="#f56565" stroke-width="2"/>
+  <text x="225" y="345" text-anchor="middle" fill="#f56565" font-size="13" font-weight="bold">Known Obfuscators</text>
+  <text x="65" y="370" fill="#fff" font-size="10">• SecureSWF - String encryption, control flow</text>
+  <text x="65" y="388" fill="#fff" font-size="10">• DoSWF - Name mangling, code flattening</text>
+  <text x="65" y="406" fill="#fff" font-size="10">• Kindisoft - Domain locking, anti-debug</text>
+
+  <!-- FFDec Features -->
+  <rect x="420" y="320" width="330" height="100" rx="8" fill="#2d3748" stroke="#4299e1" stroke-width="2"/>
+  <text x="585" y="345" text-anchor="middle" fill="#4299e1" font-size="13" font-weight="bold">FFDec Deobfuscation</text>
+  <text x="435" y="370" fill="#fff" font-size="10">• Automatic rename (a,b,c → class1,class2)</text>
+  <text x="435" y="388" fill="#fff" font-size="10">• P-code simplification</text>
+  <text x="435" y="406" fill="#fff" font-size="10">• Graph-based control flow recovery</text>
+
+  <!-- Output -->
+  <rect x="280" y="450" width="240" height="80" rx="8" fill="#2d3748" stroke="#00ff88" stroke-width="3"/>
+  <text x="400" y="480" text-anchor="middle" fill="#00ff88" font-size="14" font-weight="bold">✓ Clean SWF</text>
+  <text x="400" y="505" text-anchor="middle" fill="#a0aec0" font-size="11">Readable code, meaningful names</text>
+  <text x="400" y="522" text-anchor="middle" fill="#a0aec0" font-size="11">Ready for analysis</text>
+
+  <!-- Arrows to output -->
+  <path d="M400 420 L400 450" stroke="#00ff88" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

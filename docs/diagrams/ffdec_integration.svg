@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#00ff00"/>
+    </marker>
+    <filter id="glow"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  
+  <rect width="1000" height="700" fill="#0a0a0a"/>
+  <text x="500" y="35" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="22" font-weight="bold">⬢ FFDEC INTEGRATION</text>
+  <text x="500" y="55" text-anchor="middle" fill="#808080" font-family="Consolas" font-size="11">"How Svony Studio Leverages JPEXS Flash Decompiler"</text>
+  
+  <!-- Svony Studio Box -->
+  <rect x="50" y="80" width="280" height="280" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="190" y="105" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">SVONY STUDIO</text>
+  
+  <g transform="translate(70,120)" font-family="Arial" font-size="11">
+    <rect x="0" y="0" width="240" height="35" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="120" y="22" text-anchor="middle" fill="#00ff00">swf_tools.py</text>
+    
+    <rect x="0" y="45" width="115" height="50" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="57" y="65" text-anchor="middle" fill="#808080" font-size="10">FFDecWrapper</text>
+    <text x="57" y="82" text-anchor="middle" fill="#606060" font-size="9">CLI Interface</text>
+    
+    <rect x="125" y="45" width="115" height="50" fill="#0a0a0a" stroke="#333" rx="3"/>
+    <text x="182" y="65" text-anchor="middle" fill="#808080" font-size="10">SWFToolsWrapper</text>
+    <text x="182" y="82" text-anchor="middle" fill="#606060" font-size="9">Analysis</text>
+    
+    <rect x="0" y="105" width="240" height="60" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="120" y="125" text-anchor="middle" fill="#00ffff" font-size="10" font-weight="bold">Commands Used:</text>
+    <text x="15" y="145" fill="#606060" font-size="9">decompile, export, replace</text>
+    <text x="15" y="160" fill="#606060" font-size="9">swfdump, swfstrings</text>
+    
+    <rect x="0" y="175" width="240" height="40" fill="#0a0a0a" stroke="#ff6600" rx="5"/>
+    <text x="120" y="200" text-anchor="middle" fill="#ff6600" font-size="10">Config: config.json (tool paths)</text>
+  </g>
+  
+  <!-- FFDec Box -->
+  <rect x="420" y="80" width="280" height="280" fill="#1a1a1a" stroke="#ff6600" stroke-width="2" rx="10"/>
+  <text x="560" y="105" text-anchor="middle" fill="#ff6600" font-family="Consolas" font-size="14" font-weight="bold">FFDEC (JPEXS)</text>
+  
+  <g transform="translate(440,120)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="240" height="30" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="120" y="20" text-anchor="middle" fill="#ff6600">ffdec.jar / ffdec.bat</text>
+    
+    <text x="0" y="55" fill="#00ff00" font-weight="bold">CLI Commands:</text>
+    <text x="10" y="75" fill="#808080">-export script &lt;dir&gt; &lt;swf&gt;</text>
+    <text x="10" y="92" fill="#808080">-export image &lt;dir&gt; &lt;swf&gt;</text>
+    <text x="10" y="109" fill="#808080">-export sound &lt;dir&gt; &lt;swf&gt;</text>
+    <text x="10" y="126" fill="#808080">-dumpSWF &lt;swf&gt;</text>
+    <text x="10" y="143" fill="#808080">-replace &lt;swf&gt; &lt;item&gt; &lt;file&gt;</text>
+    <text x="10" y="160" fill="#808080">-deobfuscate &lt;swf&gt;</text>
+    
+    <rect x="0" y="175" width="240" height="40" fill="#0a0a0a" stroke="#00ffff" rx="5"/>
+    <text x="120" y="195" text-anchor="middle" fill="#00ffff" font-size="9">Requires: Java 8+</text>
+    <text x="120" y="210" text-anchor="middle" fill="#606060" font-size="9">Download: github.com/jindrapetrik/jpexs-decompiler</text>
+  </g>
+  
+  <!-- Arrows -->
+  <line x1="330" y1="180" x2="410" y2="180" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="370" y="170" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">subprocess</text>
+  
+  <line x1="410" y1="260" x2="330" y2="260" stroke="#00ffff" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="370" y="275" text-anchor="middle" fill="#606060" font-family="Arial" font-size="9">stdout/files</text>
+  
+  <!-- Output Files -->
+  <rect x="720" y="80" width="250" height="280" fill="#1a1a1a" stroke="#00ffff" stroke-width="2" rx="10"/>
+  <text x="845" y="105" text-anchor="middle" fill="#00ffff" font-family="Consolas" font-size="14" font-weight="bold">OUTPUT</text>
+  
+  <g transform="translate(740,120)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="210" height="30" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="105" y="20" text-anchor="middle" fill="#00ff00">📜 scripts/*.as</text>
+    
+    <rect x="0" y="40" width="210" height="30" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="105" y="60" text-anchor="middle" fill="#00ff00">🎨 images/*.png</text>
+    
+    <rect x="0" y="80" width="210" height="30" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="105" y="100" text-anchor="middle" fill="#00ff00">🔊 sounds/*.mp3</text>
+    
+    <rect x="0" y="120" width="210" height="30" fill="#0a0a0a" stroke="#00ff00" rx="3"/>
+    <text x="105" y="140" text-anchor="middle" fill="#00ff00">📋 analysis.txt</text>
+    
+    <rect x="0" y="160" width="210" height="30" fill="#0a0a0a" stroke="#ff6600" rx="3"/>
+    <text x="105" y="180" text-anchor="middle" fill="#ff6600">📦 patched.swf</text>
+  </g>
+  
+  <line x1="700" y1="220" x2="715" y2="220" stroke="#00ffff" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <!-- Workflow -->
+  <rect x="50" y="390" width="920" height="140" fill="#1a1a1a" stroke="#00ff00" stroke-width="2" rx="10"/>
+  <text x="510" y="415" text-anchor="middle" fill="#00ff00" font-family="Consolas" font-size="14" font-weight="bold">INTEGRATION WORKFLOW</text>
+  
+  <g transform="translate(70,435)" font-family="Arial" font-size="10">
+    <rect x="0" y="0" width="130" height="70" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="65" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">1. Load SWF</text>
+    <text x="65" y="40" text-anchor="middle" fill="#808080">User selects file</text>
+    <text x="65" y="55" text-anchor="middle" fill="#808080">Validate header</text>
+    
+    <line x1="135" y1="35" x2="165" y2="35" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+    
+    <rect x="170" y="0" width="130" height="70" fill="#2a2a2a" stroke="#00ffff" rx="5"/>
+    <text x="235" y="20" text-anchor="middle" fill="#00ffff" font-weight="bold">2. Analyze</text>
+    <text x="235" y="40" text-anchor="middle" fill="#808080">swfdump info</text>
+    <text x="235" y="55" text-anchor="middle" fill="#808080">Count tags</text>
+    
+    <line x1="305" y1="35" x2="335" y2="35" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+    
+    <rect x="340" y="0" width="130" height="70" fill="#2a2a2a" stroke="#00ff00" rx="5"/>
+    <text x="405" y="20" text-anchor="middle" fill="#00ff00" font-weight="bold">3. Decompile</text>
+    <text x="405" y="40" text-anchor="middle" fill="#808080">FFDec export</text>
+    <text x="405" y="55" text-anchor="middle" fill="#808080">scripts/assets</text>
+    
+    <line x1="475" y1="35" x2="505" y2="35" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+    
+    <rect x="510" y="0" width="130" height="70" fill="#2a2a2a" stroke="#808080" rx="5"/>
+    <text x="575" y="20" text-anchor="middle" fill="#808080" font-weight="bold">4. Edit</text>
+    <text x="575" y="40" text-anchor="middle" fill="#606060">Modify scripts</text>
+    <text x="575" y="55" text-anchor="middle" fill="#606060">Replace assets</text>
+    
+    <line x1="645" y1="35" x2="675" y2="35" stroke="#00ff00" stroke-width="2" marker-end="url(#arrow)"/>
+    
+    <rect x="680" y="0" width="130" height="70" fill="#2a2a2a" stroke="#ff6600" rx="5"/>
+    <text x="745" y="20" text-anchor="middle" fill="#ff6600" font-weight="bold">5. Rebuild</text>
+    <text x="745" y="40" text-anchor="middle" fill="#808080">FFDec replace</text>
+    <text x="745" y="55" text-anchor="middle" fill="#808080">Export patched</text>
+  </g>
+  
+  <!-- Code Example -->
+  <rect x="50" y="550" width="920" height="130" fill="#0a0a0a" stroke="#333" rx="5"/>
+  <text x="70" y="575" fill="#00ff00" font-family="Consolas" font-size="12" font-weight="bold"># Example Usage in swf_tools.py</text>
+  <text x="70" y="600" fill="#808080" font-family="Consolas" font-size="11">wrapper = FFDecWrapper("C:/ffdec/ffdec.bat")</text>
+  <text x="70" y="620" fill="#808080" font-family="Consolas" font-size="11">result = wrapper.export_scripts("EvonyClient.swf", "output/scripts/")</text>
+  <text x="70" y="640" fill="#808080" font-family="Consolas" font-size="11">info = wrapper.get_swf_info("EvonyClient.swf")  # Returns dict with version, tags, etc.</text>
+  <text x="70" y="660" fill="#808080" font-family="Consolas" font-size="11">wrapper.replace_script("client.swf", "com/evony/Main.as", "modified_Main.as")</text>
+</svg>

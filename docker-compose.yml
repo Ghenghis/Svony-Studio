@@ -1,0 +1,219 @@
+# Svony Studio - Docker Compose Configuration
+# Enterprise-grade multi-service orchestration
+
+version: '3.9'
+
+services:
+  # ============================================
+  # Main Application
+  # ============================================
+  svony-studio:
+    build:
+      context: .
+      target: production
+      dockerfile: Dockerfile
+    image: svonystudio/svony-studio:latest
+    container_name: svony-studio
+    restart: unless-stopped
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+      - FFDEC_PATH=/opt/ffdec/ffdec.sh
+      - TOR_SOCKS_PORT=9050
+      - TOR_CONTROL_PORT=9051
+      - SVONY_LOG_LEVEL=INFO
+      - SVONY_DATA_DIR=/data
+    volumes:
+      - ./projects:/app/projects:rw
+      - ./data:/data:rw
+      - ./logs:/app/logs:rw
+      - ./config:/app/config:ro
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro  # X11 socket for GUI
+    networks:
+      - svony-network
+    depends_on:
+      - tor
+      - redis
+    healthcheck:
+      test: ["CMD", "python", "-c", "import src; print('OK')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 8G
+        reservations:
+          cpus: '1'
+          memory: 2G
+
+  # ============================================
+  # Tor Proxy Service
+  # ============================================
+  tor:
+    image: dperson/torproxy:latest
+    container_name: svony-tor
+    restart: unless-stopped
+    environment:
+      - EXITNODE=us,gb,de,nl
+      - LOCATION=US
+    ports:
+      - "9050:9050"   # SOCKS proxy
+      - "9051:9051"   # Control port
+    volumes:
+      - tor-data:/var/lib/tor
+    networks:
+      - svony-network
+    healthcheck:
+      test: ["CMD", "curl", "-x", "socks5://localhost:9050", "-s", "https://check.torproject.org/"]
+      interval: 60s
+      timeout: 30s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 512M
+
+  # ============================================
+  # Redis Cache (for session/state management)
+  # ============================================
+  redis:
+    image: redis:7-alpine
+    container_name: svony-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - svony-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+
+  # ============================================
+  # Development Service
+  # ============================================
+  svony-dev:
+    build:
+      context: .
+      target: development
+      dockerfile: Dockerfile
+    image: svonystudio/svony-studio:dev
+    container_name: svony-dev
+    profiles:
+      - development
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+      - SVONY_DEBUG=1
+      - PYTHONDONTWRITEBYTECODE=1
+    volumes:
+      - .:/app:rw
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+    networks:
+      - svony-network
+    depends_on:
+      - tor
+      - redis
+    command: python -m pytest tests/ -v --cov=src
+
+  # ============================================
+  # Test Runner Service
+  # ============================================
+  svony-test:
+    build:
+      context: .
+      target: testing
+      dockerfile: Dockerfile
+    image: svonystudio/svony-studio:test
+    container_name: svony-test
+    profiles:
+      - testing
+    volumes:
+      - .:/app:ro
+      - ./test-results:/app/test-results:rw
+    networks:
+      - svony-network
+    command: >
+      pytest tests/ 
+      -v 
+      --cov=src 
+      --cov-report=html:/app/test-results/coverage
+      --cov-report=xml:/app/test-results/coverage.xml
+      --html=/app/test-results/report.html
+      --junitxml=/app/test-results/junit.xml
+
+  # ============================================
+  # AI/ML Service (Local Model Server)
+  # ============================================
+  ollama:
+    image: ollama/ollama:latest
+    container_name: svony-ollama
+    profiles:
+      - ai
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    networks:
+      - svony-network
+    environment:
+      - OLLAMA_KEEP_ALIVE=24h
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+        limits:
+          memory: 24G
+
+  # ============================================
+  # LM Studio API Bridge (Alternative to Ollama)
+  # ============================================
+  lmstudio-bridge:
+    image: python:3.11-slim
+    container_name: svony-lmstudio-bridge
+    profiles:
+      - ai-lmstudio
+    restart: unless-stopped
+    ports:
+      - "1234:1234"
+    networks:
+      - svony-network
+    command: >
+      sh -c "pip install fastapi uvicorn httpx && 
+             echo 'LM Studio bridge ready - connect to host LM Studio'"
+
+# ============================================
+# Networks
+# ============================================
+networks:
+  svony-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/16
+
+# ============================================
+# Volumes
+# ============================================
+volumes:
+  tor-data:
+    driver: local
+  redis-data:
+    driver: local
+  ollama-models:
+    driver: local
