@@ -62,8 +62,11 @@ from src.ui.panels.army_dialog import ArmyDialog
 from src.ui.panels.crypto_panel import CryptoPanel
 from src.ui.panels.data_browser_panel import DataBrowserPanel
 from src.ui.panels.re_tools_panel import REToolsPanel
+from src.ui.panels.tools_hub_panel import ToolsHubPanel
 from src.ui.widgets import ConsoleOutput, CodeEditor, ProjectTreeView
 from src.core.ffdec_extended import FFDecExtended
+from src.core.tool_launcher import get_tool_launcher
+from src.core.flash_version_manager import get_flash_version_manager
 
 
 class SvonyStudioApp(ctk.CTk):
@@ -495,6 +498,7 @@ class SvonyStudioApp(ctk.CTk):
         self.tab_view.add("🤖 Bots")
         self.tab_view.add("📡 Protocol")
         self.tab_view.add("🧪 Testing")
+        self.tab_view.add("🛠️ Tools Hub")
         self.tab_view.add("📝 Console")
         
         # Create tab contents
@@ -509,6 +513,7 @@ class SvonyStudioApp(ctk.CTk):
         self._create_bots_tab()
         self._create_protocol_tab()
         self._create_testing_tab()
+        self._create_tools_hub_tab()
         self._create_console_tab()
         
     def _create_overview_tab(self):
@@ -1097,6 +1102,14 @@ class SvonyStudioApp(ctk.CTk):
         # Testing Suite Panel - dual SWF viewer with packet interceptor
         self.testing_panel = TestingSuitePanel(tab)
         self.testing_panel.pack(fill="both", expand=True, padx=5, pady=5)
+    
+    def _create_tools_hub_tab(self):
+        """Create the Tools Hub tab for launching external tools"""
+        tab = self.tab_view.tab("🛠️ Tools Hub")
+        
+        # Tools Hub Panel - central launcher for FlashBrowser, dnSpy, Fiddler, etc.
+        self.tools_hub = ToolsHubPanel(tab)
+        self.tools_hub.pack(fill="both", expand=True, padx=5, pady=5)
         
     def _create_console_tab(self):
         """Create the console/output tab"""

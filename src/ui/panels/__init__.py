@@ -16,6 +16,7 @@ from .map_panel import MapPanel
 from .crypto_panel import CryptoPanel
 from .data_browser_panel import DataBrowserPanel
 from .re_tools_panel import REToolsPanel
+from .tools_hub_panel import ToolsHubPanel
 
 __all__ = [
     'SOLManagerPanel', 
@@ -35,4 +36,5 @@ __all__ = [
     'CryptoPanel',
     'DataBrowserPanel',
     'REToolsPanel',
+    'ToolsHubPanel',
 ]

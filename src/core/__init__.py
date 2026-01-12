@@ -45,6 +45,8 @@ from .bot_launcher import BotLauncher, TorNode, get_bot_launcher
 from .search import CodeSearchEngine, EvonyCodeAnalyzer, get_search_engine
 from .patches import SWFPatcher, QuickPatchMenu, get_patcher
 from .build_system import SWFBuildSystem, BuildConfig, BuildManager, get_build_system
+from .tool_launcher import ToolLauncher, ToolStatus, ToolConfig, get_tool_launcher
+from .flash_version_manager import FlashVersionManager, FlashVersion, get_flash_version_manager
 
 __all__ = [
     # Config
@@ -92,4 +94,13 @@ __all__ = [
     'BuildConfig',
     'BuildManager',
     'get_build_system',
+    # Tool Launcher
+    'ToolLauncher',
+    'ToolStatus',
+    'ToolConfig',
+    'get_tool_launcher',
+    # Flash Version Manager
+    'FlashVersionManager',
+    'FlashVersion',
+    'get_flash_version_manager',
 ]
